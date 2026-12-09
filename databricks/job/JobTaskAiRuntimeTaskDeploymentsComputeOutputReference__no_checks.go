@@ -55,6 +55,10 @@ func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) valida
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) validateSetAcceleratorPoolIdParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) validateSetAcceleratorTypeParameters(val *string) error {
 	return nil
 }

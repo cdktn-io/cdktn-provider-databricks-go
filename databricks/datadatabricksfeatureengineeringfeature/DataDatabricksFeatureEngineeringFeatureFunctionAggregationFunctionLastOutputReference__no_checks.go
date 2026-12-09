@@ -59,6 +59,10 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFun
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastOutputReference) validateSetIgnoreNullsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastOutputReference) validateSetInputParameters(val *string) error {
 	return nil
 }

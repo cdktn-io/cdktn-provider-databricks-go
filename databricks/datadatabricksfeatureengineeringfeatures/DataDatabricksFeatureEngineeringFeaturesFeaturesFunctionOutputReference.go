@@ -43,6 +43,10 @@ type DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference int
 	FunctionTypeInput() *string
 	InternalValue() *DataDatabricksFeatureEngineeringFeaturesFeaturesFunction
 	SetInternalValue(val *DataDatabricksFeatureEngineeringFeaturesFeaturesFunction)
+	Lookup() DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookupOutputReference
+	LookupInput() interface{}
+	SecondaryKeys() DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeysOutputReference
+	SecondaryKeysInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -79,11 +83,15 @@ type DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference int
 	PutColumnSelection(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionColumnSelection)
 	PutCustomUdf(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionCustomUdf)
 	PutExtraParameters(value interface{})
+	PutLookup(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookup)
+	PutSecondaryKeys(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeys)
 	ResetAggregationFunction()
 	ResetColumnSelection()
 	ResetCustomUdf()
 	ResetExtraParameters()
 	ResetFunctionType()
+	ResetLookup()
+	ResetSecondaryKeys()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -244,6 +252,46 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutpu
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) Lookup() DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookupOutputReference {
+	var returns DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookupOutputReference
+	_jsii_.Get(
+		j,
+		"lookup",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) LookupInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"lookupInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) SecondaryKeys() DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeysOutputReference {
+	var returns DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeysOutputReference
+	_jsii_.Get(
+		j,
+		"secondaryKeys",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) SecondaryKeysInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"secondaryKeysInput",
 		&returns,
 	)
 	return returns
@@ -593,6 +641,28 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutpu
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) PutLookup(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookup) {
+	if err := d.validatePutLookupParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putLookup",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) PutSecondaryKeys(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeys) {
+	if err := d.validatePutSecondaryKeysParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putSecondaryKeys",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) ResetAggregationFunction() {
 	_jsii_.InvokeVoid(
 		d,
@@ -629,6 +699,22 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutpu
 	_jsii_.InvokeVoid(
 		d,
 		"resetFunctionType",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) ResetLookup() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetLookup",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) ResetSecondaryKeys() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSecondaryKeys",
 		nil, // no parameters
 	)
 }

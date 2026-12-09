@@ -99,6 +99,10 @@ func (l *jsiiProxy_LakewatchRule) validatePutScheduleParameters(value *Lakewatch
 	return nil
 }
 
+func (l *jsiiProxy_LakewatchRule) validatePutStreamingParameters(value *LakewatchRuleStreaming) error {
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchRule) validatePutTimerangeParameters(value *LakewatchRuleTimerange) error {
 	return nil
 }

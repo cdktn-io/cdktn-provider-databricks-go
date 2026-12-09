@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/account_setting_v2 databricks_account_setting_v2}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_setting_v2 databricks_account_setting_v2}.
 type AccountSettingV2 interface {
 	cdktn.TerraformResource
 	AibiDashboardEmbeddingAccessPolicy() AccountSettingV2AibiDashboardEmbeddingAccessPolicyOutputReference
@@ -56,6 +56,7 @@ type AccountSettingV2 interface {
 	EffectiveOperationalEmailCustomRecipient() AccountSettingV2EffectiveOperationalEmailCustomRecipientOutputReference
 	EffectivePersonalCompute() AccountSettingV2EffectivePersonalComputeOutputReference
 	EffectivePersonalComputeInput() interface{}
+	EffectiveRepoAllowlistPermission() AccountSettingV2EffectiveRepoAllowlistPermissionOutputReference
 	EffectiveRestrictWorkspaceAdmins() AccountSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	EffectiveRestrictWorkspaceAdminsInput() interface{}
 	EffectiveStringVal() AccountSettingV2EffectiveStringValOutputReference
@@ -95,6 +96,8 @@ type AccountSettingV2 interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	RepoAllowlistPermission() AccountSettingV2RepoAllowlistPermissionOutputReference
+	RepoAllowlistPermissionInput() interface{}
 	RestrictWorkspaceAdmins() AccountSettingV2RestrictWorkspaceAdminsOutputReference
 	RestrictWorkspaceAdminsInput() interface{}
 	StringVal() AccountSettingV2StringValOutputReference
@@ -203,6 +206,7 @@ type AccountSettingV2 interface {
 	PutIntegerVal(value *AccountSettingV2IntegerVal)
 	PutOperationalEmailCustomRecipient(value *AccountSettingV2OperationalEmailCustomRecipient)
 	PutPersonalCompute(value *AccountSettingV2PersonalCompute)
+	PutRepoAllowlistPermission(value *AccountSettingV2RepoAllowlistPermission)
 	PutRestrictWorkspaceAdmins(value *AccountSettingV2RestrictWorkspaceAdmins)
 	PutStringVal(value *AccountSettingV2StringVal)
 	PutWorkspaceDashboardTheme(value *AccountSettingV2WorkspaceDashboardTheme)
@@ -239,6 +243,7 @@ type AccountSettingV2 interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetPersonalCompute()
+	ResetRepoAllowlistPermission()
 	ResetRestrictWorkspaceAdmins()
 	ResetStringVal()
 	ResetWorkspaceDashboardTheme()
@@ -570,6 +575,16 @@ func (j *jsiiProxy_AccountSettingV2) EffectivePersonalComputeInput() interface{}
 	return returns
 }
 
+func (j *jsiiProxy_AccountSettingV2) EffectiveRepoAllowlistPermission() AccountSettingV2EffectiveRepoAllowlistPermissionOutputReference {
+	var returns AccountSettingV2EffectiveRepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveRepoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_AccountSettingV2) EffectiveRestrictWorkspaceAdmins() AccountSettingV2EffectiveRestrictWorkspaceAdminsOutputReference {
 	var returns AccountSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -790,6 +805,26 @@ func (j *jsiiProxy_AccountSettingV2) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_AccountSettingV2) RepoAllowlistPermission() AccountSettingV2RepoAllowlistPermissionOutputReference {
+	var returns AccountSettingV2RepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"repoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountSettingV2) RepoAllowlistPermissionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"repoAllowlistPermissionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_AccountSettingV2) RestrictWorkspaceAdmins() AccountSettingV2RestrictWorkspaceAdminsOutputReference {
 	var returns AccountSettingV2RestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -901,7 +936,7 @@ func (j *jsiiProxy_AccountSettingV2) WorkspaceLabelInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/account_setting_v2 databricks_account_setting_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_setting_v2 databricks_account_setting_v2} Resource.
 func NewAccountSettingV2(scope constructs.Construct, id *string, config *AccountSettingV2Config) AccountSettingV2 {
 	_init_.Initialize()
 
@@ -919,7 +954,7 @@ func NewAccountSettingV2(scope constructs.Construct, id *string, config *Account
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/account_setting_v2 databricks_account_setting_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_setting_v2 databricks_account_setting_v2} Resource.
 func NewAccountSettingV2_Override(a AccountSettingV2, scope constructs.Construct, id *string, config *AccountSettingV2Config) {
 	_init_.Initialize()
 
@@ -1543,6 +1578,17 @@ func (a *jsiiProxy_AccountSettingV2) PutPersonalCompute(value *AccountSettingV2P
 	)
 }
 
+func (a *jsiiProxy_AccountSettingV2) PutRepoAllowlistPermission(value *AccountSettingV2RepoAllowlistPermission) {
+	if err := a.validatePutRepoAllowlistPermissionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putRepoAllowlistPermission",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AccountSettingV2) PutRestrictWorkspaceAdmins(value *AccountSettingV2RestrictWorkspaceAdmins) {
 	if err := a.validatePutRestrictWorkspaceAdminsParameters(value); err != nil {
 		panic(err)
@@ -1730,6 +1776,14 @@ func (a *jsiiProxy_AccountSettingV2) ResetPersonalCompute() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetPersonalCompute",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AccountSettingV2) ResetRepoAllowlistPermission() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetRepoAllowlistPermission",
 		nil, // no parameters
 	)
 }

@@ -71,6 +71,10 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetPasswordWoParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }
@@ -87,11 +91,19 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetUrlWoParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetUsernameParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetUsernameSetParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) validateSetUsernameWoParameters(val *string) error {
 	return nil
 }
 

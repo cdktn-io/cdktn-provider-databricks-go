@@ -23,6 +23,9 @@ type DataDatabricksSandboxesSandboxesSpecComputeOutputReference interface {
 	ComplexObjectIsFromSet() *bool
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
+	Cpu() *float64
+	SetCpu(val *float64)
+	CpuInput() *float64
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -35,6 +38,9 @@ type DataDatabricksSandboxesSandboxesSpecComputeOutputReference interface {
 	InactivityTimeoutInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	MemoryMib() *float64
+	SetMemoryMib(val *float64)
+	MemoryMibInput() *float64
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,7 +73,9 @@ type DataDatabricksSandboxesSandboxesSpecComputeOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetCpu()
 	ResetInactivityTimeout()
+	ResetMemoryMib()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -98,6 +106,26 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) C
 	_jsii_.Get(
 		j,
 		"complexObjectIsFromSet",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) Cpu() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"cpu",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) CpuInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"cpuInput",
 		&returns,
 	)
 	return returns
@@ -148,6 +176,26 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) I
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) MemoryMib() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"memoryMib",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) MemoryMibInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"memoryMibInput",
 		&returns,
 	)
 	return returns
@@ -223,6 +271,17 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference)Se
 	)
 }
 
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference)SetCpu(val *float64) {
+	if err := j.validateSetCpuParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"cpu",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference)SetInactivityTimeout(val *string) {
 	if err := j.validateSetInactivityTimeoutParameters(val); err != nil {
 		panic(err)
@@ -241,6 +300,17 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference)Se
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference)SetMemoryMib(val *float64) {
+	if err := j.validateSetMemoryMibParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"memoryMib",
 		val,
 	)
 }
@@ -453,10 +523,26 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) I
 	return returns
 }
 
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) ResetCpu() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCpu",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) ResetInactivityTimeout() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetInactivityTimeout",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecComputeOutputReference) ResetMemoryMib() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetMemoryMib",
 		nil, // no parameters
 	)
 }

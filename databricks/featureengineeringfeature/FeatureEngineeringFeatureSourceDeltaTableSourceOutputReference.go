@@ -31,6 +31,8 @@ type FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference interface {
 	DataframeSchema() *string
 	SetDataframeSchema(val *string)
 	DataframeSchemaInput() *string
+	DatePartition() FeatureEngineeringFeatureSourceDeltaTableSourceDatePartitionOutputReference
+	DatePartitionInput() interface{}
 	EntityColumns() *[]*string
 	SetEntityColumns(val *[]*string)
 	EntityColumnsInput() *[]*string
@@ -82,7 +84,9 @@ type FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutDatePartition(value *FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition)
 	ResetDataframeSchema()
+	ResetDatePartition()
 	ResetEntityColumns()
 	ResetFilterCondition()
 	ResetTimeseriesColumn()
@@ -147,6 +151,26 @@ func (j *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReferenc
 	_jsii_.Get(
 		j,
 		"dataframeSchemaInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) DatePartition() FeatureEngineeringFeatureSourceDeltaTableSourceDatePartitionOutputReference {
+	var returns FeatureEngineeringFeatureSourceDeltaTableSourceDatePartitionOutputReference
+	_jsii_.Get(
+		j,
+		"datePartition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) DatePartitionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"datePartitionInput",
 		&returns,
 	)
 	return returns
@@ -627,10 +651,29 @@ func (f *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReferenc
 	return returns
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) PutDatePartition(value *FeatureEngineeringFeatureSourceDeltaTableSourceDatePartition) {
+	if err := f.validatePutDatePartitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putDatePartition",
+		[]interface{}{value},
+	)
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) ResetDataframeSchema() {
 	_jsii_.InvokeVoid(
 		f,
 		"resetDataframeSchema",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) ResetDatePartition() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetDatePartition",
 		nil, // no parameters
 	)
 }

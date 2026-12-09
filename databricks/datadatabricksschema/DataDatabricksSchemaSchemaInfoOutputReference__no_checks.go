@@ -51,6 +51,10 @@ func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) validatePutEff
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) validatePutSecretStorageParameters(value *DataDatabricksSchemaSchemaInfoSecretStorage) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

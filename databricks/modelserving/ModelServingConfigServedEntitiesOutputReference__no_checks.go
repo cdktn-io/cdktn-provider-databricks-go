@@ -95,11 +95,19 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetM
 	return nil
 }
 
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMaxReplicasParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinProvisionedConcurrencyParameters(val *float64) error {
 	return nil
 }
 
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinProvisionedThroughputParameters(val *float64) error {
+	return nil
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinReplicasParameters(val *float64) error {
 	return nil
 }
 

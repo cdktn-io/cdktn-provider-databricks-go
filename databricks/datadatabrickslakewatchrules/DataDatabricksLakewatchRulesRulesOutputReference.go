@@ -68,6 +68,7 @@ type DataDatabricksLakewatchRulesRulesOutputReference interface {
 	SchemaName() *string
 	Severity() *string
 	Status() DataDatabricksLakewatchRulesRulesStatusOutputReference
+	Streaming() DataDatabricksLakewatchRulesRulesStreamingOutputReference
 	SuppressUntilTime() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -517,6 +518,16 @@ func (j *jsiiProxy_DataDatabricksLakewatchRulesRulesOutputReference) Status() Da
 	_jsii_.Get(
 		j,
 		"status",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchRulesRulesOutputReference) Streaming() DataDatabricksLakewatchRulesRulesStreamingOutputReference {
+	var returns DataDatabricksLakewatchRulesRulesStreamingOutputReference
+	_jsii_.Get(
+		j,
+		"streaming",
 		&returns,
 	)
 	return returns

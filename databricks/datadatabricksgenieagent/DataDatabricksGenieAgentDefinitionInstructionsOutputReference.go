@@ -36,8 +36,6 @@ type DataDatabricksGenieAgentDefinitionInstructionsOutputReference interface {
 	SetInternalValue(val interface{})
 	JoinSpecs() DataDatabricksGenieAgentDefinitionInstructionsJoinSpecsList
 	JoinSpecsInput() interface{}
-	SqlFunctions() DataDatabricksGenieAgentDefinitionInstructionsSqlFunctionsList
-	SqlFunctionsInput() interface{}
 	SqlSnippets() DataDatabricksGenieAgentDefinitionInstructionsSqlSnippetsOutputReference
 	SqlSnippetsInput() interface{}
 	// Experimental.
@@ -48,8 +46,8 @@ type DataDatabricksGenieAgentDefinitionInstructionsOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TextInstructions() DataDatabricksGenieAgentDefinitionInstructionsTextInstructionsList
-	TextInstructionsInput() interface{}
+	TextInstruction() DataDatabricksGenieAgentDefinitionInstructionsTextInstructionOutputReference
+	TextInstructionInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -76,14 +74,12 @@ type DataDatabricksGenieAgentDefinitionInstructionsOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutExampleQuestionSqls(value interface{})
 	PutJoinSpecs(value interface{})
-	PutSqlFunctions(value interface{})
 	PutSqlSnippets(value *DataDatabricksGenieAgentDefinitionInstructionsSqlSnippets)
-	PutTextInstructions(value interface{})
+	PutTextInstruction(value *DataDatabricksGenieAgentDefinitionInstructionsTextInstruction)
 	ResetExampleQuestionSqls()
 	ResetJoinSpecs()
-	ResetSqlFunctions()
 	ResetSqlSnippets()
-	ResetTextInstructions()
+	ResetTextInstruction()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -189,26 +185,6 @@ func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) SqlFunctions() DataDatabricksGenieAgentDefinitionInstructionsSqlFunctionsList {
-	var returns DataDatabricksGenieAgentDefinitionInstructionsSqlFunctionsList
-	_jsii_.Get(
-		j,
-		"sqlFunctions",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) SqlFunctionsInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"sqlFunctionsInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) SqlSnippets() DataDatabricksGenieAgentDefinitionInstructionsSqlSnippetsOutputReference {
 	var returns DataDatabricksGenieAgentDefinitionInstructionsSqlSnippetsOutputReference
 	_jsii_.Get(
@@ -249,21 +225,21 @@ func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) TextInstructions() DataDatabricksGenieAgentDefinitionInstructionsTextInstructionsList {
-	var returns DataDatabricksGenieAgentDefinitionInstructionsTextInstructionsList
+func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) TextInstruction() DataDatabricksGenieAgentDefinitionInstructionsTextInstructionOutputReference {
+	var returns DataDatabricksGenieAgentDefinitionInstructionsTextInstructionOutputReference
 	_jsii_.Get(
 		j,
-		"textInstructions",
+		"textInstruction",
 		&returns,
 	)
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) TextInstructionsInput() interface{} {
+func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) TextInstructionInput() interface{} {
 	var returns interface{}
 	_jsii_.Get(
 		j,
-		"textInstructionsInput",
+		"textInstructionInput",
 		&returns,
 	)
 	return returns
@@ -560,17 +536,6 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) PutSqlFunctions(value interface{}) {
-	if err := d.validatePutSqlFunctionsParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		d,
-		"putSqlFunctions",
-		[]interface{}{value},
-	)
-}
-
 func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) PutSqlSnippets(value *DataDatabricksGenieAgentDefinitionInstructionsSqlSnippets) {
 	if err := d.validatePutSqlSnippetsParameters(value); err != nil {
 		panic(err)
@@ -582,13 +547,13 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) PutTextInstructions(value interface{}) {
-	if err := d.validatePutTextInstructionsParameters(value); err != nil {
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) PutTextInstruction(value *DataDatabricksGenieAgentDefinitionInstructionsTextInstruction) {
+	if err := d.validatePutTextInstructionParameters(value); err != nil {
 		panic(err)
 	}
 	_jsii_.InvokeVoid(
 		d,
-		"putTextInstructions",
+		"putTextInstruction",
 		[]interface{}{value},
 	)
 }
@@ -609,14 +574,6 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) ResetSqlFunctions() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetSqlFunctions",
-		nil, // no parameters
-	)
-}
-
 func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) ResetSqlSnippets() {
 	_jsii_.InvokeVoid(
 		d,
@@ -625,10 +582,10 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) ResetTextInstructions() {
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) ResetTextInstruction() {
 	_jsii_.InvokeVoid(
 		d,
-		"resetTextInstructions",
+		"resetTextInstruction",
 		nil, // no parameters
 	)
 }

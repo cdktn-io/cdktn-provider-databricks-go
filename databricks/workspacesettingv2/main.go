@@ -46,6 +46,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "effectiveOperationalEmailCustomRecipient", GoGetter: "EffectiveOperationalEmailCustomRecipient"},
 			_jsii_.MemberProperty{JsiiProperty: "effectivePersonalCompute", GoGetter: "EffectivePersonalCompute"},
 			_jsii_.MemberProperty{JsiiProperty: "effectivePersonalComputeInput", GoGetter: "EffectivePersonalComputeInput"},
+			_jsii_.MemberProperty{JsiiProperty: "effectiveRepoAllowlistPermission", GoGetter: "EffectiveRepoAllowlistPermission"},
 			_jsii_.MemberProperty{JsiiProperty: "effectiveRestrictWorkspaceAdmins", GoGetter: "EffectiveRestrictWorkspaceAdmins"},
 			_jsii_.MemberProperty{JsiiProperty: "effectiveRestrictWorkspaceAdminsInput", GoGetter: "EffectiveRestrictWorkspaceAdminsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "effectiveStringVal", GoGetter: "EffectiveStringVal"},
@@ -102,12 +103,15 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "putOperationalEmailCustomRecipient", GoMethod: "PutOperationalEmailCustomRecipient"},
 			_jsii_.MemberMethod{JsiiMethod: "putPersonalCompute", GoMethod: "PutPersonalCompute"},
 			_jsii_.MemberMethod{JsiiMethod: "putProviderConfig", GoMethod: "PutProviderConfig"},
+			_jsii_.MemberMethod{JsiiMethod: "putRepoAllowlistPermission", GoMethod: "PutRepoAllowlistPermission"},
 			_jsii_.MemberMethod{JsiiMethod: "putRestrictWorkspaceAdmins", GoMethod: "PutRestrictWorkspaceAdmins"},
 			_jsii_.MemberMethod{JsiiMethod: "putStringVal", GoMethod: "PutStringVal"},
 			_jsii_.MemberMethod{JsiiMethod: "putWorkspaceDashboardTheme", GoMethod: "PutWorkspaceDashboardTheme"},
 			_jsii_.MemberMethod{JsiiMethod: "putWorkspaceLabel", GoMethod: "PutWorkspaceLabel"},
 			_jsii_.MemberProperty{JsiiProperty: "rawOverrides", GoGetter: "RawOverrides"},
 			_jsii_.MemberMethod{JsiiMethod: "registerProviderFeatureUsage", GoMethod: "RegisterProviderFeatureUsage"},
+			_jsii_.MemberProperty{JsiiProperty: "repoAllowlistPermission", GoGetter: "RepoAllowlistPermission"},
+			_jsii_.MemberProperty{JsiiProperty: "repoAllowlistPermissionInput", GoGetter: "RepoAllowlistPermissionInput"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAibiDashboardEmbeddingAccessPolicy", GoMethod: "ResetAibiDashboardEmbeddingAccessPolicy"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAibiDashboardEmbeddingApprovedDomains", GoMethod: "ResetAibiDashboardEmbeddingApprovedDomains"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAllowedAppsUserApiScopes", GoMethod: "ResetAllowedAppsUserApiScopes"},
@@ -126,6 +130,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetOverrideLogicalId", GoMethod: "ResetOverrideLogicalId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetPersonalCompute", GoMethod: "ResetPersonalCompute"},
 			_jsii_.MemberMethod{JsiiMethod: "resetProviderConfig", GoMethod: "ResetProviderConfig"},
+			_jsii_.MemberMethod{JsiiMethod: "resetRepoAllowlistPermission", GoMethod: "ResetRepoAllowlistPermission"},
 			_jsii_.MemberMethod{JsiiMethod: "resetRestrictWorkspaceAdmins", GoMethod: "ResetRestrictWorkspaceAdmins"},
 			_jsii_.MemberMethod{JsiiMethod: "resetStringVal", GoMethod: "ResetStringVal"},
 			_jsii_.MemberMethod{JsiiMethod: "resetWorkspaceDashboardTheme", GoMethod: "ResetWorkspaceDashboardTheme"},
@@ -1110,6 +1115,44 @@ func init() {
 		},
 		func() interface{} {
 			j := jsiiProxy_WorkspaceSettingV2EffectivePersonalComputeOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.workspaceSettingV2.WorkspaceSettingV2EffectiveRepoAllowlistPermission",
+		reflect.TypeOf((*WorkspaceSettingV2EffectiveRepoAllowlistPermission)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.workspaceSettingV2.WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference",
+		reflect.TypeOf((*WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "permission", GoGetter: "Permission"},
+			_jsii_.MemberProperty{JsiiProperty: "permissionInput", GoGetter: "PermissionInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
 			return &j
 		},
@@ -3326,6 +3369,44 @@ func init() {
 		},
 		func() interface{} {
 			j := jsiiProxy_WorkspaceSettingV2ProviderConfigOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.workspaceSettingV2.WorkspaceSettingV2RepoAllowlistPermission",
+		reflect.TypeOf((*WorkspaceSettingV2RepoAllowlistPermission)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.workspaceSettingV2.WorkspaceSettingV2RepoAllowlistPermissionOutputReference",
+		reflect.TypeOf((*WorkspaceSettingV2RepoAllowlistPermissionOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "permission", GoGetter: "Permission"},
+			_jsii_.MemberProperty{JsiiProperty: "permissionInput", GoGetter: "PermissionInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_WorkspaceSettingV2RepoAllowlistPermissionOutputReference{}
 			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
 			return &j
 		},

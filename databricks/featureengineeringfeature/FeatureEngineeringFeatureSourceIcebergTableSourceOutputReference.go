@@ -31,6 +31,8 @@ type FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference interface 
 	DataframeSchema() *string
 	SetDataframeSchema(val *string)
 	DataframeSchemaInput() *string
+	DatePartition() FeatureEngineeringFeatureSourceIcebergTableSourceDatePartitionOutputReference
+	DatePartitionInput() interface{}
 	FilterCondition() *string
 	SetFilterCondition(val *string)
 	FilterConditionInput() *string
@@ -76,7 +78,9 @@ type FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference interface 
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutDatePartition(value *FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition)
 	ResetDataframeSchema()
+	ResetDatePartition()
 	ResetFilterCondition()
 	ResetTransformationSql()
 	// Produce the Token's value at resolution time.
@@ -139,6 +143,26 @@ func (j *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputRefere
 	_jsii_.Get(
 		j,
 		"dataframeSchemaInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) DatePartition() FeatureEngineeringFeatureSourceIcebergTableSourceDatePartitionOutputReference {
+	var returns FeatureEngineeringFeatureSourceIcebergTableSourceDatePartitionOutputReference
+	_jsii_.Get(
+		j,
+		"datePartition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) DatePartitionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"datePartitionInput",
 		&returns,
 	)
 	return returns
@@ -557,10 +581,29 @@ func (f *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputRefere
 	return returns
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) PutDatePartition(value *FeatureEngineeringFeatureSourceIcebergTableSourceDatePartition) {
+	if err := f.validatePutDatePartitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putDatePartition",
+		[]interface{}{value},
+	)
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) ResetDataframeSchema() {
 	_jsii_.InvokeVoid(
 		f,
 		"resetDataframeSchema",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) ResetDatePartition() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetDatePartition",
 		nil, // no parameters
 	)
 }

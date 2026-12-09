@@ -59,11 +59,19 @@ func (j *jsiiProxy_SandboxSpecComputeOutputReference) validateSetComplexObjectIs
 	return nil
 }
 
+func (j *jsiiProxy_SandboxSpecComputeOutputReference) validateSetCpuParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_SandboxSpecComputeOutputReference) validateSetInactivityTimeoutParameters(val *string) error {
 	return nil
 }
 
 func (j *jsiiProxy_SandboxSpecComputeOutputReference) validateSetInternalValueParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_SandboxSpecComputeOutputReference) validateSetMemoryMibParameters(val *float64) error {
 	return nil
 }
 

@@ -32,14 +32,14 @@ type DataDatabricksGenieAgentDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	DataSources() DataDatabricksGenieAgentDefinitionDataSourcesOutputReference
-	DataSourcesInput() interface{}
 	// Experimental.
 	Fqn() *string
 	Instructions() DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	InstructionsInput() interface{}
 	InternalValue() *DataDatabricksGenieAgentDefinition
 	SetInternalValue(val *DataDatabricksGenieAgentDefinition)
+	Resources() DataDatabricksGenieAgentDefinitionResourcesOutputReference
+	ResourcesInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -74,12 +74,12 @@ type DataDatabricksGenieAgentDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutBenchmarks(value *DataDatabricksGenieAgentDefinitionBenchmarks)
 	PutConfig(value *DataDatabricksGenieAgentDefinitionConfig)
-	PutDataSources(value *DataDatabricksGenieAgentDefinitionDataSources)
 	PutInstructions(value *DataDatabricksGenieAgentDefinitionInstructions)
+	PutResources(value *DataDatabricksGenieAgentDefinitionResources)
 	ResetBenchmarks()
 	ResetConfig()
-	ResetDataSources()
 	ResetInstructions()
+	ResetResources()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -165,26 +165,6 @@ func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) CreationSt
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) DataSources() DataDatabricksGenieAgentDefinitionDataSourcesOutputReference {
-	var returns DataDatabricksGenieAgentDefinitionDataSourcesOutputReference
-	_jsii_.Get(
-		j,
-		"dataSources",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) DataSourcesInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"dataSourcesInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -220,6 +200,26 @@ func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) InternalVa
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) Resources() DataDatabricksGenieAgentDefinitionResourcesOutputReference {
+	var returns DataDatabricksGenieAgentDefinitionResourcesOutputReference
+	_jsii_.Get(
+		j,
+		"resources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) ResourcesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"resourcesInput",
 		&returns,
 	)
 	return returns
@@ -536,17 +536,6 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) PutConfig(
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) PutDataSources(value *DataDatabricksGenieAgentDefinitionDataSources) {
-	if err := d.validatePutDataSourcesParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		d,
-		"putDataSources",
-		[]interface{}{value},
-	)
-}
-
 func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) PutInstructions(value *DataDatabricksGenieAgentDefinitionInstructions) {
 	if err := d.validatePutInstructionsParameters(value); err != nil {
 		panic(err)
@@ -554,6 +543,17 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) PutInstruc
 	_jsii_.InvokeVoid(
 		d,
 		"putInstructions",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) PutResources(value *DataDatabricksGenieAgentDefinitionResources) {
+	if err := d.validatePutResourcesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putResources",
 		[]interface{}{value},
 	)
 }
@@ -574,18 +574,18 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) ResetConfi
 	)
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) ResetDataSources() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetDataSources",
-		nil, // no parameters
-	)
-}
-
 func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) ResetInstructions() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetInstructions",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) ResetResources() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetResources",
 		nil, // no parameters
 	)
 }

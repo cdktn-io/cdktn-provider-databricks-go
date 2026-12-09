@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token}.
 type Token interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -37,6 +37,10 @@ type Token interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	DisableAutoscoping() interface{}
+	SetDisableAutoscoping(val interface{})
+	DisableAutoscopingInput() interface{}
+	EffectiveScopes() *[]*string
 	ExpiryTime() *float64
 	SetExpiryTime(val *float64)
 	ExpiryTimeInput() *float64
@@ -72,6 +76,9 @@ type Token interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	Scopes() *[]*string
+	SetScopes(val *[]*string)
+	ScopesInput() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -177,6 +184,7 @@ type Token interface {
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetComment()
 	ResetCreationTime()
+	ResetDisableAutoscoping()
 	ResetExpiryTime()
 	ResetId()
 	ResetLifetimeSeconds()
@@ -184,6 +192,7 @@ type Token interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProviderConfig()
+	ResetScopes()
 	ResetTokenId()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -297,6 +306,36 @@ func (j *jsiiProxy_Token) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Token) DisableAutoscoping() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableAutoscoping",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Token) DisableAutoscopingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableAutoscopingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Token) EffectiveScopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"effectiveScopes",
 		&returns,
 	)
 	return returns
@@ -462,6 +501,26 @@ func (j *jsiiProxy_Token) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_Token) Scopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"scopes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Token) ScopesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"scopesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Token) TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata {
 	var returns *cdktn.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -523,7 +582,7 @@ func (j *jsiiProxy_Token) TokenValue() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token} Resource.
 func NewToken(scope constructs.Construct, id *string, config *TokenConfig) Token {
 	_init_.Initialize()
 
@@ -541,7 +600,7 @@ func NewToken(scope constructs.Construct, id *string, config *TokenConfig) Token
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/token databricks_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/token databricks_token} Resource.
 func NewToken_Override(t Token, scope constructs.Construct, id *string, config *TokenConfig) {
 	_init_.Initialize()
 
@@ -600,6 +659,17 @@ func (j *jsiiProxy_Token)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Token)SetDisableAutoscoping(val interface{}) {
+	if err := j.validateSetDisableAutoscopingParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"disableAutoscoping",
 		val,
 	)
 }
@@ -671,6 +741,17 @@ func (j *jsiiProxy_Token)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Token)SetScopes(val *[]*string) {
+	if err := j.validateSetScopesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"scopes",
 		val,
 	)
 }
@@ -1093,6 +1174,14 @@ func (t *jsiiProxy_Token) ResetCreationTime() {
 	)
 }
 
+func (t *jsiiProxy_Token) ResetDisableAutoscoping() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetDisableAutoscoping",
+		nil, // no parameters
+	)
+}
+
 func (t *jsiiProxy_Token) ResetExpiryTime() {
 	_jsii_.InvokeVoid(
 		t,
@@ -1129,6 +1218,14 @@ func (t *jsiiProxy_Token) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		t,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (t *jsiiProxy_Token) ResetScopes() {
+	_jsii_.InvokeVoid(
+		t,
+		"resetScopes",
 		nil, // no parameters
 	)
 }

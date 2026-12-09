@@ -36,6 +36,11 @@ type NotificationDestinationConfigPagerdutyOutputReference interface {
 	IntegrationKeySet() interface{}
 	SetIntegrationKeySet(val interface{})
 	IntegrationKeySetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	IntegrationKeyWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetIntegrationKeyWo(val *string)
+	IntegrationKeyWoInput() *string
 	InternalValue() *NotificationDestinationConfigPagerduty
 	SetInternalValue(val *NotificationDestinationConfigPagerduty)
 	// Experimental.
@@ -72,6 +77,7 @@ type NotificationDestinationConfigPagerdutyOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetIntegrationKey()
 	ResetIntegrationKeySet()
+	ResetIntegrationKeyWo()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -162,6 +168,26 @@ func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) Integr
 	_jsii_.Get(
 		j,
 		"integrationKeySetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) IntegrationKeyWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"integrationKeyWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) IntegrationKeyWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"integrationKeyWoInput",
 		&returns,
 	)
 	return returns
@@ -265,6 +291,17 @@ func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference)SetInte
 	_jsii_.Set(
 		j,
 		"integrationKeySet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference)SetIntegrationKeyWo(val *string) {
+	if err := j.validateSetIntegrationKeyWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"integrationKeyWo",
 		val,
 	)
 }
@@ -500,6 +537,14 @@ func (n *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) ResetI
 	_jsii_.InvokeVoid(
 		n,
 		"resetIntegrationKeySet",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) ResetIntegrationKeyWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetIntegrationKeyWo",
 		nil, // no parameters
 	)
 }

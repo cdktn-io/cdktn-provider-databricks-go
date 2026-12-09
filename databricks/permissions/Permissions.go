@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions databricks_permissions}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions databricks_permissions}.
 type Permissions interface {
 	cdktn.TerraformResource
 	AccessControl() PermissionsAccessControlList
@@ -34,6 +34,9 @@ type Permissions interface {
 	ClusterPolicyId() *string
 	SetClusterPolicyId(val *string)
 	ClusterPolicyIdInput() *string
+	ComputePolicyId() *string
+	SetComputePolicyId(val *string)
+	ComputePolicyIdInput() *string
 	// Experimental.
 	Connection() interface{}
 	// Experimental.
@@ -53,6 +56,12 @@ type Permissions interface {
 	DatabaseProjectName() *string
 	SetDatabaseProjectName(val *string)
 	DatabaseProjectNameInput() *string
+	DefaultComputePolicy() *string
+	SetDefaultComputePolicy(val *string)
+	DefaultComputePolicyInput() *string
+	DefaultServerlessCompute() *string
+	SetDefaultServerlessCompute(val *string)
+	DefaultServerlessComputeInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -125,6 +134,9 @@ type Permissions interface {
 	RepoPath() *string
 	SetRepoPath(val *string)
 	RepoPathInput() *string
+	ServerlessComputeId() *string
+	SetServerlessComputeId(val *string)
+	ServerlessComputeIdInput() *string
 	ServingEndpointId() *string
 	SetServingEndpointId(val *string)
 	ServingEndpointIdInput() *string
@@ -257,9 +269,12 @@ type Permissions interface {
 	ResetAuthorization()
 	ResetClusterId()
 	ResetClusterPolicyId()
+	ResetComputePolicyId()
 	ResetDashboardId()
 	ResetDatabaseInstanceName()
 	ResetDatabaseProjectName()
+	ResetDefaultComputePolicy()
+	ResetDefaultServerlessCompute()
 	ResetDirectoryId()
 	ResetDirectoryPath()
 	ResetExperimentId()
@@ -278,6 +293,7 @@ type Permissions interface {
 	ResetRegisteredModelId()
 	ResetRepoId()
 	ResetRepoPath()
+	ResetServerlessComputeId()
 	ResetServingEndpointId()
 	ResetSqlAlertId()
 	ResetSqlDashboardId()
@@ -444,6 +460,26 @@ func (j *jsiiProxy_Permissions) ClusterPolicyIdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Permissions) ComputePolicyId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computePolicyId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) ComputePolicyIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computePolicyIdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Permissions) Connection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -529,6 +565,46 @@ func (j *jsiiProxy_Permissions) DatabaseProjectNameInput() *string {
 	_jsii_.Get(
 		j,
 		"databaseProjectNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) DefaultComputePolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultComputePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) DefaultComputePolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultComputePolicyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) DefaultServerlessCompute() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultServerlessCompute",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) DefaultServerlessComputeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"defaultServerlessComputeInput",
 		&returns,
 	)
 	return returns
@@ -924,6 +1000,26 @@ func (j *jsiiProxy_Permissions) RepoPathInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Permissions) ServerlessComputeId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serverlessComputeId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) ServerlessComputeIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"serverlessComputeIdInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Permissions) ServingEndpointId() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1135,7 +1231,7 @@ func (j *jsiiProxy_Permissions) WorkspaceFilePathInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions databricks_permissions} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions databricks_permissions} Resource.
 func NewPermissions(scope constructs.Construct, id *string, config *PermissionsConfig) Permissions {
 	_init_.Initialize()
 
@@ -1153,7 +1249,7 @@ func NewPermissions(scope constructs.Construct, id *string, config *PermissionsC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/permissions databricks_permissions} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/permissions databricks_permissions} Resource.
 func NewPermissions_Override(p Permissions, scope constructs.Construct, id *string, config *PermissionsConfig) {
 	_init_.Initialize()
 
@@ -1219,6 +1315,17 @@ func (j *jsiiProxy_Permissions)SetClusterPolicyId(val *string) {
 	)
 }
 
+func (j *jsiiProxy_Permissions)SetComputePolicyId(val *string) {
+	if err := j.validateSetComputePolicyIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"computePolicyId",
+		val,
+	)
+}
+
 func (j *jsiiProxy_Permissions)SetConnection(val interface{}) {
 	if err := j.validateSetConnectionParameters(val); err != nil {
 		panic(err)
@@ -1270,6 +1377,28 @@ func (j *jsiiProxy_Permissions)SetDatabaseProjectName(val *string) {
 	_jsii_.Set(
 		j,
 		"databaseProjectName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Permissions)SetDefaultComputePolicy(val *string) {
+	if err := j.validateSetDefaultComputePolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"defaultComputePolicy",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Permissions)SetDefaultServerlessCompute(val *string) {
+	if err := j.validateSetDefaultServerlessComputeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"defaultServerlessCompute",
 		val,
 	)
 }
@@ -1470,6 +1599,17 @@ func (j *jsiiProxy_Permissions)SetRepoPath(val *string) {
 	_jsii_.Set(
 		j,
 		"repoPath",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Permissions)SetServerlessComputeId(val *string) {
+	if err := j.validateSetServerlessComputeIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"serverlessComputeId",
 		val,
 	)
 }
@@ -2015,6 +2155,14 @@ func (p *jsiiProxy_Permissions) ResetClusterPolicyId() {
 	)
 }
 
+func (p *jsiiProxy_Permissions) ResetComputePolicyId() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetComputePolicyId",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_Permissions) ResetDashboardId() {
 	_jsii_.InvokeVoid(
 		p,
@@ -2035,6 +2183,22 @@ func (p *jsiiProxy_Permissions) ResetDatabaseProjectName() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetDatabaseProjectName",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_Permissions) ResetDefaultComputePolicy() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDefaultComputePolicy",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_Permissions) ResetDefaultServerlessCompute() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetDefaultServerlessCompute",
 		nil, // no parameters
 	)
 }
@@ -2163,6 +2327,14 @@ func (p *jsiiProxy_Permissions) ResetRepoPath() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetRepoPath",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_Permissions) ResetServerlessComputeId() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetServerlessComputeId",
 		nil, // no parameters
 	)
 }

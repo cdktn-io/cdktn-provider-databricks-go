@@ -91,6 +91,10 @@ func (r *jsiiProxy_RfaAccessRequestDestinations) validatePutSecurableParameters(
 	return nil
 }
 
+func (r *jsiiProxy_RfaAccessRequestDestinations) validatePutUrlConfigurationParameters(value *RfaAccessRequestDestinationsUrlConfiguration) error {
+	return nil
+}
+
 func (r *jsiiProxy_RfaAccessRequestDestinations) validateRegisterProviderFeatureUsageParameters(feature cdktn.ProviderFeature) error {
 	return nil
 }

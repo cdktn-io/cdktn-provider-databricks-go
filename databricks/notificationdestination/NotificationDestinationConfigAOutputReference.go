@@ -13,6 +13,8 @@ import (
 
 type NotificationDestinationConfigAOutputReference interface {
 	cdktn.ComplexObject
+	Asana() NotificationDestinationConfigAsanaOutputReference
+	AsanaInput() *NotificationDestinationConfigAsana
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -34,6 +36,8 @@ type NotificationDestinationConfigAOutputReference interface {
 	DatabricksAppTeamsInput() *NotificationDestinationConfigDatabricksAppTeams
 	Email() NotificationDestinationConfigEmailOutputReference
 	EmailInput() *NotificationDestinationConfigEmail
+	EventBridge() NotificationDestinationConfigEventBridgeOutputReference
+	EventBridgeInput() *NotificationDestinationConfigEventBridge
 	// Experimental.
 	Fqn() *string
 	GenericWebhook() NotificationDestinationConfigGenericWebhookOutputReference
@@ -44,6 +48,8 @@ type NotificationDestinationConfigAOutputReference interface {
 	MicrosoftTeamsInput() *NotificationDestinationConfigMicrosoftTeams
 	Pagerduty() NotificationDestinationConfigPagerdutyOutputReference
 	PagerdutyInput() *NotificationDestinationConfigPagerduty
+	ServiceNow() NotificationDestinationConfigServiceNowOutputReference
+	ServiceNowInput() *NotificationDestinationConfigServiceNow
 	Slack() NotificationDestinationConfigSlackOutputReference
 	SlackInput() *NotificationDestinationConfigSlack
 	// Experimental.
@@ -78,19 +84,25 @@ type NotificationDestinationConfigAOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAsana(value *NotificationDestinationConfigAsana)
 	PutDatabricksAppSlack(value *NotificationDestinationConfigDatabricksAppSlack)
 	PutDatabricksAppTeams(value *NotificationDestinationConfigDatabricksAppTeams)
 	PutEmail(value *NotificationDestinationConfigEmail)
+	PutEventBridge(value *NotificationDestinationConfigEventBridge)
 	PutGenericWebhook(value *NotificationDestinationConfigGenericWebhook)
 	PutMicrosoftTeams(value *NotificationDestinationConfigMicrosoftTeams)
 	PutPagerduty(value *NotificationDestinationConfigPagerduty)
+	PutServiceNow(value *NotificationDestinationConfigServiceNow)
 	PutSlack(value *NotificationDestinationConfigSlack)
+	ResetAsana()
 	ResetDatabricksAppSlack()
 	ResetDatabricksAppTeams()
 	ResetEmail()
+	ResetEventBridge()
 	ResetGenericWebhook()
 	ResetMicrosoftTeams()
 	ResetPagerduty()
+	ResetServiceNow()
 	ResetSlack()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -105,6 +117,26 @@ type NotificationDestinationConfigAOutputReference interface {
 // The jsii proxy struct for NotificationDestinationConfigAOutputReference
 type jsiiProxy_NotificationDestinationConfigAOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) Asana() NotificationDestinationConfigAsanaOutputReference {
+	var returns NotificationDestinationConfigAsanaOutputReference
+	_jsii_.Get(
+		j,
+		"asana",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) AsanaInput() *NotificationDestinationConfigAsana {
+	var returns *NotificationDestinationConfigAsana
+	_jsii_.Get(
+		j,
+		"asanaInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) ComplexObjectIndex() interface{} {
@@ -197,6 +229,26 @@ func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) EmailInput() *
 	return returns
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) EventBridge() NotificationDestinationConfigEventBridgeOutputReference {
+	var returns NotificationDestinationConfigEventBridgeOutputReference
+	_jsii_.Get(
+		j,
+		"eventBridge",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) EventBridgeInput() *NotificationDestinationConfigEventBridge {
+	var returns *NotificationDestinationConfigEventBridge
+	_jsii_.Get(
+		j,
+		"eventBridgeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -272,6 +324,26 @@ func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) PagerdutyInput
 	_jsii_.Get(
 		j,
 		"pagerdutyInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) ServiceNow() NotificationDestinationConfigServiceNowOutputReference {
+	var returns NotificationDestinationConfigServiceNowOutputReference
+	_jsii_.Get(
+		j,
+		"serviceNow",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigAOutputReference) ServiceNowInput() *NotificationDestinationConfigServiceNow {
+	var returns *NotificationDestinationConfigServiceNow
+	_jsii_.Get(
+		j,
+		"serviceNowInput",
 		&returns,
 	)
 	return returns
@@ -586,6 +658,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) InterpolationF
 	return returns
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutAsana(value *NotificationDestinationConfigAsana) {
+	if err := n.validatePutAsanaParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putAsana",
+		[]interface{}{value},
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutDatabricksAppSlack(value *NotificationDestinationConfigDatabricksAppSlack) {
 	if err := n.validatePutDatabricksAppSlackParameters(value); err != nil {
 		panic(err)
@@ -615,6 +698,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutEmail(value
 	_jsii_.InvokeVoid(
 		n,
 		"putEmail",
+		[]interface{}{value},
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutEventBridge(value *NotificationDestinationConfigEventBridge) {
+	if err := n.validatePutEventBridgeParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putEventBridge",
 		[]interface{}{value},
 	)
 }
@@ -652,6 +746,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutPagerduty(v
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutServiceNow(value *NotificationDestinationConfigServiceNow) {
+	if err := n.validatePutServiceNowParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		n,
+		"putServiceNow",
+		[]interface{}{value},
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutSlack(value *NotificationDestinationConfigSlack) {
 	if err := n.validatePutSlackParameters(value); err != nil {
 		panic(err)
@@ -660,6 +765,14 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) PutSlack(value
 		n,
 		"putSlack",
 		[]interface{}{value},
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetAsana() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetAsana",
+		nil, // no parameters
 	)
 }
 
@@ -687,6 +800,14 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetEmail() {
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetEventBridge() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetEventBridge",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetGenericWebhook() {
 	_jsii_.InvokeVoid(
 		n,
@@ -707,6 +828,14 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetPagerduty
 	_jsii_.InvokeVoid(
 		n,
 		"resetPagerduty",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) ResetServiceNow() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetServiceNow",
 		nil, // no parameters
 	)
 }

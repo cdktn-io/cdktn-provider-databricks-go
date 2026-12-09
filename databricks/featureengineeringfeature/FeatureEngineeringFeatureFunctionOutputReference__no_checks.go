@@ -63,6 +63,14 @@ func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) validatePut
 	return nil
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) validatePutLookupParameters(value *FeatureEngineeringFeatureFunctionLookup) error {
+	return nil
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) validatePutSecondaryKeysParameters(value *FeatureEngineeringFeatureFunctionSecondaryKeys) error {
+	return nil
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

@@ -43,6 +43,10 @@ type FeatureEngineeringFeatureFunctionOutputReference interface {
 	FunctionTypeInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	Lookup() FeatureEngineeringFeatureFunctionLookupOutputReference
+	LookupInput() interface{}
+	SecondaryKeys() FeatureEngineeringFeatureFunctionSecondaryKeysOutputReference
+	SecondaryKeysInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -79,11 +83,15 @@ type FeatureEngineeringFeatureFunctionOutputReference interface {
 	PutColumnSelection(value *FeatureEngineeringFeatureFunctionColumnSelection)
 	PutCustomUdf(value *FeatureEngineeringFeatureFunctionCustomUdf)
 	PutExtraParameters(value interface{})
+	PutLookup(value *FeatureEngineeringFeatureFunctionLookup)
+	PutSecondaryKeys(value *FeatureEngineeringFeatureFunctionSecondaryKeys)
 	ResetAggregationFunction()
 	ResetColumnSelection()
 	ResetCustomUdf()
 	ResetExtraParameters()
 	ResetFunctionType()
+	ResetLookup()
+	ResetSecondaryKeys()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -244,6 +252,46 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) InternalVal
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) Lookup() FeatureEngineeringFeatureFunctionLookupOutputReference {
+	var returns FeatureEngineeringFeatureFunctionLookupOutputReference
+	_jsii_.Get(
+		j,
+		"lookup",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) LookupInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"lookupInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) SecondaryKeys() FeatureEngineeringFeatureFunctionSecondaryKeysOutputReference {
+	var returns FeatureEngineeringFeatureFunctionSecondaryKeysOutputReference
+	_jsii_.Get(
+		j,
+		"secondaryKeys",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) SecondaryKeysInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"secondaryKeysInput",
 		&returns,
 	)
 	return returns
@@ -593,6 +641,28 @@ func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) PutExtraPar
 	)
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) PutLookup(value *FeatureEngineeringFeatureFunctionLookup) {
+	if err := f.validatePutLookupParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putLookup",
+		[]interface{}{value},
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) PutSecondaryKeys(value *FeatureEngineeringFeatureFunctionSecondaryKeys) {
+	if err := f.validatePutSecondaryKeysParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putSecondaryKeys",
+		[]interface{}{value},
+	)
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) ResetAggregationFunction() {
 	_jsii_.InvokeVoid(
 		f,
@@ -629,6 +699,22 @@ func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) ResetFuncti
 	_jsii_.InvokeVoid(
 		f,
 		"resetFunctionType",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) ResetLookup() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetLookup",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionOutputReference) ResetSecondaryKeys() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetSecondaryKeys",
 		nil, // no parameters
 	)
 }

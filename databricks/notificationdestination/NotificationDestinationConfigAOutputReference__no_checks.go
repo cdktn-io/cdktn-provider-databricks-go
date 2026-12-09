@@ -47,6 +47,10 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validateInterp
 	return nil
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutAsanaParameters(value *NotificationDestinationConfigAsana) error {
+	return nil
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutDatabricksAppSlackParameters(value *NotificationDestinationConfigDatabricksAppSlack) error {
 	return nil
 }
@@ -59,6 +63,10 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutEma
 	return nil
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutEventBridgeParameters(value *NotificationDestinationConfigEventBridge) error {
+	return nil
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutGenericWebhookParameters(value *NotificationDestinationConfigGenericWebhook) error {
 	return nil
 }
@@ -68,6 +76,10 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutMic
 }
 
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutPagerdutyParameters(value *NotificationDestinationConfigPagerduty) error {
+	return nil
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutServiceNowParameters(value *NotificationDestinationConfigServiceNow) error {
 	return nil
 }
 

@@ -36,6 +36,10 @@ type SandboxSpecOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	Network() SandboxSpecNetworkOutputReference
+	NetworkInput() interface{}
+	Storage() SandboxSpecStorageOutputReference
+	StorageInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -70,8 +74,12 @@ type SandboxSpecOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCompute(value *SandboxSpecCompute)
 	PutEnvironment(value *SandboxSpecEnvironment)
+	PutNetwork(value *SandboxSpecNetwork)
+	PutStorage(value *SandboxSpecStorage)
 	ResetCompute()
 	ResetEnvironment()
+	ResetNetwork()
+	ResetStorage()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -172,6 +180,46 @@ func (j *jsiiProxy_SandboxSpecOutputReference) InternalValue() interface{} {
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) Network() SandboxSpecNetworkOutputReference {
+	var returns SandboxSpecNetworkOutputReference
+	_jsii_.Get(
+		j,
+		"network",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) NetworkInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"networkInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) Storage() SandboxSpecStorageOutputReference {
+	var returns SandboxSpecStorageOutputReference
+	_jsii_.Get(
+		j,
+		"storage",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) StorageInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"storageInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (s *jsiiProxy_SandboxSpecOutputReference) PutEnvironment(value *SandboxSpec
 	)
 }
 
+func (s *jsiiProxy_SandboxSpecOutputReference) PutNetwork(value *SandboxSpecNetwork) {
+	if err := s.validatePutNetworkParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putNetwork",
+		[]interface{}{value},
+	)
+}
+
+func (s *jsiiProxy_SandboxSpecOutputReference) PutStorage(value *SandboxSpecStorage) {
+	if err := s.validatePutStorageParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putStorage",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_SandboxSpecOutputReference) ResetCompute() {
 	_jsii_.InvokeVoid(
 		s,
@@ -500,6 +570,22 @@ func (s *jsiiProxy_SandboxSpecOutputReference) ResetEnvironment() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetEnvironment",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SandboxSpecOutputReference) ResetNetwork() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetNetwork",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SandboxSpecOutputReference) ResetStorage() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetStorage",
 		nil, // no parameters
 	)
 }

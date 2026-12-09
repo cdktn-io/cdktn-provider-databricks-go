@@ -36,8 +36,6 @@ type GenieAgentDefinitionInstructionsOutputReference interface {
 	SetInternalValue(val interface{})
 	JoinSpecs() GenieAgentDefinitionInstructionsJoinSpecsList
 	JoinSpecsInput() interface{}
-	SqlFunctions() GenieAgentDefinitionInstructionsSqlFunctionsList
-	SqlFunctionsInput() interface{}
 	SqlSnippets() GenieAgentDefinitionInstructionsSqlSnippetsOutputReference
 	SqlSnippetsInput() interface{}
 	// Experimental.
@@ -48,8 +46,8 @@ type GenieAgentDefinitionInstructionsOutputReference interface {
 	TerraformResource() cdktn.IInterpolatingParent
 	// Experimental.
 	SetTerraformResource(val cdktn.IInterpolatingParent)
-	TextInstructions() GenieAgentDefinitionInstructionsTextInstructionsList
-	TextInstructionsInput() interface{}
+	TextInstruction() GenieAgentDefinitionInstructionsTextInstructionOutputReference
+	TextInstructionInput() interface{}
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -76,14 +74,12 @@ type GenieAgentDefinitionInstructionsOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutExampleQuestionSqls(value interface{})
 	PutJoinSpecs(value interface{})
-	PutSqlFunctions(value interface{})
 	PutSqlSnippets(value *GenieAgentDefinitionInstructionsSqlSnippets)
-	PutTextInstructions(value interface{})
+	PutTextInstruction(value *GenieAgentDefinitionInstructionsTextInstruction)
 	ResetExampleQuestionSqls()
 	ResetJoinSpecs()
-	ResetSqlFunctions()
 	ResetSqlSnippets()
-	ResetTextInstructions()
+	ResetTextInstruction()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -189,26 +185,6 @@ func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) JoinSpecsInp
 	return returns
 }
 
-func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) SqlFunctions() GenieAgentDefinitionInstructionsSqlFunctionsList {
-	var returns GenieAgentDefinitionInstructionsSqlFunctionsList
-	_jsii_.Get(
-		j,
-		"sqlFunctions",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) SqlFunctionsInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"sqlFunctionsInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) SqlSnippets() GenieAgentDefinitionInstructionsSqlSnippetsOutputReference {
 	var returns GenieAgentDefinitionInstructionsSqlSnippetsOutputReference
 	_jsii_.Get(
@@ -249,21 +225,21 @@ func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) TerraformRes
 	return returns
 }
 
-func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) TextInstructions() GenieAgentDefinitionInstructionsTextInstructionsList {
-	var returns GenieAgentDefinitionInstructionsTextInstructionsList
+func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) TextInstruction() GenieAgentDefinitionInstructionsTextInstructionOutputReference {
+	var returns GenieAgentDefinitionInstructionsTextInstructionOutputReference
 	_jsii_.Get(
 		j,
-		"textInstructions",
+		"textInstruction",
 		&returns,
 	)
 	return returns
 }
 
-func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) TextInstructionsInput() interface{} {
+func (j *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) TextInstructionInput() interface{} {
 	var returns interface{}
 	_jsii_.Get(
 		j,
-		"textInstructionsInput",
+		"textInstructionInput",
 		&returns,
 	)
 	return returns
@@ -560,17 +536,6 @@ func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutJoinSpecs
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutSqlFunctions(value interface{}) {
-	if err := g.validatePutSqlFunctionsParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		g,
-		"putSqlFunctions",
-		[]interface{}{value},
-	)
-}
-
 func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutSqlSnippets(value *GenieAgentDefinitionInstructionsSqlSnippets) {
 	if err := g.validatePutSqlSnippetsParameters(value); err != nil {
 		panic(err)
@@ -582,13 +547,13 @@ func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutSqlSnippe
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutTextInstructions(value interface{}) {
-	if err := g.validatePutTextInstructionsParameters(value); err != nil {
+func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) PutTextInstruction(value *GenieAgentDefinitionInstructionsTextInstruction) {
+	if err := g.validatePutTextInstructionParameters(value); err != nil {
 		panic(err)
 	}
 	_jsii_.InvokeVoid(
 		g,
-		"putTextInstructions",
+		"putTextInstruction",
 		[]interface{}{value},
 	)
 }
@@ -609,14 +574,6 @@ func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetJoinSpe
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetSqlFunctions() {
-	_jsii_.InvokeVoid(
-		g,
-		"resetSqlFunctions",
-		nil, // no parameters
-	)
-}
-
 func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetSqlSnippets() {
 	_jsii_.InvokeVoid(
 		g,
@@ -625,10 +582,10 @@ func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetSqlSnip
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetTextInstructions() {
+func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) ResetTextInstruction() {
 	_jsii_.InvokeVoid(
 		g,
-		"resetTextInstructions",
+		"resetTextInstruction",
 		nil, // no parameters
 	)
 }

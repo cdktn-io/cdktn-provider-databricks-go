@@ -16,6 +16,9 @@ type JobTaskAiRuntimeTaskDeploymentsComputeOutputReference interface {
 	AcceleratorCount() *float64
 	SetAcceleratorCount(val *float64)
 	AcceleratorCountInput() *float64
+	AcceleratorPoolId() *string
+	SetAcceleratorPoolId(val *string)
+	AcceleratorPoolIdInput() *string
 	AcceleratorType() *string
 	SetAcceleratorType(val *string)
 	AcceleratorTypeInput() *string
@@ -73,6 +76,7 @@ type JobTaskAiRuntimeTaskDeploymentsComputeOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetAcceleratorPoolId()
 	ResetProvisionedCapacityId()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -104,6 +108,26 @@ func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) Accele
 	_jsii_.Get(
 		j,
 		"acceleratorCountInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) AcceleratorPoolId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"acceleratorPoolId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) AcceleratorPoolIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"acceleratorPoolIdInput",
 		&returns,
 	)
 	return returns
@@ -254,6 +278,17 @@ func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference)SetAcce
 	_jsii_.Set(
 		j,
 		"acceleratorCount",
+		val,
+	)
+}
+
+func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference)SetAcceleratorPoolId(val *string) {
+	if err := j.validateSetAcceleratorPoolIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"acceleratorPoolId",
 		val,
 	)
 }
@@ -519,6 +554,14 @@ func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) Interp
 	)
 
 	return returns
+}
+
+func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) ResetAcceleratorPoolId() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetAcceleratorPoolId",
+		nil, // no parameters
+	)
 }
 
 func (j *jsiiProxy_JobTaskAiRuntimeTaskDeploymentsComputeOutputReference) ResetProvisionedCapacityId() {

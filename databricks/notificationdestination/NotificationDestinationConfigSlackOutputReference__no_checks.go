@@ -79,6 +79,10 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSe
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSetOauthTokenWoParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }
@@ -92,6 +96,10 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSe
 }
 
 func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSetUrlSetParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) validateSetUrlWoParameters(val *string) error {
 	return nil
 }
 

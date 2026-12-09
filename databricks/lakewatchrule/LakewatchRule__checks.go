@@ -290,6 +290,17 @@ func (l *jsiiProxy_LakewatchRule) validatePutScheduleParameters(value *Lakewatch
 	return nil
 }
 
+func (l *jsiiProxy_LakewatchRule) validatePutStreamingParameters(value *LakewatchRuleStreaming) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchRule) validatePutTimerangeParameters(value *LakewatchRuleTimerange) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

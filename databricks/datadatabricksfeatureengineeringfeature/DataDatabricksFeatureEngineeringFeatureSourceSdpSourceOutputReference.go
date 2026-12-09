@@ -31,6 +31,8 @@ type DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference inter
 	DataframeSchema() *string
 	SetDataframeSchema(val *string)
 	DataframeSchemaInput() *string
+	DatePartition() DataDatabricksFeatureEngineeringFeatureSourceSdpSourceDatePartitionOutputReference
+	DatePartitionInput() interface{}
 	FilterCondition() *string
 	SetFilterCondition(val *string)
 	FilterConditionInput() *string
@@ -83,7 +85,9 @@ type DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference inter
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutDatePartition(value *DataDatabricksFeatureEngineeringFeatureSourceSdpSourceDatePartition)
 	ResetDataframeSchema()
+	ResetDatePartition()
 	ResetFilterCondition()
 	ResetInputTables()
 	ResetOutputTable()
@@ -149,6 +153,26 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputR
 	_jsii_.Get(
 		j,
 		"dataframeSchemaInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference) DatePartition() DataDatabricksFeatureEngineeringFeatureSourceSdpSourceDatePartitionOutputReference {
+	var returns DataDatabricksFeatureEngineeringFeatureSourceSdpSourceDatePartitionOutputReference
+	_jsii_.Get(
+		j,
+		"datePartition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference) DatePartitionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"datePartitionInput",
 		&returns,
 	)
 	return returns
@@ -639,10 +663,29 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputR
 	return returns
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference) PutDatePartition(value *DataDatabricksFeatureEngineeringFeatureSourceSdpSourceDatePartition) {
+	if err := d.validatePutDatePartitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putDatePartition",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference) ResetDataframeSchema() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetDataframeSchema",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceSdpSourceOutputReference) ResetDatePartition() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDatePartition",
 		nil, // no parameters
 	)
 }

@@ -32,14 +32,14 @@ type GenieAgentDefinitionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
-	DataSources() GenieAgentDefinitionDataSourcesOutputReference
-	DataSourcesInput() interface{}
 	// Experimental.
 	Fqn() *string
 	Instructions() GenieAgentDefinitionInstructionsOutputReference
 	InstructionsInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	Resources() GenieAgentDefinitionResourcesOutputReference
+	ResourcesInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -74,12 +74,12 @@ type GenieAgentDefinitionOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutBenchmarks(value *GenieAgentDefinitionBenchmarks)
 	PutConfig(value *GenieAgentDefinitionConfig)
-	PutDataSources(value *GenieAgentDefinitionDataSources)
 	PutInstructions(value *GenieAgentDefinitionInstructions)
+	PutResources(value *GenieAgentDefinitionResources)
 	ResetBenchmarks()
 	ResetConfig()
-	ResetDataSources()
 	ResetInstructions()
+	ResetResources()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -165,26 +165,6 @@ func (j *jsiiProxy_GenieAgentDefinitionOutputReference) CreationStack() *[]*stri
 	return returns
 }
 
-func (j *jsiiProxy_GenieAgentDefinitionOutputReference) DataSources() GenieAgentDefinitionDataSourcesOutputReference {
-	var returns GenieAgentDefinitionDataSourcesOutputReference
-	_jsii_.Get(
-		j,
-		"dataSources",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_GenieAgentDefinitionOutputReference) DataSourcesInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"dataSourcesInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_GenieAgentDefinitionOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -220,6 +200,26 @@ func (j *jsiiProxy_GenieAgentDefinitionOutputReference) InternalValue() interfac
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GenieAgentDefinitionOutputReference) Resources() GenieAgentDefinitionResourcesOutputReference {
+	var returns GenieAgentDefinitionResourcesOutputReference
+	_jsii_.Get(
+		j,
+		"resources",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_GenieAgentDefinitionOutputReference) ResourcesInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"resourcesInput",
 		&returns,
 	)
 	return returns
@@ -536,17 +536,6 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) PutConfig(value *GenieAg
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) PutDataSources(value *GenieAgentDefinitionDataSources) {
-	if err := g.validatePutDataSourcesParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		g,
-		"putDataSources",
-		[]interface{}{value},
-	)
-}
-
 func (g *jsiiProxy_GenieAgentDefinitionOutputReference) PutInstructions(value *GenieAgentDefinitionInstructions) {
 	if err := g.validatePutInstructionsParameters(value); err != nil {
 		panic(err)
@@ -554,6 +543,17 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) PutInstructions(value *G
 	_jsii_.InvokeVoid(
 		g,
 		"putInstructions",
+		[]interface{}{value},
+	)
+}
+
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) PutResources(value *GenieAgentDefinitionResources) {
+	if err := g.validatePutResourcesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"putResources",
 		[]interface{}{value},
 	)
 }
@@ -574,18 +574,18 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) ResetConfig() {
 	)
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) ResetDataSources() {
-	_jsii_.InvokeVoid(
-		g,
-		"resetDataSources",
-		nil, // no parameters
-	)
-}
-
 func (g *jsiiProxy_GenieAgentDefinitionOutputReference) ResetInstructions() {
 	_jsii_.InvokeVoid(
 		g,
 		"resetInstructions",
+		nil, // no parameters
+	)
+}
+
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) ResetResources() {
+	_jsii_.InvokeVoid(
+		g,
+		"resetResources",
 		nil, // no parameters
 	)
 }

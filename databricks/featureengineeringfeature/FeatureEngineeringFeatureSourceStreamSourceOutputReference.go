@@ -31,6 +31,8 @@ type FeatureEngineeringFeatureSourceStreamSourceOutputReference interface {
 	DataframeSchema() *string
 	SetDataframeSchema(val *string)
 	DataframeSchemaInput() *string
+	DatePartition() FeatureEngineeringFeatureSourceStreamSourceDatePartitionOutputReference
+	DatePartitionInput() interface{}
 	FilterCondition() *string
 	SetFilterCondition(val *string)
 	FilterConditionInput() *string
@@ -76,7 +78,9 @@ type FeatureEngineeringFeatureSourceStreamSourceOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutDatePartition(value *FeatureEngineeringFeatureSourceStreamSourceDatePartition)
 	ResetDataframeSchema()
+	ResetDatePartition()
 	ResetFilterCondition()
 	ResetTransformationSql()
 	// Produce the Token's value at resolution time.
@@ -139,6 +143,26 @@ func (j *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) D
 	_jsii_.Get(
 		j,
 		"dataframeSchemaInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) DatePartition() FeatureEngineeringFeatureSourceStreamSourceDatePartitionOutputReference {
+	var returns FeatureEngineeringFeatureSourceStreamSourceDatePartitionOutputReference
+	_jsii_.Get(
+		j,
+		"datePartition",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) DatePartitionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"datePartitionInput",
 		&returns,
 	)
 	return returns
@@ -557,10 +581,29 @@ func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) I
 	return returns
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) PutDatePartition(value *FeatureEngineeringFeatureSourceStreamSourceDatePartition) {
+	if err := f.validatePutDatePartitionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		f,
+		"putDatePartition",
+		[]interface{}{value},
+	)
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) ResetDataframeSchema() {
 	_jsii_.InvokeVoid(
 		f,
 		"resetDataframeSchema",
+		nil, // no parameters
+	)
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) ResetDatePartition() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetDatePartition",
 		nil, // no parameters
 	)
 }

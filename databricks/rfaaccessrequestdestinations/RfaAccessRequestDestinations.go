@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations}.
 type RfaAccessRequestDestinations interface {
 	cdktn.TerraformResource
 	AreAnyDestinationsHidden() cdktn.IResolvable
@@ -71,6 +71,8 @@ type RfaAccessRequestDestinations interface {
 	TerraformMetaArguments() *map[string]interface{}
 	// Experimental.
 	TerraformResourceType() *string
+	UrlConfiguration() RfaAccessRequestDestinationsUrlConfigurationOutputReference
+	UrlConfigurationInput() interface{}
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -153,6 +155,7 @@ type RfaAccessRequestDestinations interface {
 	PutDestinations(value interface{})
 	PutProviderConfig(value *RfaAccessRequestDestinationsProviderConfig)
 	PutSecurable(value *RfaAccessRequestDestinationsSecurable)
+	PutUrlConfiguration(value *RfaAccessRequestDestinationsUrlConfiguration)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -171,6 +174,7 @@ type RfaAccessRequestDestinations interface {
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProviderConfig()
+	ResetUrlConfiguration()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -458,8 +462,28 @@ func (j *jsiiProxy_RfaAccessRequestDestinations) TerraformResourceType() *string
 	return returns
 }
 
+func (j *jsiiProxy_RfaAccessRequestDestinations) UrlConfiguration() RfaAccessRequestDestinationsUrlConfigurationOutputReference {
+	var returns RfaAccessRequestDestinationsUrlConfigurationOutputReference
+	_jsii_.Get(
+		j,
+		"urlConfiguration",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Resource.
+func (j *jsiiProxy_RfaAccessRequestDestinations) UrlConfigurationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"urlConfigurationInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Resource.
 func NewRfaAccessRequestDestinations(scope constructs.Construct, id *string, config *RfaAccessRequestDestinationsConfig) RfaAccessRequestDestinations {
 	_init_.Initialize()
 
@@ -477,7 +501,7 @@ func NewRfaAccessRequestDestinations(scope constructs.Construct, id *string, con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations databricks_rfa_access_request_destinations} Resource.
 func NewRfaAccessRequestDestinations_Override(r RfaAccessRequestDestinations, scope constructs.Construct, id *string, config *RfaAccessRequestDestinationsConfig) {
 	_init_.Initialize()
 
@@ -958,6 +982,17 @@ func (r *jsiiProxy_RfaAccessRequestDestinations) PutSecurable(value *RfaAccessRe
 	)
 }
 
+func (r *jsiiProxy_RfaAccessRequestDestinations) PutUrlConfiguration(value *RfaAccessRequestDestinationsUrlConfiguration) {
+	if err := r.validatePutUrlConfigurationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		r,
+		"putUrlConfiguration",
+		[]interface{}{value},
+	)
+}
+
 func (r *jsiiProxy_RfaAccessRequestDestinations) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := r.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -989,6 +1024,14 @@ func (r *jsiiProxy_RfaAccessRequestDestinations) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_RfaAccessRequestDestinations) ResetUrlConfiguration() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetUrlConfiguration",
 		nil, // no parameters
 	)
 }

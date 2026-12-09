@@ -30,6 +30,9 @@ type FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference in
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IgnoreNulls() interface{}
+	SetIgnoreNulls(val interface{})
+	IgnoreNullsInput() interface{}
 	Input() *string
 	SetInput(val *string)
 	InputInput() *string
@@ -67,6 +70,7 @@ type FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference in
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetIgnoreNulls()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -117,6 +121,26 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutp
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference) IgnoreNulls() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNulls",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference) IgnoreNullsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNullsInput",
 		&returns,
 	)
 	return returns
@@ -218,6 +242,17 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutp
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference)SetIgnoreNulls(val interface{}) {
+	if err := j.validateSetIgnoreNullsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNulls",
 		val,
 	)
 }
@@ -450,6 +485,14 @@ func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutp
 	)
 
 	return returns
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference) ResetIgnoreNulls() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetIgnoreNulls",
+		nil, // no parameters
+	)
 }
 
 func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

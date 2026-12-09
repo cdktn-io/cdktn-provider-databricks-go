@@ -5,9 +5,13 @@ package datadatabrickssandboxes
 
 
 type DataDatabricksSandboxesSandboxesSpec struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#compute DataDatabricksSandboxes#compute}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#compute DataDatabricksSandboxes#compute}.
 	Compute *DataDatabricksSandboxesSandboxesSpecCompute `field:"optional" json:"compute" yaml:"compute"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/sandboxes#environment DataDatabricksSandboxes#environment}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#environment DataDatabricksSandboxes#environment}.
 	Environment *DataDatabricksSandboxesSandboxesSpecEnvironment `field:"optional" json:"environment" yaml:"environment"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#network DataDatabricksSandboxes#network}.
+	Network *DataDatabricksSandboxesSandboxesSpecNetwork `field:"optional" json:"network" yaml:"network"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#storage DataDatabricksSandboxes#storage}.
+	Storage *DataDatabricksSandboxesSandboxesSpecStorage `field:"optional" json:"storage" yaml:"storage"`
 }
 

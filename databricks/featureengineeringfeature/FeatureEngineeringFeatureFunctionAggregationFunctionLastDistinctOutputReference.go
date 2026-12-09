@@ -30,6 +30,9 @@ type FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputRefer
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IgnoreNulls() interface{}
+	SetIgnoreNulls(val interface{})
+	IgnoreNullsInput() interface{}
 	Input() *string
 	SetInput(val *string)
 	InputInput() *string
@@ -70,6 +73,7 @@ type FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputRefer
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetIgnoreNulls()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -120,6 +124,26 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDisti
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputReference) IgnoreNulls() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNulls",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputReference) IgnoreNullsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNullsInput",
 		&returns,
 	)
 	return returns
@@ -241,6 +265,17 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDisti
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputReference)SetIgnoreNulls(val interface{}) {
+	if err := j.validateSetIgnoreNullsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNulls",
 		val,
 	)
 }
@@ -484,6 +519,14 @@ func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDisti
 	)
 
 	return returns
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputReference) ResetIgnoreNulls() {
+	_jsii_.InvokeVoid(
+		f,
+		"resetIgnoreNulls",
+		nil, // no parameters
+	)
 }
 
 func (f *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionLastDistinctOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

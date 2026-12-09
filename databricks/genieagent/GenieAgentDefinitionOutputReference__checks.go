@@ -115,7 +115,7 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutConfigParamet
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutDataSourcesParameters(value *GenieAgentDefinitionDataSources) error {
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *GenieAgentDefinitionInstructions) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -126,7 +126,7 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutDataSourcesPa
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *GenieAgentDefinitionInstructions) error {
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutResourcesParameters(value *GenieAgentDefinitionResources) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}

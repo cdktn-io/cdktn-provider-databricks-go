@@ -55,11 +55,11 @@ func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutConfigParamet
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutDataSourcesParameters(value *GenieAgentDefinitionDataSources) error {
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *GenieAgentDefinitionInstructions) error {
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *GenieAgentDefinitionInstructions) error {
+func (g *jsiiProxy_GenieAgentDefinitionOutputReference) validatePutResourcesParameters(value *GenieAgentDefinitionResources) error {
 	return nil
 }
 

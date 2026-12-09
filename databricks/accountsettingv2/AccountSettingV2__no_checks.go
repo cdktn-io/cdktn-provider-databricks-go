@@ -139,6 +139,10 @@ func (a *jsiiProxy_AccountSettingV2) validatePutPersonalComputeParameters(value 
 	return nil
 }
 
+func (a *jsiiProxy_AccountSettingV2) validatePutRepoAllowlistPermissionParameters(value *AccountSettingV2RepoAllowlistPermission) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccountSettingV2) validatePutRestrictWorkspaceAdminsParameters(value *AccountSettingV2RestrictWorkspaceAdmins) error {
 	return nil
 }

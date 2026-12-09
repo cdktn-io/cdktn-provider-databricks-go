@@ -47,6 +47,10 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceIcebergTableSour
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) validatePutDatePartitionParameters(value *DataDatabricksFeatureEngineeringFeatureSourceIcebergTableSourceDatePartition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceIcebergTableSourceOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

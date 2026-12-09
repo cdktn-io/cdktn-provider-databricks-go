@@ -143,6 +143,10 @@ func (w *jsiiProxy_WorkspaceSettingV2) validatePutProviderConfigParameters(value
 	return nil
 }
 
+func (w *jsiiProxy_WorkspaceSettingV2) validatePutRepoAllowlistPermissionParameters(value *WorkspaceSettingV2RepoAllowlistPermission) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceSettingV2) validatePutRestrictWorkspaceAdminsParameters(value *WorkspaceSettingV2RestrictWorkspaceAdmins) error {
 	return nil
 }

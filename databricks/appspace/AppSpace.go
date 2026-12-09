@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/app_space databricks_app_space}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/app_space databricks_app_space}.
 type AppSpace interface {
 	cdktn.TerraformResource
 	AssumeGroupId() *string
@@ -76,6 +76,7 @@ type AppSpace interface {
 	ServicePrincipalClientId() *string
 	ServicePrincipalId() *float64
 	ServicePrincipalName() *string
+	SpaceType() *string
 	Status() AppSpaceStatusOutputReference
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
@@ -531,6 +532,16 @@ func (j *jsiiProxy_AppSpace) ServicePrincipalName() *string {
 	return returns
 }
 
+func (j *jsiiProxy_AppSpace) SpaceType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"spaceType",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_AppSpace) Status() AppSpaceStatusOutputReference {
 	var returns AppSpaceStatusOutputReference
 	_jsii_.Get(
@@ -632,7 +643,7 @@ func (j *jsiiProxy_AppSpace) UserApiScopesInput() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/app_space databricks_app_space} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/app_space databricks_app_space} Resource.
 func NewAppSpace(scope constructs.Construct, id *string, config *AppSpaceConfig) AppSpace {
 	_init_.Initialize()
 
@@ -650,7 +661,7 @@ func NewAppSpace(scope constructs.Construct, id *string, config *AppSpaceConfig)
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/app_space databricks_app_space} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/app_space databricks_app_space} Resource.
 func NewAppSpace_Override(a AppSpace, scope constructs.Construct, id *string, config *AppSpaceConfig) {
 	_init_.Initialize()
 

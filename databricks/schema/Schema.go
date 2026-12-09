@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema databricks_schema}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema databricks_schema}.
 type Schema interface {
 	cdktn.TerraformResource
 	CatalogName() *string
@@ -85,6 +85,8 @@ type Schema interface {
 	// Experimental.
 	RawOverrides() interface{}
 	SchemaId() *string
+	SecretStorage() SchemaSecretStorageOutputReference
+	SecretStorageInput() *SchemaSecretStorage
 	StorageRoot() *string
 	SetStorageRoot(val *string)
 	StorageRootInput() *string
@@ -174,6 +176,7 @@ type Schema interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutProviderConfig(value *SchemaProviderConfig)
+	PutSecretStorage(value *SchemaSecretStorage)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -198,6 +201,7 @@ type Schema interface {
 	ResetOwner()
 	ResetProperties()
 	ResetProviderConfig()
+	ResetSecretStorage()
 	ResetStorageRoot()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -566,6 +570,26 @@ func (j *jsiiProxy_Schema) SchemaId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Schema) SecretStorage() SchemaSecretStorageOutputReference {
+	var returns SchemaSecretStorageOutputReference
+	_jsii_.Get(
+		j,
+		"secretStorage",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Schema) SecretStorageInput() *SchemaSecretStorage {
+	var returns *SchemaSecretStorage
+	_jsii_.Get(
+		j,
+		"secretStorageInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Schema) StorageRoot() *string {
 	var returns *string
 	_jsii_.Get(
@@ -617,7 +641,7 @@ func (j *jsiiProxy_Schema) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema databricks_schema} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema databricks_schema} Resource.
 func NewSchema(scope constructs.Construct, id *string, config *SchemaConfig) Schema {
 	_init_.Initialize()
 
@@ -635,7 +659,7 @@ func NewSchema(scope constructs.Construct, id *string, config *SchemaConfig) Sch
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/schema databricks_schema} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/schema databricks_schema} Resource.
 func NewSchema_Override(s Schema, scope constructs.Construct, id *string, config *SchemaConfig) {
 	_init_.Initialize()
 
@@ -1204,6 +1228,17 @@ func (s *jsiiProxy_Schema) PutProviderConfig(value *SchemaProviderConfig) {
 	)
 }
 
+func (s *jsiiProxy_Schema) PutSecretStorage(value *SchemaSecretStorage) {
+	if err := s.validatePutSecretStorageParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putSecretStorage",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_Schema) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := s.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1283,6 +1318,14 @@ func (s *jsiiProxy_Schema) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_Schema) ResetSecretStorage() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetSecretStorage",
 		nil, // no parameters
 	)
 }

@@ -127,6 +127,10 @@ func (j *jsiiProxy_Permissions) validateSetClusterPolicyIdParameters(val *string
 	return nil
 }
 
+func (j *jsiiProxy_Permissions) validateSetComputePolicyIdParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_Permissions) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -144,6 +148,14 @@ func (j *jsiiProxy_Permissions) validateSetDatabaseInstanceNameParameters(val *s
 }
 
 func (j *jsiiProxy_Permissions) validateSetDatabaseProjectNameParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Permissions) validateSetDefaultComputePolicyParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Permissions) validateSetDefaultServerlessComputeParameters(val *string) error {
 	return nil
 }
 
@@ -208,6 +220,10 @@ func (j *jsiiProxy_Permissions) validateSetRepoIdParameters(val *string) error {
 }
 
 func (j *jsiiProxy_Permissions) validateSetRepoPathParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Permissions) validateSetServerlessComputeIdParameters(val *string) error {
 	return nil
 }
 

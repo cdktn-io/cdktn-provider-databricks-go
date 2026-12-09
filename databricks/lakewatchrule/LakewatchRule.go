@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/lakewatch_rule databricks_lakewatch_rule}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_rule databricks_lakewatch_rule}.
 type LakewatchRule interface {
 	cdktn.TerraformResource
 	Annotations() *map[string]*string
@@ -123,6 +123,8 @@ type LakewatchRule interface {
 	SetSeverity(val *string)
 	SeverityInput() *string
 	Status() LakewatchRuleStatusOutputReference
+	Streaming() LakewatchRuleStreamingOutputReference
+	StreamingInput() interface{}
 	SuppressUntilTime() *string
 	SetSuppressUntilTime(val *string)
 	SuppressUntilTimeInput() *string
@@ -221,6 +223,7 @@ type LakewatchRule interface {
 	PutOutput(value *LakewatchRuleOutput)
 	PutProviderConfig(value *LakewatchRuleProviderConfig)
 	PutSchedule(value *LakewatchRuleSchedule)
+	PutStreaming(value *LakewatchRuleStreaming)
 	PutTimerange(value *LakewatchRuleTimerange)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
@@ -251,6 +254,8 @@ type LakewatchRule interface {
 	ResetReferences()
 	ResetRunAsPrincipal()
 	ResetRunbook()
+	ResetSchedule()
+	ResetStreaming()
 	ResetSuppressUntilTime()
 	ResetTimerange()
 	SynthesizeAttributes() *map[string]interface{}
@@ -940,6 +945,26 @@ func (j *jsiiProxy_LakewatchRule) Status() LakewatchRuleStatusOutputReference {
 	return returns
 }
 
+func (j *jsiiProxy_LakewatchRule) Streaming() LakewatchRuleStreamingOutputReference {
+	var returns LakewatchRuleStreamingOutputReference
+	_jsii_.Get(
+		j,
+		"streaming",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchRule) StreamingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"streamingInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LakewatchRule) SuppressUntilTime() *string {
 	var returns *string
 	_jsii_.Get(
@@ -1041,7 +1066,7 @@ func (j *jsiiProxy_LakewatchRule) Version() *float64 {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/lakewatch_rule databricks_lakewatch_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_rule databricks_lakewatch_rule} Resource.
 func NewLakewatchRule(scope constructs.Construct, id *string, config *LakewatchRuleConfig) LakewatchRule {
 	_init_.Initialize()
 
@@ -1059,7 +1084,7 @@ func NewLakewatchRule(scope constructs.Construct, id *string, config *LakewatchR
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/lakewatch_rule databricks_lakewatch_rule} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_rule databricks_lakewatch_rule} Resource.
 func NewLakewatchRule_Override(l LakewatchRule, scope constructs.Construct, id *string, config *LakewatchRuleConfig) {
 	_init_.Initialize()
 
@@ -1738,6 +1763,17 @@ func (l *jsiiProxy_LakewatchRule) PutSchedule(value *LakewatchRuleSchedule) {
 	)
 }
 
+func (l *jsiiProxy_LakewatchRule) PutStreaming(value *LakewatchRuleStreaming) {
+	if err := l.validatePutStreamingParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"putStreaming",
+		[]interface{}{value},
+	)
+}
+
 func (l *jsiiProxy_LakewatchRule) PutTimerange(value *LakewatchRuleTimerange) {
 	if err := l.validatePutTimerangeParameters(value); err != nil {
 		panic(err)
@@ -1868,6 +1904,22 @@ func (l *jsiiProxy_LakewatchRule) ResetRunbook() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetRunbook",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LakewatchRule) ResetSchedule() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetSchedule",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LakewatchRule) ResetStreaming() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetStreaming",
 		nil, // no parameters
 	)
 }

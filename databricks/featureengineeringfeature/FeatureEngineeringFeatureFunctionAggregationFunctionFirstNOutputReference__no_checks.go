@@ -59,6 +59,10 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOut
 	return nil
 }
 
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputReference) validateSetIgnoreNullsParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionFirstNOutputReference) validateSetInputParameters(val *string) error {
 	return nil
 }

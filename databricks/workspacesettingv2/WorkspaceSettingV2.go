@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2}.
 type WorkspaceSettingV2 interface {
 	cdktn.TerraformResource
 	AibiDashboardEmbeddingAccessPolicy() WorkspaceSettingV2AibiDashboardEmbeddingAccessPolicyOutputReference
@@ -56,6 +56,7 @@ type WorkspaceSettingV2 interface {
 	EffectiveOperationalEmailCustomRecipient() WorkspaceSettingV2EffectiveOperationalEmailCustomRecipientOutputReference
 	EffectivePersonalCompute() WorkspaceSettingV2EffectivePersonalComputeOutputReference
 	EffectivePersonalComputeInput() interface{}
+	EffectiveRepoAllowlistPermission() WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference
 	EffectiveRestrictWorkspaceAdmins() WorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	EffectiveRestrictWorkspaceAdminsInput() interface{}
 	EffectiveStringVal() WorkspaceSettingV2EffectiveStringValOutputReference
@@ -97,6 +98,8 @@ type WorkspaceSettingV2 interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	RepoAllowlistPermission() WorkspaceSettingV2RepoAllowlistPermissionOutputReference
+	RepoAllowlistPermissionInput() interface{}
 	RestrictWorkspaceAdmins() WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference
 	RestrictWorkspaceAdminsInput() interface{}
 	StringVal() WorkspaceSettingV2StringValOutputReference
@@ -206,6 +209,7 @@ type WorkspaceSettingV2 interface {
 	PutOperationalEmailCustomRecipient(value *WorkspaceSettingV2OperationalEmailCustomRecipient)
 	PutPersonalCompute(value *WorkspaceSettingV2PersonalCompute)
 	PutProviderConfig(value *WorkspaceSettingV2ProviderConfig)
+	PutRepoAllowlistPermission(value *WorkspaceSettingV2RepoAllowlistPermission)
 	PutRestrictWorkspaceAdmins(value *WorkspaceSettingV2RestrictWorkspaceAdmins)
 	PutStringVal(value *WorkspaceSettingV2StringVal)
 	PutWorkspaceDashboardTheme(value *WorkspaceSettingV2WorkspaceDashboardTheme)
@@ -243,6 +247,7 @@ type WorkspaceSettingV2 interface {
 	ResetOverrideLogicalId()
 	ResetPersonalCompute()
 	ResetProviderConfig()
+	ResetRepoAllowlistPermission()
 	ResetRestrictWorkspaceAdmins()
 	ResetStringVal()
 	ResetWorkspaceDashboardTheme()
@@ -574,6 +579,16 @@ func (j *jsiiProxy_WorkspaceSettingV2) EffectivePersonalComputeInput() interface
 	return returns
 }
 
+func (j *jsiiProxy_WorkspaceSettingV2) EffectiveRepoAllowlistPermission() WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference {
+	var returns WorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveRepoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_WorkspaceSettingV2) EffectiveRestrictWorkspaceAdmins() WorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference {
 	var returns WorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -814,6 +829,26 @@ func (j *jsiiProxy_WorkspaceSettingV2) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_WorkspaceSettingV2) RepoAllowlistPermission() WorkspaceSettingV2RepoAllowlistPermissionOutputReference {
+	var returns WorkspaceSettingV2RepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"repoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkspaceSettingV2) RepoAllowlistPermissionInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"repoAllowlistPermissionInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_WorkspaceSettingV2) RestrictWorkspaceAdmins() WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference {
 	var returns WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -925,7 +960,7 @@ func (j *jsiiProxy_WorkspaceSettingV2) WorkspaceLabelInput() interface{} {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2} Resource.
 func NewWorkspaceSettingV2(scope constructs.Construct, id *string, config *WorkspaceSettingV2Config) WorkspaceSettingV2 {
 	_init_.Initialize()
 
@@ -943,7 +978,7 @@ func NewWorkspaceSettingV2(scope constructs.Construct, id *string, config *Works
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/workspace_setting_v2 databricks_workspace_setting_v2} Resource.
 func NewWorkspaceSettingV2_Override(w WorkspaceSettingV2, scope constructs.Construct, id *string, config *WorkspaceSettingV2Config) {
 	_init_.Initialize()
 
@@ -1578,6 +1613,17 @@ func (w *jsiiProxy_WorkspaceSettingV2) PutProviderConfig(value *WorkspaceSetting
 	)
 }
 
+func (w *jsiiProxy_WorkspaceSettingV2) PutRepoAllowlistPermission(value *WorkspaceSettingV2RepoAllowlistPermission) {
+	if err := w.validatePutRepoAllowlistPermissionParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		w,
+		"putRepoAllowlistPermission",
+		[]interface{}{value},
+	)
+}
+
 func (w *jsiiProxy_WorkspaceSettingV2) PutRestrictWorkspaceAdmins(value *WorkspaceSettingV2RestrictWorkspaceAdmins) {
 	if err := w.validatePutRestrictWorkspaceAdminsParameters(value); err != nil {
 		panic(err)
@@ -1773,6 +1819,14 @@ func (w *jsiiProxy_WorkspaceSettingV2) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		w,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (w *jsiiProxy_WorkspaceSettingV2) ResetRepoAllowlistPermission() {
+	_jsii_.InvokeVoid(
+		w,
+		"resetRepoAllowlistPermission",
 		nil, // no parameters
 	)
 }

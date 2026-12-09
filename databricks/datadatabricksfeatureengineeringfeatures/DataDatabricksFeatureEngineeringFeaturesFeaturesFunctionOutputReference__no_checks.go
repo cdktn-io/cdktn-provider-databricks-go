@@ -63,6 +63,14 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutpu
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) validatePutLookupParameters(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookup) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) validatePutSecondaryKeysParameters(value *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionSecondaryKeys) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

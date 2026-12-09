@@ -166,6 +166,14 @@ func (j *jsiiProxy_DataDatabricksSandboxSpecComputeOutputReference) validateSetC
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksSandboxSpecComputeOutputReference) validateSetCpuParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksSandboxSpecComputeOutputReference) validateSetInactivityTimeoutParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -193,6 +201,14 @@ func (j *jsiiProxy_DataDatabricksSandboxSpecComputeOutputReference) validateSetI
 		if !_jsii_.IsAnonymousProxy(val) {
 			return fmt.Errorf("parameter val must be one of the allowed types: cdktn.IResolvable, *DataDatabricksSandboxSpecCompute; received %#v (a %T)", val, val)
 		}
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxSpecComputeOutputReference) validateSetMemoryMibParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
 	}
 
 	return nil

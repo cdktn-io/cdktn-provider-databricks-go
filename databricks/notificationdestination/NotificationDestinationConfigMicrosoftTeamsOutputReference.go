@@ -25,6 +25,11 @@ type NotificationDestinationConfigMicrosoftTeamsOutputReference interface {
 	AuthSecretSet() interface{}
 	SetAuthSecretSet(val interface{})
 	AuthSecretSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	AuthSecretWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetAuthSecretWo(val *string)
+	AuthSecretWoInput() *string
 	ChannelUrl() *string
 	SetChannelUrl(val *string)
 	ChannelUrlInput() *string
@@ -70,6 +75,11 @@ type NotificationDestinationConfigMicrosoftTeamsOutputReference interface {
 	UrlSet() interface{}
 	SetUrlSet(val interface{})
 	UrlSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	UrlWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetUrlWo(val *string)
+	UrlWoInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -98,12 +108,14 @@ type NotificationDestinationConfigMicrosoftTeamsOutputReference interface {
 	ResetAppIdSet()
 	ResetAuthSecret()
 	ResetAuthSecretSet()
+	ResetAuthSecretWo()
 	ResetChannelUrl()
 	ResetChannelUrlSet()
 	ResetTenantId()
 	ResetTenantIdSet()
 	ResetUrl()
 	ResetUrlSet()
+	ResetUrlWo()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -194,6 +206,26 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) A
 	_jsii_.Get(
 		j,
 		"authSecretSetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) AuthSecretWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"authSecretWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) AuthSecretWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"authSecretWoInput",
 		&returns,
 	)
 	return returns
@@ -389,6 +421,26 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) U
 	return returns
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) UrlWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) UrlWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWoInput",
+		&returns,
+	)
+	return returns
+}
+
 
 func NewNotificationDestinationConfigMicrosoftTeamsOutputReference(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) NotificationDestinationConfigMicrosoftTeamsOutputReference {
 	_init_.Initialize()
@@ -457,6 +509,17 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference)Se
 	_jsii_.Set(
 		j,
 		"authSecretSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference)SetAuthSecretWo(val *string) {
+	if err := j.validateSetAuthSecretWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"authSecretWo",
 		val,
 	)
 }
@@ -578,6 +641,17 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference)Se
 	_jsii_.Set(
 		j,
 		"urlSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference)SetUrlWo(val *string) {
+	if err := j.validateSetUrlWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"urlWo",
 		val,
 	)
 }
@@ -800,6 +874,14 @@ func (n *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) R
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) ResetAuthSecretWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetAuthSecretWo",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) ResetChannelUrl() {
 	_jsii_.InvokeVoid(
 		n,
@@ -844,6 +926,14 @@ func (n *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) R
 	_jsii_.InvokeVoid(
 		n,
 		"resetUrlSet",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) ResetUrlWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetUrlWo",
 		nil, // no parameters
 	)
 }

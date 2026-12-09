@@ -47,6 +47,10 @@ func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) v
 	return nil
 }
 
+func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) validatePutDatePartitionParameters(value *FeatureEngineeringFeatureSourceStreamSourceDatePartition) error {
+	return nil
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeatureSourceStreamSourceOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

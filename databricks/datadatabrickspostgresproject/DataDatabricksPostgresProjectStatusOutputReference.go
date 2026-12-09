@@ -26,6 +26,7 @@ type DataDatabricksPostgresProjectStatusOutputReference interface {
 	// Experimental.
 	SetComplexObjectIsFromSet(val *bool)
 	ComputeLastActiveTime() *string
+	ComputePolicyId() *string
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
 	// If this returns an empty array the stack will not be attached.
@@ -137,6 +138,16 @@ func (j *jsiiProxy_DataDatabricksPostgresProjectStatusOutputReference) ComputeLa
 	_jsii_.Get(
 		j,
 		"computeLastActiveTime",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksPostgresProjectStatusOutputReference) ComputePolicyId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computePolicyId",
 		&returns,
 	)
 	return returns

@@ -76,6 +76,8 @@ type DataDatabricksSchemaSchemaInfoOutputReference interface {
 	SchemaId() *string
 	SetSchemaId(val *string)
 	SchemaIdInput() *string
+	SecretStorage() DataDatabricksSchemaSchemaInfoSecretStorageOutputReference
+	SecretStorageInput() *DataDatabricksSchemaSchemaInfoSecretStorage
 	StorageLocation() *string
 	SetStorageLocation(val *string)
 	StorageLocationInput() *string
@@ -121,6 +123,7 @@ type DataDatabricksSchemaSchemaInfoOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutEffectivePredictiveOptimizationFlag(value *DataDatabricksSchemaSchemaInfoEffectivePredictiveOptimizationFlag)
+	PutSecretStorage(value *DataDatabricksSchemaSchemaInfoSecretStorage)
 	ResetBrowseOnly()
 	ResetCatalogName()
 	ResetCatalogType()
@@ -136,6 +139,7 @@ type DataDatabricksSchemaSchemaInfoOutputReference interface {
 	ResetOwner()
 	ResetProperties()
 	ResetSchemaId()
+	ResetSecretStorage()
 	ResetStorageLocation()
 	ResetStorageRoot()
 	ResetUpdatedAt()
@@ -500,6 +504,26 @@ func (j *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) SchemaIdInput(
 	_jsii_.Get(
 		j,
 		"schemaIdInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) SecretStorage() DataDatabricksSchemaSchemaInfoSecretStorageOutputReference {
+	var returns DataDatabricksSchemaSchemaInfoSecretStorageOutputReference
+	_jsii_.Get(
+		j,
+		"secretStorage",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) SecretStorageInput() *DataDatabricksSchemaSchemaInfoSecretStorage {
+	var returns *DataDatabricksSchemaSchemaInfoSecretStorage
+	_jsii_.Get(
+		j,
+		"secretStorageInput",
 		&returns,
 	)
 	return returns
@@ -1083,6 +1107,17 @@ func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) PutEffectivePr
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) PutSecretStorage(value *DataDatabricksSchemaSchemaInfoSecretStorage) {
+	if err := d.validatePutSecretStorageParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putSecretStorage",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) ResetBrowseOnly() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1199,6 +1234,14 @@ func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) ResetSchemaId(
 	_jsii_.InvokeVoid(
 		d,
 		"resetSchemaId",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSchemaSchemaInfoOutputReference) ResetSecretStorage() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetSecretStorage",
 		nil, // no parameters
 	)
 }

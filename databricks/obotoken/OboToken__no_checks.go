@@ -119,6 +119,10 @@ func (j *jsiiProxy_OboToken) validateSetCountParameters(val interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_OboToken) validateSetDisableAutoscopingParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_OboToken) validateSetIdParameters(val *string) error {
 	return nil
 }
@@ -132,6 +136,10 @@ func (j *jsiiProxy_OboToken) validateSetLifetimeSecondsParameters(val *float64) 
 }
 
 func (j *jsiiProxy_OboToken) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_OboToken) validateSetScopesParameters(val *[]*string) error {
 	return nil
 }
 

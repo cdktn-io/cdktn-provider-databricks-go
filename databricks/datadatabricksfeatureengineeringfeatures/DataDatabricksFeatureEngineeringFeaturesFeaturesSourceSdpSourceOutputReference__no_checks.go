@@ -47,6 +47,10 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesSourceSdpSour
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesSourceSdpSourceOutputReference) validatePutDatePartitionParameters(value *DataDatabricksFeatureEngineeringFeaturesFeaturesSourceSdpSourceDatePartition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesSourceSdpSourceOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

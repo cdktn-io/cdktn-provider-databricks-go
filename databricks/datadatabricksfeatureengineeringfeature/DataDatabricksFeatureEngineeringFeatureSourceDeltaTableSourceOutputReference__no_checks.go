@@ -47,6 +47,10 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceDeltaTableSource
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) validatePutDatePartitionParameters(value *DataDatabricksFeatureEngineeringFeatureSourceDeltaTableSourceDatePartition) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureSourceDeltaTableSourceOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

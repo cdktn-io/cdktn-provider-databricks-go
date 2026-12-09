@@ -391,6 +391,17 @@ func (w *jsiiProxy_WorkspaceSettingV2) validatePutProviderConfigParameters(value
 	return nil
 }
 
+func (w *jsiiProxy_WorkspaceSettingV2) validatePutRepoAllowlistPermissionParameters(value *WorkspaceSettingV2RepoAllowlistPermission) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceSettingV2) validatePutRestrictWorkspaceAdminsParameters(value *WorkspaceSettingV2RestrictWorkspaceAdmins) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

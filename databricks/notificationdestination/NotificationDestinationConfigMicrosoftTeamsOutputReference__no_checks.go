@@ -67,6 +67,10 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) validateSetAuthSecretWoParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) validateSetChannelUrlParameters(val *string) error {
 	return nil
 }
@@ -108,6 +112,10 @@ func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) v
 }
 
 func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) validateSetUrlSetParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigMicrosoftTeamsOutputReference) validateSetUrlWoParameters(val *string) error {
 	return nil
 }
 

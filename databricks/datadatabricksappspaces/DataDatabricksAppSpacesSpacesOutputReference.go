@@ -48,6 +48,7 @@ type DataDatabricksAppSpacesSpacesOutputReference interface {
 	ServicePrincipalClientId() *string
 	ServicePrincipalId() *float64
 	ServicePrincipalName() *string
+	SpaceType() *string
 	Status() DataDatabricksAppSpacesSpacesStatusOutputReference
 	// Experimental.
 	TerraformAttribute() *string
@@ -297,6 +298,16 @@ func (j *jsiiProxy_DataDatabricksAppSpacesSpacesOutputReference) ServicePrincipa
 	_jsii_.Get(
 		j,
 		"servicePrincipalName",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAppSpacesSpacesOutputReference) SpaceType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"spaceType",
 		&returns,
 	)
 	return returns

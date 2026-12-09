@@ -28,6 +28,8 @@ type JobTriggersSqlConditionOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	File() JobTriggersSqlConditionFileOutputReference
+	FileInput() *JobTriggersSqlConditionFile
 	// Experimental.
 	Fqn() *string
 	InternalValue() *JobTriggersSqlCondition
@@ -73,6 +75,8 @@ type JobTriggersSqlConditionOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutFile(value *JobTriggersSqlConditionFile)
+	ResetFile()
 	ResetSqlQueryId()
 	ResetTriggerMode()
 	// Produce the Token's value at resolution time.
@@ -115,6 +119,26 @@ func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) CreationStack() *[]*s
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) File() JobTriggersSqlConditionFileOutputReference {
+	var returns JobTriggersSqlConditionFileOutputReference
+	_jsii_.Get(
+		j,
+		"file",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) FileInput() *JobTriggersSqlConditionFile {
+	var returns *JobTriggersSqlConditionFile
+	_jsii_.Get(
+		j,
+		"fileInput",
 		&returns,
 	)
 	return returns
@@ -520,6 +544,25 @@ func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) InterpolationForAttri
 	)
 
 	return returns
+}
+
+func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) PutFile(value *JobTriggersSqlConditionFile) {
+	if err := j.validatePutFileParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		j,
+		"putFile",
+		[]interface{}{value},
+	)
+}
+
+func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) ResetFile() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetFile",
+		nil, // no parameters
+	)
 }
 
 func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) ResetSqlQueryId() {

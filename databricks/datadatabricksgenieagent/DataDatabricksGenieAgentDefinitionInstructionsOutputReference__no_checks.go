@@ -55,15 +55,11 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference
 	return nil
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) validatePutSqlFunctionsParameters(value interface{}) error {
-	return nil
-}
-
 func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) validatePutSqlSnippetsParameters(value *DataDatabricksGenieAgentDefinitionInstructionsSqlSnippets) error {
 	return nil
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) validatePutTextInstructionsParameters(value interface{}) error {
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionInstructionsOutputReference) validatePutTextInstructionParameters(value *DataDatabricksGenieAgentDefinitionInstructionsTextInstruction) error {
 	return nil
 }
 

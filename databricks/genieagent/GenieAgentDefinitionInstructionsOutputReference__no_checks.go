@@ -55,15 +55,11 @@ func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) validatePutJ
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) validatePutSqlFunctionsParameters(value interface{}) error {
-	return nil
-}
-
 func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) validatePutSqlSnippetsParameters(value *GenieAgentDefinitionInstructionsSqlSnippets) error {
 	return nil
 }
 
-func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) validatePutTextInstructionsParameters(value interface{}) error {
+func (g *jsiiProxy_GenieAgentDefinitionInstructionsOutputReference) validatePutTextInstructionParameters(value *GenieAgentDefinitionInstructionsTextInstruction) error {
 	return nil
 }
 

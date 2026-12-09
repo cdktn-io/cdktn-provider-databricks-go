@@ -103,6 +103,10 @@ func (p *jsiiProxy_PolicyInfo) validatePutRowFilterParameters(value *PolicyInfoR
 	return nil
 }
 
+func (p *jsiiProxy_PolicyInfo) validatePutServiceParameters(value *PolicyInfoService) error {
+	return nil
+}
+
 func (p *jsiiProxy_PolicyInfo) validateRegisterProviderFeatureUsageParameters(feature cdktn.ProviderFeature) error {
 	return nil
 }

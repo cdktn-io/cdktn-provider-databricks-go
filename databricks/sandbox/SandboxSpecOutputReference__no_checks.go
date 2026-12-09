@@ -55,6 +55,14 @@ func (s *jsiiProxy_SandboxSpecOutputReference) validatePutEnvironmentParameters(
 	return nil
 }
 
+func (s *jsiiProxy_SandboxSpecOutputReference) validatePutNetworkParameters(value *SandboxSpecNetwork) error {
+	return nil
+}
+
+func (s *jsiiProxy_SandboxSpecOutputReference) validatePutStorageParameters(value *SandboxSpecStorage) error {
+	return nil
+}
+
 func (s *jsiiProxy_SandboxSpecOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

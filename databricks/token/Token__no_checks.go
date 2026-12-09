@@ -119,6 +119,10 @@ func (j *jsiiProxy_Token) validateSetCreationTimeParameters(val *float64) error 
 	return nil
 }
 
+func (j *jsiiProxy_Token) validateSetDisableAutoscopingParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_Token) validateSetExpiryTimeParameters(val *float64) error {
 	return nil
 }
@@ -136,6 +140,10 @@ func (j *jsiiProxy_Token) validateSetLifetimeSecondsParameters(val *float64) err
 }
 
 func (j *jsiiProxy_Token) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_Token) validateSetScopesParameters(val *[]*string) error {
 	return nil
 }
 

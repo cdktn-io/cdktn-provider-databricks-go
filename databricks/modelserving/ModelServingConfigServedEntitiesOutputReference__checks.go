@@ -269,6 +269,14 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetM
 	return nil
 }
 
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMaxReplicasParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinProvisionedConcurrencyParameters(val *float64) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -278,6 +286,14 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetM
 }
 
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinProvisionedThroughputParameters(val *float64) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) validateSetMinReplicasParameters(val *float64) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

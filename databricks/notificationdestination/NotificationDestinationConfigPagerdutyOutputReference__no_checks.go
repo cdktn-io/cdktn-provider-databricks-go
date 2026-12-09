@@ -67,6 +67,10 @@ func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) valida
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) validateSetIntegrationKeyWoParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigPagerdutyOutputReference) validateSetInternalValueParameters(val *NotificationDestinationConfigPagerduty) error {
 	return nil
 }

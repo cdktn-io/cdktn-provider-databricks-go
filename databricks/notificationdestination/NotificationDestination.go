@@ -12,13 +12,16 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination databricks_notification_destination}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination databricks_notification_destination}.
 type NotificationDestination interface {
 	cdktn.TerraformResource
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
 	Config() NotificationDestinationConfigAOutputReference
 	ConfigInput() *NotificationDestinationConfigA
+	ConfigWoVersion() *float64
+	SetConfigWoVersion(val *float64)
+	ConfigWoVersionInput() *float64
 	// Experimental.
 	Connection() interface{}
 	// Experimental.
@@ -169,6 +172,7 @@ type NotificationDestination interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetConfig()
+	ResetConfigWoVersion()
 	ResetDestinationType()
 	ResetId()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
@@ -227,6 +231,26 @@ func (j *jsiiProxy_NotificationDestination) ConfigInput() *NotificationDestinati
 	_jsii_.Get(
 		j,
 		"configInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestination) ConfigWoVersion() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"configWoVersion",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestination) ConfigWoVersionInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"configWoVersionInput",
 		&returns,
 	)
 	return returns
@@ -463,7 +487,7 @@ func (j *jsiiProxy_NotificationDestination) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination databricks_notification_destination} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination databricks_notification_destination} Resource.
 func NewNotificationDestination(scope constructs.Construct, id *string, config *NotificationDestinationConfig) NotificationDestination {
 	_init_.Initialize()
 
@@ -481,7 +505,7 @@ func NewNotificationDestination(scope constructs.Construct, id *string, config *
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/notification_destination databricks_notification_destination} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination databricks_notification_destination} Resource.
 func NewNotificationDestination_Override(n NotificationDestination, scope constructs.Construct, id *string, config *NotificationDestinationConfig) {
 	_init_.Initialize()
 
@@ -489,6 +513,17 @@ func NewNotificationDestination_Override(n NotificationDestination, scope constr
 		"@cdktn/provider-databricks.notificationDestination.NotificationDestination",
 		[]interface{}{scope, id, config},
 		n,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestination)SetConfigWoVersion(val *float64) {
+	if err := j.validateSetConfigWoVersionParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"configWoVersion",
+		val,
 	)
 }
 
@@ -999,6 +1034,14 @@ func (n *jsiiProxy_NotificationDestination) ResetConfig() {
 	_jsii_.InvokeVoid(
 		n,
 		"resetConfig",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestination) ResetConfigWoVersion() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetConfigWoVersion",
 		nil, // no parameters
 	)
 }

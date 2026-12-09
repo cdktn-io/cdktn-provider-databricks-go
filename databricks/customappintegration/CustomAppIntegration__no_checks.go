@@ -151,6 +151,10 @@ func (j *jsiiProxy_CustomAppIntegration) validateSetNameParameters(val *string) 
 	return nil
 }
 
+func (j *jsiiProxy_CustomAppIntegration) validateSetPrincipalIdParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_CustomAppIntegration) validateSetProvisionersParameters(val *[]interface{}) error {
 	return nil
 }

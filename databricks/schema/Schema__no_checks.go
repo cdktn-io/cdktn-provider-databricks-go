@@ -83,6 +83,10 @@ func (s *jsiiProxy_Schema) validatePutProviderConfigParameters(value *SchemaProv
 	return nil
 }
 
+func (s *jsiiProxy_Schema) validatePutSecretStorageParameters(value *SchemaSecretStorage) error {
+	return nil
+}
+
 func (s *jsiiProxy_Schema) validateRegisterProviderFeatureUsageParameters(feature cdktn.ProviderFeature) error {
 	return nil
 }

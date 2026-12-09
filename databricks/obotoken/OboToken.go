@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token databricks_obo_token}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token databricks_obo_token}.
 type OboToken interface {
 	cdktn.TerraformResource
 	ApplicationId() *string
@@ -37,6 +37,10 @@ type OboToken interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	DisableAutoscoping() interface{}
+	SetDisableAutoscoping(val interface{})
+	DisableAutoscopingInput() interface{}
+	EffectiveScopes() *[]*string
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
 	// Experimental.
@@ -69,6 +73,9 @@ type OboToken interface {
 	SetProvisioners(val *[]interface{})
 	// Experimental.
 	RawOverrides() interface{}
+	Scopes() *[]*string
+	SetScopes(val *[]*string)
+	ScopesInput() *[]*string
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -170,12 +177,14 @@ type OboToken interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetComment()
+	ResetDisableAutoscoping()
 	ResetId()
 	ResetLifetimeSeconds()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
 	ResetProviderConfig()
+	ResetScopes()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -288,6 +297,36 @@ func (j *jsiiProxy_OboToken) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OboToken) DisableAutoscoping() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableAutoscoping",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OboToken) DisableAutoscopingInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableAutoscopingInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OboToken) EffectiveScopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"effectiveScopes",
 		&returns,
 	)
 	return returns
@@ -433,6 +472,26 @@ func (j *jsiiProxy_OboToken) RawOverrides() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_OboToken) Scopes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"scopes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_OboToken) ScopesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"scopesInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_OboToken) TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata {
 	var returns *cdktn.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -474,7 +533,7 @@ func (j *jsiiProxy_OboToken) TokenValue() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token databricks_obo_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token databricks_obo_token} Resource.
 func NewOboToken(scope constructs.Construct, id *string, config *OboTokenConfig) OboToken {
 	_init_.Initialize()
 
@@ -492,7 +551,7 @@ func NewOboToken(scope constructs.Construct, id *string, config *OboTokenConfig)
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/obo_token databricks_obo_token} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/obo_token databricks_obo_token} Resource.
 func NewOboToken_Override(o OboToken, scope constructs.Construct, id *string, config *OboTokenConfig) {
 	_init_.Initialize()
 
@@ -555,6 +614,17 @@ func (j *jsiiProxy_OboToken)SetDependsOn(val *[]*string) {
 	)
 }
 
+func (j *jsiiProxy_OboToken)SetDisableAutoscoping(val interface{}) {
+	if err := j.validateSetDisableAutoscopingParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"disableAutoscoping",
+		val,
+	)
+}
+
 func (j *jsiiProxy_OboToken)SetForEach(val cdktn.ITerraformIterator) {
 	_jsii_.Set(
 		j,
@@ -611,6 +681,17 @@ func (j *jsiiProxy_OboToken)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_OboToken)SetScopes(val *[]*string) {
+	if err := j.validateSetScopesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"scopes",
 		val,
 	)
 }
@@ -1014,6 +1095,14 @@ func (o *jsiiProxy_OboToken) ResetComment() {
 	)
 }
 
+func (o *jsiiProxy_OboToken) ResetDisableAutoscoping() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetDisableAutoscoping",
+		nil, // no parameters
+	)
+}
+
 func (o *jsiiProxy_OboToken) ResetId() {
 	_jsii_.InvokeVoid(
 		o,
@@ -1042,6 +1131,14 @@ func (o *jsiiProxy_OboToken) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		o,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (o *jsiiProxy_OboToken) ResetScopes() {
+	_jsii_.InvokeVoid(
+		o,
+		"resetScopes",
 		nil, // no parameters
 	)
 }

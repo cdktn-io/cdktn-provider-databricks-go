@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info databricks_policy_info}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info databricks_policy_info}.
 type PolicyInfo interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -92,6 +92,8 @@ type PolicyInfo interface {
 	RawOverrides() interface{}
 	RowFilter() PolicyInfoRowFilterOutputReference
 	RowFilterInput() interface{}
+	Service() PolicyInfoServiceOutputReference
+	ServiceInput() interface{}
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
 	// Experimental.
@@ -191,6 +193,7 @@ type PolicyInfo interface {
 	PutMatchColumns(value interface{})
 	PutProviderConfig(value *PolicyInfoProviderConfig)
 	PutRowFilter(value *PolicyInfoRowFilter)
+	PutService(value *PolicyInfoService)
 	// Registers a synth-time validation that the project's declared targetVersions admit the given provider-protocol feature family.
 	//
 	// Called by generated provider bindings when a versioned feature is
@@ -218,6 +221,7 @@ type PolicyInfo interface {
 	ResetOverrideLogicalId()
 	ResetProviderConfig()
 	ResetRowFilter()
+	ResetService()
 	ResetWhenCondition()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
@@ -676,6 +680,26 @@ func (j *jsiiProxy_PolicyInfo) RowFilterInput() interface{} {
 	return returns
 }
 
+func (j *jsiiProxy_PolicyInfo) Service() PolicyInfoServiceOutputReference {
+	var returns PolicyInfoServiceOutputReference
+	_jsii_.Get(
+		j,
+		"service",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PolicyInfo) ServiceInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"serviceInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_PolicyInfo) TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata {
 	var returns *cdktn.TerraformProviderGeneratorMetadata
 	_jsii_.Get(
@@ -767,7 +791,7 @@ func (j *jsiiProxy_PolicyInfo) WhenConditionInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info databricks_policy_info} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info databricks_policy_info} Resource.
 func NewPolicyInfo(scope constructs.Construct, id *string, config *PolicyInfoConfig) PolicyInfo {
 	_init_.Initialize()
 
@@ -785,7 +809,7 @@ func NewPolicyInfo(scope constructs.Construct, id *string, config *PolicyInfoCon
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/policy_info databricks_policy_info} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info databricks_policy_info} Resource.
 func NewPolicyInfo_Override(p PolicyInfo, scope constructs.Construct, id *string, config *PolicyInfoConfig) {
 	_init_.Initialize()
 
@@ -1398,6 +1422,17 @@ func (p *jsiiProxy_PolicyInfo) PutRowFilter(value *PolicyInfoRowFilter) {
 	)
 }
 
+func (p *jsiiProxy_PolicyInfo) PutService(value *PolicyInfoService) {
+	if err := p.validatePutServiceParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putService",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PolicyInfo) RegisterProviderFeatureUsage(feature cdktn.ProviderFeature) {
 	if err := p.validateRegisterProviderFeatureUsageParameters(feature); err != nil {
 		panic(err)
@@ -1501,6 +1536,14 @@ func (p *jsiiProxy_PolicyInfo) ResetRowFilter() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetRowFilter",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_PolicyInfo) ResetService() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetService",
 		nil, // no parameters
 	)
 }

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2}.
 type DataDatabricksWorkspaceSettingV2 interface {
 	cdktn.TerraformDataSource
 	AibiDashboardEmbeddingAccessPolicy() DataDatabricksWorkspaceSettingV2AibiDashboardEmbeddingAccessPolicyOutputReference
@@ -42,6 +42,7 @@ type DataDatabricksWorkspaceSettingV2 interface {
 	EffectiveIntegerVal() DataDatabricksWorkspaceSettingV2EffectiveIntegerValOutputReference
 	EffectiveOperationalEmailCustomRecipient() DataDatabricksWorkspaceSettingV2EffectiveOperationalEmailCustomRecipientOutputReference
 	EffectivePersonalCompute() DataDatabricksWorkspaceSettingV2EffectivePersonalComputeOutputReference
+	EffectiveRepoAllowlistPermission() DataDatabricksWorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference
 	EffectiveRestrictWorkspaceAdmins() DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	EffectiveStringVal() DataDatabricksWorkspaceSettingV2EffectiveStringValOutputReference
 	EffectiveWorkspaceDashboardTheme() DataDatabricksWorkspaceSettingV2EffectiveWorkspaceDashboardThemeOutputReference
@@ -74,6 +75,7 @@ type DataDatabricksWorkspaceSettingV2 interface {
 	ProviderConfigInput() interface{}
 	// Experimental.
 	RawOverrides() interface{}
+	RepoAllowlistPermission() DataDatabricksWorkspaceSettingV2RepoAllowlistPermissionOutputReference
 	RestrictWorkspaceAdmins() DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference
 	StringVal() DataDatabricksWorkspaceSettingV2StringValOutputReference
 	// Experimental.
@@ -345,6 +347,16 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) EffectivePersonalCompute() 
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) EffectiveRepoAllowlistPermission() DataDatabricksWorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference {
+	var returns DataDatabricksWorkspaceSettingV2EffectiveRepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveRepoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) EffectiveRestrictWorkspaceAdmins() DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference {
 	var returns DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -525,6 +537,16 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) RawOverrides() interface{} 
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) RepoAllowlistPermission() DataDatabricksWorkspaceSettingV2RepoAllowlistPermissionOutputReference {
+	var returns DataDatabricksWorkspaceSettingV2RepoAllowlistPermissionOutputReference
+	_jsii_.Get(
+		j,
+		"repoAllowlistPermission",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) RestrictWorkspaceAdmins() DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference {
 	var returns DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference
 	_jsii_.Get(
@@ -596,7 +618,7 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2) WorkspaceLabel() DataDatabr
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2} Data Source.
 func NewDataDatabricksWorkspaceSettingV2(scope constructs.Construct, id *string, config *DataDatabricksWorkspaceSettingV2Config) DataDatabricksWorkspaceSettingV2 {
 	_init_.Initialize()
 
@@ -614,7 +636,7 @@ func NewDataDatabricksWorkspaceSettingV2(scope constructs.Construct, id *string,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/workspace_setting_v2 databricks_workspace_setting_v2} Data Source.
 func NewDataDatabricksWorkspaceSettingV2_Override(d DataDatabricksWorkspaceSettingV2, scope constructs.Construct, id *string, config *DataDatabricksWorkspaceSettingV2Config) {
 	_init_.Initialize()
 

@@ -93,6 +93,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validateInterp
 	return nil
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutAsanaParameters(value *NotificationDestinationConfigAsana) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutDatabricksAppSlackParameters(value *NotificationDestinationConfigDatabricksAppSlack) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -126,6 +137,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutEma
 	return nil
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutEventBridgeParameters(value *NotificationDestinationConfigEventBridge) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutGenericWebhookParameters(value *NotificationDestinationConfigGenericWebhook) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
@@ -149,6 +171,17 @@ func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutMic
 }
 
 func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutPagerdutyParameters(value *NotificationDestinationConfigPagerduty) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigAOutputReference) validatePutServiceNowParameters(value *NotificationDestinationConfigServiceNow) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}

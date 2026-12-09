@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/app_space databricks_app_space}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/app_space databricks_app_space}.
 type DataDatabricksAppSpace interface {
 	cdktn.TerraformDataSource
 	AssumeGroupId() *string
@@ -63,6 +63,7 @@ type DataDatabricksAppSpace interface {
 	ServicePrincipalClientId() *string
 	ServicePrincipalId() *float64
 	ServicePrincipalName() *string
+	SpaceType() *string
 	Status() DataDatabricksAppSpaceStatusOutputReference
 	// Experimental.
 	TerraformGeneratorMetadata() *cdktn.TerraformProviderGeneratorMetadata
@@ -405,6 +406,16 @@ func (j *jsiiProxy_DataDatabricksAppSpace) ServicePrincipalName() *string {
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksAppSpace) SpaceType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"spaceType",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksAppSpace) Status() DataDatabricksAppSpaceStatusOutputReference {
 	var returns DataDatabricksAppSpaceStatusOutputReference
 	_jsii_.Get(
@@ -486,7 +497,7 @@ func (j *jsiiProxy_DataDatabricksAppSpace) UserApiScopes() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/app_space databricks_app_space} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/app_space databricks_app_space} Data Source.
 func NewDataDatabricksAppSpace(scope constructs.Construct, id *string, config *DataDatabricksAppSpaceConfig) DataDatabricksAppSpace {
 	_init_.Initialize()
 
@@ -504,7 +515,7 @@ func NewDataDatabricksAppSpace(scope constructs.Construct, id *string, config *D
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/data-sources/app_space databricks_app_space} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/app_space databricks_app_space} Data Source.
 func NewDataDatabricksAppSpace_Override(d DataDatabricksAppSpace, scope constructs.Construct, id *string, config *DataDatabricksAppSpaceConfig) {
 	_init_.Initialize()
 

@@ -44,6 +44,11 @@ type NotificationDestinationConfigSlackOutputReference interface {
 	OauthTokenSet() interface{}
 	SetOauthTokenSet(val interface{})
 	OauthTokenSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	OauthTokenWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetOauthTokenWo(val *string)
+	OauthTokenWoInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -58,6 +63,11 @@ type NotificationDestinationConfigSlackOutputReference interface {
 	UrlSet() interface{}
 	SetUrlSet(val interface{})
 	UrlSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	UrlWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetUrlWo(val *string)
+	UrlWoInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -86,8 +96,10 @@ type NotificationDestinationConfigSlackOutputReference interface {
 	ResetChannelIdSet()
 	ResetOauthToken()
 	ResetOauthTokenSet()
+	ResetOauthTokenWo()
 	ResetUrl()
 	ResetUrlSet()
+	ResetUrlWo()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -233,6 +245,26 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) OauthToken
 	return returns
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) OauthTokenWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauthTokenWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) OauthTokenWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"oauthTokenWoInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -288,6 +320,26 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) UrlSetInpu
 	_jsii_.Get(
 		j,
 		"urlSetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) UrlWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference) UrlWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWoInput",
 		&returns,
 	)
 	return returns
@@ -398,6 +450,17 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference)SetOauthTok
 	)
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference)SetOauthTokenWo(val *string) {
+	if err := j.validateSetOauthTokenWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"oauthTokenWo",
+		val,
+	)
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference)SetTerraformAttribute(val *string) {
 	if err := j.validateSetTerraformAttributeParameters(val); err != nil {
 		panic(err)
@@ -438,6 +501,17 @@ func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference)SetUrlSet(v
 	_jsii_.Set(
 		j,
 		"urlSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigSlackOutputReference)SetUrlWo(val *string) {
+	if err := j.validateSetUrlWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"urlWo",
 		val,
 	)
 }
@@ -660,6 +734,14 @@ func (n *jsiiProxy_NotificationDestinationConfigSlackOutputReference) ResetOauth
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigSlackOutputReference) ResetOauthTokenWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetOauthTokenWo",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigSlackOutputReference) ResetUrl() {
 	_jsii_.InvokeVoid(
 		n,
@@ -672,6 +754,14 @@ func (n *jsiiProxy_NotificationDestinationConfigSlackOutputReference) ResetUrlSe
 	_jsii_.InvokeVoid(
 		n,
 		"resetUrlSet",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigSlackOutputReference) ResetUrlWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetUrlWo",
 		nil, // no parameters
 	)
 }

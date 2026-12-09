@@ -55,6 +55,14 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validatePutNetworkParameters(value *DataDatabricksSandboxesSandboxesSpecNetwork) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validatePutStorageParameters(value *DataDatabricksSandboxesSandboxesSpecStorage) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

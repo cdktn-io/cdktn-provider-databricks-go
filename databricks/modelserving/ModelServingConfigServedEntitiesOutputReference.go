@@ -55,12 +55,18 @@ type ModelServingConfigServedEntitiesOutputReference interface {
 	MaxProvisionedThroughput() *float64
 	SetMaxProvisionedThroughput(val *float64)
 	MaxProvisionedThroughputInput() *float64
+	MaxReplicas() *float64
+	SetMaxReplicas(val *float64)
+	MaxReplicasInput() *float64
 	MinProvisionedConcurrency() *float64
 	SetMinProvisionedConcurrency(val *float64)
 	MinProvisionedConcurrencyInput() *float64
 	MinProvisionedThroughput() *float64
 	SetMinProvisionedThroughput(val *float64)
 	MinProvisionedThroughputInput() *float64
+	MinReplicas() *float64
+	SetMinReplicas(val *float64)
+	MinReplicasInput() *float64
 	Name() *string
 	SetName(val *string)
 	NameInput() *string
@@ -117,8 +123,10 @@ type ModelServingConfigServedEntitiesOutputReference interface {
 	ResetInstanceProfileArn()
 	ResetMaxProvisionedConcurrency()
 	ResetMaxProvisionedThroughput()
+	ResetMaxReplicas()
 	ResetMinProvisionedConcurrency()
 	ResetMinProvisionedThroughput()
+	ResetMinReplicas()
 	ResetName()
 	ResetProvisionedModelUnits()
 	ResetScaleToZeroEnabled()
@@ -349,6 +357,26 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MaxProvision
 	return returns
 }
 
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MaxReplicas() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxReplicas",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MaxReplicasInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"maxReplicasInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MinProvisionedConcurrency() *float64 {
 	var returns *float64
 	_jsii_.Get(
@@ -384,6 +412,26 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MinProvision
 	_jsii_.Get(
 		j,
 		"minProvisionedThroughputInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MinReplicas() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"minReplicas",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) MinReplicasInput() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"minReplicasInput",
 		&returns,
 	)
 	return returns
@@ -647,6 +695,17 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference)SetMaxProvisi
 	)
 }
 
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference)SetMaxReplicas(val *float64) {
+	if err := j.validateSetMaxReplicasParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"maxReplicas",
+		val,
+	)
+}
+
 func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference)SetMinProvisionedConcurrency(val *float64) {
 	if err := j.validateSetMinProvisionedConcurrencyParameters(val); err != nil {
 		panic(err)
@@ -665,6 +724,17 @@ func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference)SetMinProvisi
 	_jsii_.Set(
 		j,
 		"minProvisionedThroughput",
+		val,
+	)
+}
+
+func (j *jsiiProxy_ModelServingConfigServedEntitiesOutputReference)SetMinReplicas(val *float64) {
+	if err := j.validateSetMinReplicasParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"minReplicas",
 		val,
 	)
 }
@@ -1007,6 +1077,14 @@ func (m *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) ResetMaxProv
 	)
 }
 
+func (m *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) ResetMaxReplicas() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetMaxReplicas",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) ResetMinProvisionedConcurrency() {
 	_jsii_.InvokeVoid(
 		m,
@@ -1019,6 +1097,14 @@ func (m *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) ResetMinProv
 	_jsii_.InvokeVoid(
 		m,
 		"resetMinProvisionedThroughput",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_ModelServingConfigServedEntitiesOutputReference) ResetMinReplicas() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetMinReplicas",
 		nil, // no parameters
 	)
 }

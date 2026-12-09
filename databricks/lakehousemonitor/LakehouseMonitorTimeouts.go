@@ -5,7 +5,7 @@ package lakehousemonitor
 
 
 type LakehouseMonitorTimeouts struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.145.0/docs/resources/lakehouse_monitor#create LakehouseMonitor#create}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakehouse_monitor#create LakehouseMonitor#create}.
 	Create *string `field:"optional" json:"create" yaml:"create"`
 }
 

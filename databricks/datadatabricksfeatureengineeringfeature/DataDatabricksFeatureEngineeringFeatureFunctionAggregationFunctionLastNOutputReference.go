@@ -30,6 +30,9 @@ type DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutp
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IgnoreNulls() interface{}
+	SetIgnoreNulls(val interface{})
+	IgnoreNullsInput() interface{}
 	Input() *string
 	SetInput(val *string)
 	InputInput() *string
@@ -70,6 +73,7 @@ type DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutp
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetIgnoreNulls()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -120,6 +124,26 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFun
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputReference) IgnoreNulls() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNulls",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputReference) IgnoreNullsInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ignoreNullsInput",
 		&returns,
 	)
 	return returns
@@ -241,6 +265,17 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFun
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputReference)SetIgnoreNulls(val interface{}) {
+	if err := j.validateSetIgnoreNullsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ignoreNulls",
 		val,
 	)
 }
@@ -484,6 +519,14 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFun
 	)
 
 	return returns
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputReference) ResetIgnoreNulls() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetIgnoreNulls",
+		nil, // no parameters
+	)
 }
 
 func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeatureFunctionAggregationFunctionLastNOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

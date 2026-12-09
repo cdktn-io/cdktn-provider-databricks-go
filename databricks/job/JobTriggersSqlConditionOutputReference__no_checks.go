@@ -47,6 +47,10 @@ func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) validateInterpolation
 	return nil
 }
 
+func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) validatePutFileParameters(value *JobTriggersSqlConditionFile) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTriggersSqlConditionOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

@@ -56,6 +56,7 @@ type DataDatabricksPolicyInfosPoliciesOutputReference interface {
 	ProviderConfig() DataDatabricksPolicyInfosPoliciesProviderConfigOutputReference
 	ProviderConfigInput() interface{}
 	RowFilter() DataDatabricksPolicyInfosPoliciesRowFilterOutputReference
+	Service() DataDatabricksPolicyInfosPoliciesServiceOutputReference
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -364,6 +365,16 @@ func (j *jsiiProxy_DataDatabricksPolicyInfosPoliciesOutputReference) RowFilter()
 	_jsii_.Get(
 		j,
 		"rowFilter",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksPolicyInfosPoliciesOutputReference) Service() DataDatabricksPolicyInfosPoliciesServiceOutputReference {
+	var returns DataDatabricksPolicyInfosPoliciesServiceOutputReference
+	_jsii_.Get(
+		j,
+		"service",
 		&returns,
 	)
 	return returns

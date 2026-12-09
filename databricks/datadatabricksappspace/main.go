@@ -56,6 +56,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "servicePrincipalClientId", GoGetter: "ServicePrincipalClientId"},
 			_jsii_.MemberProperty{JsiiProperty: "servicePrincipalId", GoGetter: "ServicePrincipalId"},
 			_jsii_.MemberProperty{JsiiProperty: "servicePrincipalName", GoGetter: "ServicePrincipalName"},
+			_jsii_.MemberProperty{JsiiProperty: "spaceType", GoGetter: "SpaceType"},
 			_jsii_.MemberProperty{JsiiProperty: "status", GoGetter: "Status"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeAttributes", GoMethod: "SynthesizeAttributes"},
 			_jsii_.MemberMethod{JsiiMethod: "synthesizeHclAttributes", GoMethod: "SynthesizeHclAttributes"},

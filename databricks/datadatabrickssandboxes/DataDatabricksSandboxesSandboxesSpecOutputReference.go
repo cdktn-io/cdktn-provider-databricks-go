@@ -36,6 +36,10 @@ type DataDatabricksSandboxesSandboxesSpecOutputReference interface {
 	Fqn() *string
 	InternalValue() *DataDatabricksSandboxesSandboxesSpec
 	SetInternalValue(val *DataDatabricksSandboxesSandboxesSpec)
+	Network() DataDatabricksSandboxesSandboxesSpecNetworkOutputReference
+	NetworkInput() interface{}
+	Storage() DataDatabricksSandboxesSandboxesSpecStorageOutputReference
+	StorageInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -70,8 +74,12 @@ type DataDatabricksSandboxesSandboxesSpecOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCompute(value *DataDatabricksSandboxesSandboxesSpecCompute)
 	PutEnvironment(value *DataDatabricksSandboxesSandboxesSpecEnvironment)
+	PutNetwork(value *DataDatabricksSandboxesSandboxesSpecNetwork)
+	PutStorage(value *DataDatabricksSandboxesSandboxesSpecStorage)
 	ResetCompute()
 	ResetEnvironment()
+	ResetNetwork()
+	ResetStorage()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -172,6 +180,46 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) Internal
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) Network() DataDatabricksSandboxesSandboxesSpecNetworkOutputReference {
+	var returns DataDatabricksSandboxesSandboxesSpecNetworkOutputReference
+	_jsii_.Get(
+		j,
+		"network",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) NetworkInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"networkInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) Storage() DataDatabricksSandboxesSandboxesSpecStorageOutputReference {
+	var returns DataDatabricksSandboxesSandboxesSpecStorageOutputReference
+	_jsii_.Get(
+		j,
+		"storage",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) StorageInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"storageInput",
 		&returns,
 	)
 	return returns
@@ -488,6 +536,28 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutEnvir
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutNetwork(value *DataDatabricksSandboxesSandboxesSpecNetwork) {
+	if err := d.validatePutNetworkParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putNetwork",
+		[]interface{}{value},
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutStorage(value *DataDatabricksSandboxesSandboxesSpecStorage) {
+	if err := d.validatePutStorageParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putStorage",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetCompute() {
 	_jsii_.InvokeVoid(
 		d,
@@ -500,6 +570,22 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetEnv
 	_jsii_.InvokeVoid(
 		d,
 		"resetEnvironment",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetNetwork() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetNetwork",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetStorage() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStorage",
 		nil, // no parameters
 	)
 }

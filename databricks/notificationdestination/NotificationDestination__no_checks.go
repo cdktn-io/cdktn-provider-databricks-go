@@ -107,6 +107,10 @@ func validateNotificationDestination_IsTerraformResourceParameters(x interface{}
 	return nil
 }
 
+func (j *jsiiProxy_NotificationDestination) validateSetConfigWoVersionParameters(val *float64) error {
+	return nil
+}
+
 func (j *jsiiProxy_NotificationDestination) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }

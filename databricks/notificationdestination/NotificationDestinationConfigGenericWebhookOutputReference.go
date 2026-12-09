@@ -38,6 +38,11 @@ type NotificationDestinationConfigGenericWebhookOutputReference interface {
 	PasswordSet() interface{}
 	SetPasswordSet(val interface{})
 	PasswordSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	PasswordWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetPasswordWo(val *string)
+	PasswordWoInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -52,12 +57,22 @@ type NotificationDestinationConfigGenericWebhookOutputReference interface {
 	UrlSet() interface{}
 	SetUrlSet(val interface{})
 	UrlSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	UrlWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetUrlWo(val *string)
+	UrlWoInput() *string
 	Username() *string
 	SetUsername(val *string)
 	UsernameInput() *string
 	UsernameSet() interface{}
 	SetUsernameSet(val interface{})
 	UsernameSetInput() interface{}
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	UsernameWo() *string
+	// Deprecated: Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
+	SetUsernameWo(val *string)
+	UsernameWoInput() *string
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -84,10 +99,13 @@ type NotificationDestinationConfigGenericWebhookOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetPassword()
 	ResetPasswordSet()
+	ResetPasswordWo()
 	ResetUrl()
 	ResetUrlSet()
+	ResetUrlWo()
 	ResetUsername()
 	ResetUsernameSet()
+	ResetUsernameWo()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -193,6 +211,26 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) P
 	return returns
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) PasswordWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) PasswordWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"passwordWoInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) TerraformAttribute() *string {
 	var returns *string
 	_jsii_.Get(
@@ -253,6 +291,26 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) U
 	return returns
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) UrlWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) UrlWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"urlWoInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) Username() *string {
 	var returns *string
 	_jsii_.Get(
@@ -288,6 +346,26 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) U
 	_jsii_.Get(
 		j,
 		"usernameSetInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) UsernameWo() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"usernameWo",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) UsernameWoInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"usernameWoInput",
 		&returns,
 	)
 	return returns
@@ -376,6 +454,17 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)Se
 	)
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)SetPasswordWo(val *string) {
+	if err := j.validateSetPasswordWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"passwordWo",
+		val,
+	)
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)SetTerraformAttribute(val *string) {
 	if err := j.validateSetTerraformAttributeParameters(val); err != nil {
 		panic(err)
@@ -420,6 +509,17 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)Se
 	)
 }
 
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)SetUrlWo(val *string) {
+	if err := j.validateSetUrlWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"urlWo",
+		val,
+	)
+}
+
 func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)SetUsername(val *string) {
 	if err := j.validateSetUsernameParameters(val); err != nil {
 		panic(err)
@@ -438,6 +538,17 @@ func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)Se
 	_jsii_.Set(
 		j,
 		"usernameSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference)SetUsernameWo(val *string) {
+	if err := j.validateSetUsernameWoParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"usernameWo",
 		val,
 	)
 }
@@ -644,6 +755,14 @@ func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) R
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) ResetPasswordWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetPasswordWo",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) ResetUrl() {
 	_jsii_.InvokeVoid(
 		n,
@@ -660,6 +779,14 @@ func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) R
 	)
 }
 
+func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) ResetUrlWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetUrlWo",
+		nil, // no parameters
+	)
+}
+
 func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) ResetUsername() {
 	_jsii_.InvokeVoid(
 		n,
@@ -672,6 +799,14 @@ func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) R
 	_jsii_.InvokeVoid(
 		n,
 		"resetUsernameSet",
+		nil, // no parameters
+	)
+}
+
+func (n *jsiiProxy_NotificationDestinationConfigGenericWebhookOutputReference) ResetUsernameWo() {
+	_jsii_.InvokeVoid(
+		n,
+		"resetUsernameWo",
 		nil, // no parameters
 	)
 }

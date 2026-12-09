@@ -115,7 +115,7 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePu
 	return nil
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePutDataSourcesParameters(value *DataDatabricksGenieAgentDefinitionDataSources) error {
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *DataDatabricksGenieAgentDefinitionInstructions) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
@@ -126,7 +126,7 @@ func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePu
 	return nil
 }
 
-func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePutInstructionsParameters(value *DataDatabricksGenieAgentDefinitionInstructions) error {
+func (d *jsiiProxy_DataDatabricksGenieAgentDefinitionOutputReference) validatePutResourcesParameters(value *DataDatabricksGenieAgentDefinitionResources) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")
 	}
