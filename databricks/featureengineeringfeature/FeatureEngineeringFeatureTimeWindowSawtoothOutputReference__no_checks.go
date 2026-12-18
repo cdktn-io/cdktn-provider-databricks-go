@@ -67,6 +67,14 @@ func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepDurationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

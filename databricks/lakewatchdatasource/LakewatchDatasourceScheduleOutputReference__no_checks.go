@@ -47,6 +47,10 @@ func (l *jsiiProxy_LakewatchDatasourceScheduleOutputReference) validateInterpola
 	return nil
 }
 
+func (l *jsiiProxy_LakewatchDatasourceScheduleOutputReference) validatePutFileArrivalParameters(value *LakewatchDatasourceScheduleFileArrival) error {
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchDatasourceScheduleOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

@@ -79,6 +79,10 @@ func (a *jsiiProxy_AccountNetworkPolicy) validateOverrideLogicalIdParameters(new
 	return nil
 }
 
+func (a *jsiiProxy_AccountNetworkPolicy) validatePutCrossWorkspacePolicyParameters(value *AccountNetworkPolicyCrossWorkspacePolicy) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccountNetworkPolicy) validatePutEgressParameters(value *AccountNetworkPolicyEgress) error {
 	return nil
 }

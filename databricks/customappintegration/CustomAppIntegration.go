@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/custom_app_integration databricks_custom_app_integration}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/custom_app_integration databricks_custom_app_integration}.
 type CustomAppIntegration interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -22,6 +22,7 @@ type CustomAppIntegration interface {
 	ClientIdInput() *string
 	ClientSecret() *string
 	SetClientSecret(val *string)
+	ClientSecretExpireTime() *string
 	ClientSecretInput() *string
 	Confidential() interface{}
 	SetConfidential(val interface{})
@@ -73,8 +74,6 @@ type CustomAppIntegration interface {
 	// The tree node.
 	Node() constructs.Node
 	PrincipalId() *float64
-	SetPrincipalId(val *float64)
-	PrincipalIdInput() *float64
 	// Experimental.
 	Provider() cdktn.TerraformProvider
 	// Experimental.
@@ -207,7 +206,6 @@ type CustomAppIntegration interface {
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
-	ResetPrincipalId()
 	ResetRedirectUrls()
 	ResetScopes()
 	ResetTokenAccessPolicy()
@@ -274,6 +272,16 @@ func (j *jsiiProxy_CustomAppIntegration) ClientSecret() *string {
 	_jsii_.Get(
 		j,
 		"clientSecret",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_CustomAppIntegration) ClientSecretExpireTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"clientSecretExpireTime",
 		&returns,
 	)
 	return returns
@@ -529,16 +537,6 @@ func (j *jsiiProxy_CustomAppIntegration) PrincipalId() *float64 {
 	return returns
 }
 
-func (j *jsiiProxy_CustomAppIntegration) PrincipalIdInput() *float64 {
-	var returns *float64
-	_jsii_.Get(
-		j,
-		"principalIdInput",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_CustomAppIntegration) Provider() cdktn.TerraformProvider {
 	var returns cdktn.TerraformProvider
 	_jsii_.Get(
@@ -680,7 +678,7 @@ func (j *jsiiProxy_CustomAppIntegration) UserAuthorizedScopesInput() *[]*string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/custom_app_integration databricks_custom_app_integration} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/custom_app_integration databricks_custom_app_integration} Resource.
 func NewCustomAppIntegration(scope constructs.Construct, id *string, config *CustomAppIntegrationConfig) CustomAppIntegration {
 	_init_.Initialize()
 
@@ -698,7 +696,7 @@ func NewCustomAppIntegration(scope constructs.Construct, id *string, config *Cus
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/custom_app_integration databricks_custom_app_integration} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/custom_app_integration databricks_custom_app_integration} Resource.
 func NewCustomAppIntegration_Override(c CustomAppIntegration, scope constructs.Construct, id *string, config *CustomAppIntegrationConfig) {
 	_init_.Initialize()
 
@@ -853,17 +851,6 @@ func (j *jsiiProxy_CustomAppIntegration)SetName(val *string) {
 	_jsii_.Set(
 		j,
 		"name",
-		val,
-	)
-}
-
-func (j *jsiiProxy_CustomAppIntegration)SetPrincipalId(val *float64) {
-	if err := j.validateSetPrincipalIdParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"principalId",
 		val,
 	)
 }
@@ -1387,14 +1374,6 @@ func (c *jsiiProxy_CustomAppIntegration) ResetOverrideLogicalId() {
 	_jsii_.InvokeVoid(
 		c,
 		"resetOverrideLogicalId",
-		nil, // no parameters
-	)
-}
-
-func (c *jsiiProxy_CustomAppIntegration) ResetPrincipalId() {
-	_jsii_.InvokeVoid(
-		c,
-		"resetPrincipalId",
 		nil, // no parameters
 	)
 }

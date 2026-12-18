@@ -29,6 +29,7 @@ type DataDatabricksAccountNetworkPoliciesItemsOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	CrossWorkspacePolicy() DataDatabricksAccountNetworkPoliciesItemsCrossWorkspacePolicyOutputReference
 	Egress() DataDatabricksAccountNetworkPoliciesItemsEgressOutputReference
 	// Experimental.
 	Fqn() *string
@@ -121,6 +122,16 @@ func (j *jsiiProxy_DataDatabricksAccountNetworkPoliciesItemsOutputReference) Cre
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPoliciesItemsOutputReference) CrossWorkspacePolicy() DataDatabricksAccountNetworkPoliciesItemsCrossWorkspacePolicyOutputReference {
+	var returns DataDatabricksAccountNetworkPoliciesItemsCrossWorkspacePolicyOutputReference
+	_jsii_.Get(
+		j,
+		"crossWorkspacePolicy",
 		&returns,
 	)
 	return returns

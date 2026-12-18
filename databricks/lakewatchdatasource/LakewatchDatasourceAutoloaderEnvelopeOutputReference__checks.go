@@ -104,6 +104,17 @@ func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeOutputReference) validat
 	return nil
 }
 
+func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeOutputReference) validatePutCriblParameters(value *LakewatchDatasourceAutoloaderEnvelopeCribl) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeOutputReference) validatePutJsonArrayParameters(value *LakewatchDatasourceAutoloaderEnvelopeJsonArray) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

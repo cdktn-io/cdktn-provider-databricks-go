@@ -198,6 +198,22 @@ func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepDurationParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepPolicyParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_FeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")

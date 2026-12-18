@@ -1,0 +1,11 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package datadatabrickslakewatchcontentlibraryrules
+
+
+type DataDatabricksLakewatchContentLibraryRulesProviderConfig struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules#workspace_id DataDatabricksLakewatchContentLibraryRules#workspace_id}.
+	WorkspaceId *string `field:"optional" json:"workspaceId" yaml:"workspaceId"`
+}
+

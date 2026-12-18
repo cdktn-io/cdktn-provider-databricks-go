@@ -107,6 +107,10 @@ func (j *jsiiProxy_Metastore) validateSetApiParameters(val *string) error {
 	return nil
 }
 
+func (j *jsiiProxy_Metastore) validateSetCleanRoomSecureConnectEnablementParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_Metastore) validateSetConnectionParameters(val interface{}) error {
 	return nil
 }
@@ -128,6 +132,10 @@ func (j *jsiiProxy_Metastore) validateSetDeltaSharingRecipientTokenLifetimeInSec
 }
 
 func (j *jsiiProxy_Metastore) validateSetDeltaSharingScopeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Metastore) validateSetDeltaSharingSecureConnectEnablementParameters(val *string) error {
 	return nil
 }
 

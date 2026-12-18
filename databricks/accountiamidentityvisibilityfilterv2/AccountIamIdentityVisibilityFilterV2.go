@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2}.
 type AccountIamIdentityVisibilityFilterV2 interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -497,7 +497,7 @@ func (j *jsiiProxy_AccountIamIdentityVisibilityFilterV2) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Resource.
 func NewAccountIamIdentityVisibilityFilterV2(scope constructs.Construct, id *string, config *AccountIamIdentityVisibilityFilterV2Config) AccountIamIdentityVisibilityFilterV2 {
 	_init_.Initialize()
 
@@ -515,7 +515,7 @@ func NewAccountIamIdentityVisibilityFilterV2(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_iam_identity_visibility_filter_v2 databricks_account_iam_identity_visibility_filter_v2} Resource.
 func NewAccountIamIdentityVisibilityFilterV2_Override(a AccountIamIdentityVisibilityFilterV2, scope constructs.Construct, id *string, config *AccountIamIdentityVisibilityFilterV2Config) {
 	_init_.Initialize()
 

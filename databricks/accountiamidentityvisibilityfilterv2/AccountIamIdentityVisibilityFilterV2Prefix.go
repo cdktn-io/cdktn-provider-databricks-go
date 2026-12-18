@@ -5,7 +5,7 @@ package accountiamidentityvisibilityfilterv2
 
 
 type AccountIamIdentityVisibilityFilterV2Prefix struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_iam_identity_visibility_filter_v2#display_name_prefix AccountIamIdentityVisibilityFilterV2#display_name_prefix}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_iam_identity_visibility_filter_v2#display_name_prefix AccountIamIdentityVisibilityFilterV2#display_name_prefix}.
 	DisplayNamePrefix *string `field:"required" json:"displayNamePrefix" yaml:"displayNamePrefix"`
 }
 

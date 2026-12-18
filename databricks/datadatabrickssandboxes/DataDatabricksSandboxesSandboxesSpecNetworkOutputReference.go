@@ -32,9 +32,6 @@ type DataDatabricksSandboxesSandboxesSpecNetworkOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	InternetAccess() interface{}
-	SetInternetAccess(val interface{})
-	InternetAccessInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,7 +64,6 @@ type DataDatabricksSandboxesSandboxesSpecNetworkOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	ResetInternetAccess()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -128,26 +124,6 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) I
 	_jsii_.Get(
 		j,
 		"internalValue",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) InternetAccess() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccess",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) InternetAccessInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccessInput",
 		&returns,
 	)
 	return returns
@@ -230,17 +206,6 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference)Se
 	_jsii_.Set(
 		j,
 		"internalValue",
-		val,
-	)
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference)SetInternetAccess(val interface{}) {
-	if err := j.validateSetInternetAccessParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"internetAccess",
 		val,
 	)
 }
@@ -451,14 +416,6 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) I
 	)
 
 	return returns
-}
-
-func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) ResetInternetAccess() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetInternetAccess",
-		nil, // no parameters
-	)
 }
 
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecNetworkOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

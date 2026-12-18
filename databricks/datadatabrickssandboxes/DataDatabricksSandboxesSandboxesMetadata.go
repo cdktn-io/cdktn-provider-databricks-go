@@ -5,7 +5,7 @@ package datadatabrickssandboxes
 
 
 type DataDatabricksSandboxesSandboxesMetadata struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandboxes#custom_tags DataDatabricksSandboxes#custom_tags}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/sandboxes#custom_tags DataDatabricksSandboxes#custom_tags}.
 	CustomTags *map[string]*string `field:"optional" json:"customTags" yaml:"customTags"`
 }
 

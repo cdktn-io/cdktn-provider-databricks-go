@@ -115,6 +115,17 @@ func (s *jsiiProxy_SandboxSpecOutputReference) validatePutEnvironmentParameters(
 	return nil
 }
 
+func (s *jsiiProxy_SandboxSpecOutputReference) validatePutIdentityParameters(value *SandboxSpecIdentity) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (s *jsiiProxy_SandboxSpecOutputReference) validatePutNetworkParameters(value *SandboxSpecNetwork) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

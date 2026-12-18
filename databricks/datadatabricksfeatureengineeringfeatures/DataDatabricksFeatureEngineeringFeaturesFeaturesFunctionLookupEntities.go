@@ -5,9 +5,9 @@ package datadatabricksfeatureengineeringfeatures
 
 
 type DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookupEntities struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/feature_engineering_features#entity DataDatabricksFeatureEngineeringFeatures#entity}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/feature_engineering_features#entity DataDatabricksFeatureEngineeringFeatures#entity}.
 	Entity *string `field:"required" json:"entity" yaml:"entity"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/feature_engineering_features#input DataDatabricksFeatureEngineeringFeatures#input}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/feature_engineering_features#input DataDatabricksFeatureEngineeringFeatures#input}.
 	Input *DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionLookupEntitiesInput `field:"required" json:"input" yaml:"input"`
 }
 

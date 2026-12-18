@@ -32,9 +32,6 @@ type DataDatabricksSandboxSpecNetworkOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	InternetAccess() interface{}
-	SetInternetAccess(val interface{})
-	InternetAccessInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,7 +64,6 @@ type DataDatabricksSandboxSpecNetworkOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	ResetInternetAccess()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -128,26 +124,6 @@ func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) InternalValu
 	_jsii_.Get(
 		j,
 		"internalValue",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) InternetAccess() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccess",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) InternetAccessInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccessInput",
 		&returns,
 	)
 	return returns
@@ -230,17 +206,6 @@ func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference)SetInternalVa
 	_jsii_.Set(
 		j,
 		"internalValue",
-		val,
-	)
-}
-
-func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference)SetInternetAccess(val interface{}) {
-	if err := j.validateSetInternetAccessParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"internetAccess",
 		val,
 	)
 }
@@ -451,14 +416,6 @@ func (d *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) Interpolatio
 	)
 
 	return returns
-}
-
-func (d *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) ResetInternetAccess() {
-	_jsii_.InvokeVoid(
-		d,
-		"resetInternetAccess",
-		nil, // no parameters
-	)
 }
 
 func (d *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

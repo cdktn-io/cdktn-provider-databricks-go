@@ -12,11 +12,17 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient}.
 type Recipient interface {
 	cdktn.TerraformResource
 	Activated() cdktn.IResolvable
 	ActivationUrl() *string
+	AllowedAcceptanceTypes() *[]*string
+	SetAllowedAcceptanceTypes(val *[]*string)
+	AllowedAcceptanceTypesInput() *[]*string
+	AllowedDataRecipientGlobalMetastoreIds() *[]*string
+	SetAllowedDataRecipientGlobalMetastoreIds(val *[]*string)
+	AllowedDataRecipientGlobalMetastoreIdsInput() *[]*string
 	AuthenticationType() *string
 	SetAuthenticationType(val *string)
 	AuthenticationTypeInput() *string
@@ -45,6 +51,9 @@ type Recipient interface {
 	DependsOn() *[]*string
 	// Experimental.
 	SetDependsOn(val *[]*string)
+	Email() *string
+	SetEmail(val *string)
+	EmailInput() *string
 	ExpirationTime() *float64
 	SetExpirationTime(val *float64)
 	ExpirationTimeInput() *float64
@@ -89,6 +98,9 @@ type Recipient interface {
 	// Experimental.
 	RawOverrides() interface{}
 	Region() *string
+	SecureConnectEnablement() *string
+	SetSecureConnectEnablement(val *string)
+	SecureConnectEnablementInput() *string
 	SharingCode() *string
 	SetSharingCode(val *string)
 	SharingCodeInput() *string
@@ -198,8 +210,11 @@ type Recipient interface {
 	// that needs it.
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
+	ResetAllowedAcceptanceTypes()
+	ResetAllowedDataRecipientGlobalMetastoreIds()
 	ResetComment()
 	ResetDataRecipientGlobalMetastoreId()
+	ResetEmail()
 	ResetExpirationTime()
 	ResetId()
 	ResetIpAccessList()
@@ -209,6 +224,7 @@ type Recipient interface {
 	ResetOwner()
 	ResetPropertiesKvpairs()
 	ResetProviderConfig()
+	ResetSecureConnectEnablement()
 	ResetSharingCode()
 	ResetTokens()
 	SynthesizeAttributes() *map[string]interface{}
@@ -253,6 +269,46 @@ func (j *jsiiProxy_Recipient) ActivationUrl() *string {
 	_jsii_.Get(
 		j,
 		"activationUrl",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) AllowedAcceptanceTypes() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedAcceptanceTypes",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) AllowedAcceptanceTypesInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedAcceptanceTypesInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) AllowedDataRecipientGlobalMetastoreIds() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedDataRecipientGlobalMetastoreIds",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) AllowedDataRecipientGlobalMetastoreIdsInput() *[]*string {
+	var returns *[]*string
+	_jsii_.Get(
+		j,
+		"allowedDataRecipientGlobalMetastoreIdsInput",
 		&returns,
 	)
 	return returns
@@ -393,6 +449,26 @@ func (j *jsiiProxy_Recipient) DependsOn() *[]*string {
 	_jsii_.Get(
 		j,
 		"dependsOn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) Email() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"email",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) EmailInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"emailInput",
 		&returns,
 	)
 	return returns
@@ -638,6 +714,26 @@ func (j *jsiiProxy_Recipient) Region() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Recipient) SecureConnectEnablement() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"secureConnectEnablement",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Recipient) SecureConnectEnablementInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"secureConnectEnablementInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_Recipient) SharingCode() *string {
 	var returns *string
 	_jsii_.Get(
@@ -729,7 +825,7 @@ func (j *jsiiProxy_Recipient) UpdatedBy() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient} Resource.
 func NewRecipient(scope constructs.Construct, id *string, config *RecipientConfig) Recipient {
 	_init_.Initialize()
 
@@ -747,7 +843,7 @@ func NewRecipient(scope constructs.Construct, id *string, config *RecipientConfi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/recipient databricks_recipient} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/recipient databricks_recipient} Resource.
 func NewRecipient_Override(r Recipient, scope constructs.Construct, id *string, config *RecipientConfig) {
 	_init_.Initialize()
 
@@ -755,6 +851,28 @@ func NewRecipient_Override(r Recipient, scope constructs.Construct, id *string, 
 		"@cdktn/provider-databricks.recipient.Recipient",
 		[]interface{}{scope, id, config},
 		r,
+	)
+}
+
+func (j *jsiiProxy_Recipient)SetAllowedAcceptanceTypes(val *[]*string) {
+	if err := j.validateSetAllowedAcceptanceTypesParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"allowedAcceptanceTypes",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Recipient)SetAllowedDataRecipientGlobalMetastoreIds(val *[]*string) {
+	if err := j.validateSetAllowedDataRecipientGlobalMetastoreIdsParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"allowedDataRecipientGlobalMetastoreIds",
+		val,
 	)
 }
 
@@ -817,6 +935,17 @@ func (j *jsiiProxy_Recipient)SetDependsOn(val *[]*string) {
 	_jsii_.Set(
 		j,
 		"dependsOn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Recipient)SetEmail(val *string) {
+	if err := j.validateSetEmailParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"email",
 		val,
 	)
 }
@@ -899,6 +1028,17 @@ func (j *jsiiProxy_Recipient)SetProvisioners(val *[]interface{}) {
 	_jsii_.Set(
 		j,
 		"provisioners",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Recipient)SetSecureConnectEnablement(val *string) {
+	if err := j.validateSetSecureConnectEnablementParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"secureConnectEnablement",
 		val,
 	)
 }
@@ -1338,6 +1478,22 @@ func (r *jsiiProxy_Recipient) RegisterProviderFeatureUsage(feature cdktn.Provide
 	)
 }
 
+func (r *jsiiProxy_Recipient) ResetAllowedAcceptanceTypes() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetAllowedAcceptanceTypes",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_Recipient) ResetAllowedDataRecipientGlobalMetastoreIds() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetAllowedDataRecipientGlobalMetastoreIds",
+		nil, // no parameters
+	)
+}
+
 func (r *jsiiProxy_Recipient) ResetComment() {
 	_jsii_.InvokeVoid(
 		r,
@@ -1350,6 +1506,14 @@ func (r *jsiiProxy_Recipient) ResetDataRecipientGlobalMetastoreId() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetDataRecipientGlobalMetastoreId",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_Recipient) ResetEmail() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetEmail",
 		nil, // no parameters
 	)
 }
@@ -1406,6 +1570,14 @@ func (r *jsiiProxy_Recipient) ResetProviderConfig() {
 	_jsii_.InvokeVoid(
 		r,
 		"resetProviderConfig",
+		nil, // no parameters
+	)
+}
+
+func (r *jsiiProxy_Recipient) ResetSecureConnectEnablement() {
+	_jsii_.InvokeVoid(
+		r,
+		"resetSecureConnectEnablement",
 		nil, // no parameters
 	)
 }

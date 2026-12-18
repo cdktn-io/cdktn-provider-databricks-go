@@ -1910,6 +1910,102 @@ func init() {
 		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptions)(nil)).Elem(),
 	)
 	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "calculatedMetrics", GoGetter: "CalculatedMetrics"},
+			_jsii_.MemberProperty{JsiiProperty: "calculatedMetricsInput", GoGetter: "CalculatedMetricsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "dimensions", GoGetter: "Dimensions"},
+			_jsii_.MemberProperty{JsiiProperty: "dimensionsInput", GoGetter: "DimensionsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "includeAllReportSuites", GoGetter: "IncludeAllReportSuites"},
+			_jsii_.MemberProperty{JsiiProperty: "includeAllReportSuitesInput", GoGetter: "IncludeAllReportSuitesInput"},
+			_jsii_.MemberProperty{JsiiProperty: "includeSpecificReportSuites", GoGetter: "IncludeSpecificReportSuites"},
+			_jsii_.MemberProperty{JsiiProperty: "includeSpecificReportSuitesInput", GoGetter: "IncludeSpecificReportSuitesInput"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "metrics", GoGetter: "Metrics"},
+			_jsii_.MemberProperty{JsiiProperty: "metricsInput", GoGetter: "MetricsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetCalculatedMetrics", GoMethod: "ResetCalculatedMetrics"},
+			_jsii_.MemberMethod{JsiiMethod: "resetDimensions", GoMethod: "ResetDimensions"},
+			_jsii_.MemberMethod{JsiiMethod: "resetIncludeSpecificReportSuites", GoMethod: "ResetIncludeSpecificReportSuites"},
+			_jsii_.MemberMethod{JsiiMethod: "resetMetrics", GoMethod: "ResetMetrics"},
+			_jsii_.MemberMethod{JsiiMethod: "resetSegments", GoMethod: "ResetSegments"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "segments", GoGetter: "Segments"},
+			_jsii_.MemberProperty{JsiiProperty: "segmentsInput", GoGetter: "SegmentsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "aggregationWindow", GoGetter: "AggregationWindow"},
+			_jsii_.MemberProperty{JsiiProperty: "aggregationWindowInput", GoGetter: "AggregationWindowInput"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "customReportOptions", GoGetter: "CustomReportOptions"},
+			_jsii_.MemberProperty{JsiiProperty: "customReportOptionsInput", GoGetter: "CustomReportOptionsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "putCustomReportOptions", GoMethod: "PutCustomReportOptions"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "syncStartDate", GoGetter: "SyncStartDate"},
+			_jsii_.MemberProperty{JsiiProperty: "syncStartDateInput", GoGetter: "SyncStartDateInput"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptionsOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterStruct(
 		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptions",
 		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptions)(nil)).Elem(),
 	)
@@ -3624,6 +3720,8 @@ func init() {
 		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputReference",
 		reflect.TypeOf((*PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputReference)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "adobeAnalyticsOptions", GoGetter: "AdobeAnalyticsOptions"},
+			_jsii_.MemberProperty{JsiiProperty: "adobeAnalyticsOptionsInput", GoGetter: "AdobeAnalyticsOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "apiSourceConnectorOptions", GoGetter: "ApiSourceConnectorOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "apiSourceConnectorOptionsInput", GoGetter: "ApiSourceConnectorOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
@@ -3663,6 +3761,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "onedriveOptionsInput", GoGetter: "OnedriveOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "outlookOptions", GoGetter: "OutlookOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "outlookOptionsInput", GoGetter: "OutlookOptionsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "putAdobeAnalyticsOptions", GoMethod: "PutAdobeAnalyticsOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putApiSourceConnectorOptions", GoMethod: "PutApiSourceConnectorOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putConfluenceOptions", GoMethod: "PutConfluenceOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putGdriveOptions", GoMethod: "PutGdriveOptions"},
@@ -3684,6 +3783,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "rabbitmqOptionsInput", GoGetter: "RabbitmqOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "redditAdsOptions", GoGetter: "RedditAdsOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "redditAdsOptionsInput", GoGetter: "RedditAdsOptionsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetAdobeAnalyticsOptions", GoMethod: "ResetAdobeAnalyticsOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetApiSourceConnectorOptions", GoMethod: "ResetApiSourceConnectorOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetConfluenceOptions", GoMethod: "ResetConfluenceOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetGdriveOptions", GoMethod: "ResetGdriveOptions"},
@@ -5001,6 +5101,102 @@ func init() {
 	_jsii_.RegisterStruct(
 		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptions",
 		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterStruct(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions)(nil)).Elem(),
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "calculatedMetrics", GoGetter: "CalculatedMetrics"},
+			_jsii_.MemberProperty{JsiiProperty: "calculatedMetricsInput", GoGetter: "CalculatedMetricsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "dimensions", GoGetter: "Dimensions"},
+			_jsii_.MemberProperty{JsiiProperty: "dimensionsInput", GoGetter: "DimensionsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "includeAllReportSuites", GoGetter: "IncludeAllReportSuites"},
+			_jsii_.MemberProperty{JsiiProperty: "includeAllReportSuitesInput", GoGetter: "IncludeAllReportSuitesInput"},
+			_jsii_.MemberProperty{JsiiProperty: "includeSpecificReportSuites", GoGetter: "IncludeSpecificReportSuites"},
+			_jsii_.MemberProperty{JsiiProperty: "includeSpecificReportSuitesInput", GoGetter: "IncludeSpecificReportSuitesInput"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "metrics", GoGetter: "Metrics"},
+			_jsii_.MemberProperty{JsiiProperty: "metricsInput", GoGetter: "MetricsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetCalculatedMetrics", GoMethod: "ResetCalculatedMetrics"},
+			_jsii_.MemberMethod{JsiiMethod: "resetDimensions", GoMethod: "ResetDimensions"},
+			_jsii_.MemberMethod{JsiiMethod: "resetIncludeSpecificReportSuites", GoMethod: "ResetIncludeSpecificReportSuites"},
+			_jsii_.MemberMethod{JsiiMethod: "resetMetrics", GoMethod: "ResetMetrics"},
+			_jsii_.MemberMethod{JsiiMethod: "resetSegments", GoMethod: "ResetSegments"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "segments", GoGetter: "Segments"},
+			_jsii_.MemberProperty{JsiiProperty: "segmentsInput", GoGetter: "SegmentsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptionsOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
+	)
+	_jsii_.RegisterClass(
+		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference",
+		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference)(nil)).Elem(),
+		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "aggregationWindow", GoGetter: "AggregationWindow"},
+			_jsii_.MemberProperty{JsiiProperty: "aggregationWindowInput", GoGetter: "AggregationWindowInput"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
+			_jsii_.MemberProperty{JsiiProperty: "complexObjectIsFromSet", GoGetter: "ComplexObjectIsFromSet"},
+			_jsii_.MemberMethod{JsiiMethod: "computeFqn", GoMethod: "ComputeFqn"},
+			_jsii_.MemberProperty{JsiiProperty: "creationStack", GoGetter: "CreationStack"},
+			_jsii_.MemberProperty{JsiiProperty: "customReportOptions", GoGetter: "CustomReportOptions"},
+			_jsii_.MemberProperty{JsiiProperty: "customReportOptionsInput", GoGetter: "CustomReportOptionsInput"},
+			_jsii_.MemberProperty{JsiiProperty: "fqn", GoGetter: "Fqn"},
+			_jsii_.MemberMethod{JsiiMethod: "getAnyMapAttribute", GoMethod: "GetAnyMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanAttribute", GoMethod: "GetBooleanAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getBooleanMapAttribute", GoMethod: "GetBooleanMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getListAttribute", GoMethod: "GetListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberAttribute", GoMethod: "GetNumberAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberListAttribute", GoMethod: "GetNumberListAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getNumberMapAttribute", GoMethod: "GetNumberMapAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringAttribute", GoMethod: "GetStringAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "internalValue", GoGetter: "InternalValue"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationAsList", GoMethod: "InterpolationAsList"},
+			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
+			_jsii_.MemberMethod{JsiiMethod: "putCustomReportOptions", GoMethod: "PutCustomReportOptions"},
+			_jsii_.MemberMethod{JsiiMethod: "resolve", GoMethod: "Resolve"},
+			_jsii_.MemberProperty{JsiiProperty: "syncStartDate", GoGetter: "SyncStartDate"},
+			_jsii_.MemberProperty{JsiiProperty: "syncStartDateInput", GoGetter: "SyncStartDateInput"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformAttribute", GoGetter: "TerraformAttribute"},
+			_jsii_.MemberProperty{JsiiProperty: "terraformResource", GoGetter: "TerraformResource"},
+			_jsii_.MemberMethod{JsiiMethod: "toString", GoMethod: "ToString"},
+		},
+		func() interface{} {
+			j := jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference{}
+			_jsii_.InitJsiiProxy(&j.Type__cdktnComplexObject)
+			return &j
+		},
 	)
 	_jsii_.RegisterStruct(
 		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptions",
@@ -6717,6 +6913,8 @@ func init() {
 		"@cdktn/provider-databricks.pipeline.PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference",
 		reflect.TypeOf((*PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberProperty{JsiiProperty: "adobeAnalyticsOptions", GoGetter: "AdobeAnalyticsOptions"},
+			_jsii_.MemberProperty{JsiiProperty: "adobeAnalyticsOptionsInput", GoGetter: "AdobeAnalyticsOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "apiSourceConnectorOptions", GoGetter: "ApiSourceConnectorOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "apiSourceConnectorOptionsInput", GoGetter: "ApiSourceConnectorOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "complexObjectIndex", GoGetter: "ComplexObjectIndex"},
@@ -6756,6 +6954,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "onedriveOptionsInput", GoGetter: "OnedriveOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "outlookOptions", GoGetter: "OutlookOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "outlookOptionsInput", GoGetter: "OutlookOptionsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "putAdobeAnalyticsOptions", GoMethod: "PutAdobeAnalyticsOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putApiSourceConnectorOptions", GoMethod: "PutApiSourceConnectorOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putConfluenceOptions", GoMethod: "PutConfluenceOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "putGdriveOptions", GoMethod: "PutGdriveOptions"},
@@ -6777,6 +6976,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "rabbitmqOptionsInput", GoGetter: "RabbitmqOptionsInput"},
 			_jsii_.MemberProperty{JsiiProperty: "redditAdsOptions", GoGetter: "RedditAdsOptions"},
 			_jsii_.MemberProperty{JsiiProperty: "redditAdsOptionsInput", GoGetter: "RedditAdsOptionsInput"},
+			_jsii_.MemberMethod{JsiiMethod: "resetAdobeAnalyticsOptions", GoMethod: "ResetAdobeAnalyticsOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetApiSourceConnectorOptions", GoMethod: "ResetApiSourceConnectorOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetConfluenceOptions", GoMethod: "ResetConfluenceOptions"},
 			_jsii_.MemberMethod{JsiiMethod: "resetGdriveOptions", GoMethod: "ResetGdriveOptions"},

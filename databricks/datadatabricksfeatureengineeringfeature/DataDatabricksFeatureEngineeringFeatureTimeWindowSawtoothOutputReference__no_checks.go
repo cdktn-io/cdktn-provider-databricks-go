@@ -67,6 +67,14 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureTimeWindowSawtoothOutp
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepDurationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetStepPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeatureTimeWindowSawtoothOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

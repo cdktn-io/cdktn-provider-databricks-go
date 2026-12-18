@@ -55,10 +55,6 @@ func (d *jsiiProxy_DataDatabricksLakewatchAlertConfigSecurityAlertExportConfigOu
 	return nil
 }
 
-func (d *jsiiProxy_DataDatabricksLakewatchAlertConfigSecurityAlertExportConfigOutputReference) validatePutSlackParameters(value *DataDatabricksLakewatchAlertConfigSecurityAlertExportConfigSlack) error {
-	return nil
-}
-
 func (d *jsiiProxy_DataDatabricksLakewatchAlertConfigSecurityAlertExportConfigOutputReference) validatePutTinesParameters(value *DataDatabricksLakewatchAlertConfigSecurityAlertExportConfigTines) error {
 	return nil
 }

@@ -5,7 +5,7 @@ package lakewatchrule
 
 
 type LakewatchRuleTimerange struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/lakewatch_rule#extend_lookback LakewatchRule#extend_lookback}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_rule#extend_lookback LakewatchRule#extend_lookback}.
 	ExtendLookback *string `field:"optional" json:"extendLookback" yaml:"extendLookback"`
 }
 

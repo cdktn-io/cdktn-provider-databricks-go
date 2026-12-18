@@ -67,6 +67,7 @@ type LakewatchDatasourceAutoloaderEnvelopeJsonArrayOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetPath()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -450,6 +451,14 @@ func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeJsonArrayOutputReference
 	)
 
 	return returns
+}
+
+func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeJsonArrayOutputReference) ResetPath() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetPath",
+		nil, // no parameters
+	)
 }
 
 func (l *jsiiProxy_LakewatchDatasourceAutoloaderEnvelopeJsonArrayOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

@@ -215,6 +215,17 @@ func (a *jsiiProxy_AccountNetworkPolicy) validateOverrideLogicalIdParameters(new
 	return nil
 }
 
+func (a *jsiiProxy_AccountNetworkPolicy) validatePutCrossWorkspacePolicyParameters(value *AccountNetworkPolicyCrossWorkspacePolicy) error {
+	if value == nil {
+		return fmt.Errorf("parameter value is required, but nil was provided")
+	}
+	if err := _jsii_.ValidateStruct(value, func() string { return "parameter value" }); err != nil {
+		return err
+	}
+
+	return nil
+}
+
 func (a *jsiiProxy_AccountNetworkPolicy) validatePutEgressParameters(value *AccountNetworkPolicyEgress) error {
 	if value == nil {
 		return fmt.Errorf("parameter value is required, but nil was provided")

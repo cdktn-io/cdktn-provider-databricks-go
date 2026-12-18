@@ -1,0 +1,109 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+//go:build no_runtime_type_checking
+
+package datadatabricksaccountnetworkpolicy
+
+// Building without runtime type checking enabled, so all the below just return nil
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetAnyMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetBooleanAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetBooleanMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetNumberAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetNumberListAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetNumberMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetStringAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateInterpolationForAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutAccountApiParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeAccountApi) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutAccountDatabricksOneParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeAccountDatabricksOne) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutAccountUiParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeAccountUi) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutAppsRuntimeParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeAppsRuntime) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutLakebaseRuntimeParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeLakebaseRuntime) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutWorkspaceApiParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeWorkspaceApi) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validatePutWorkspaceUiParameters(value *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeWorkspaceUi) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetAllDestinationsParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetComplexObjectIsFromSetParameters(val *bool) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetInternalValueParameters(val interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetTerraformAttributeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReference) validateSetTerraformResourceParameters(val cdktn.IInterpolatingParent) error {
+	return nil
+}
+
+func validateNewDataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesDestinationScopeOutputReferenceParameters(terraformResource cdktn.IInterpolatingParent, terraformAttribute *string) error {
+	return nil
+}
+

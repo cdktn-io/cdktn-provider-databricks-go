@@ -5,7 +5,7 @@ package notificationdestination
 
 
 type NotificationDestinationConfigAsanaTaskCreation struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/notification_destination#project_gid NotificationDestination#project_gid}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#project_gid NotificationDestination#project_gid}.
 	ProjectGid *string `field:"optional" json:"projectGid" yaml:"projectGid"`
 }
 

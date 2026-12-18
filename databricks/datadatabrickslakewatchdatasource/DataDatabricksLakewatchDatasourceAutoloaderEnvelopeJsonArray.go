@@ -5,7 +5,7 @@ package datadatabrickslakewatchdatasource
 
 
 type DataDatabricksLakewatchDatasourceAutoloaderEnvelopeJsonArray struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_datasource#path DataDatabricksLakewatchDatasource#path}.
-	Path *string `field:"required" json:"path" yaml:"path"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource#path DataDatabricksLakewatchDatasource#path}.
+	Path *string `field:"optional" json:"path" yaml:"path"`
 }
 

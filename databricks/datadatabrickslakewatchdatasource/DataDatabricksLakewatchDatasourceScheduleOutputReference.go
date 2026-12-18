@@ -43,6 +43,8 @@ type DataDatabricksLakewatchDatasourceScheduleOutputReference interface {
 	Enabled() interface{}
 	SetEnabled(val interface{})
 	EnabledInput() interface{}
+	FileArrival() DataDatabricksLakewatchDatasourceScheduleFileArrivalOutputReference
+	FileArrivalInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() *DataDatabricksLakewatchDatasourceSchedule
@@ -79,11 +81,13 @@ type DataDatabricksLakewatchDatasourceScheduleOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutFileArrival(value *DataDatabricksLakewatchDatasourceScheduleFileArrival)
 	ResetAtLeastEvery()
 	ResetComputeGroup()
 	ResetContinuous()
 	ResetCronExpression()
 	ResetEnabled()
+	ResetFileArrival()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -224,6 +228,26 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) Ena
 	_jsii_.Get(
 		j,
 		"enabledInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) FileArrival() DataDatabricksLakewatchDatasourceScheduleFileArrivalOutputReference {
+	var returns DataDatabricksLakewatchDatasourceScheduleFileArrivalOutputReference
+	_jsii_.Get(
+		j,
+		"fileArrival",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) FileArrivalInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"fileArrivalInput",
 		&returns,
 	)
 	return returns
@@ -593,6 +617,17 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) Int
 	return returns
 }
 
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) PutFileArrival(value *DataDatabricksLakewatchDatasourceScheduleFileArrival) {
+	if err := d.validatePutFileArrivalParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putFileArrival",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) ResetAtLeastEvery() {
 	_jsii_.InvokeVoid(
 		d,
@@ -629,6 +664,14 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) Res
 	_jsii_.InvokeVoid(
 		d,
 		"resetEnabled",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) ResetFileArrival() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetFileArrival",
 		nil, // no parameters
 	)
 }

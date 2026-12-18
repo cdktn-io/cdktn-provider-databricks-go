@@ -5,7 +5,7 @@ package featureengineeringfeature
 
 
 type FeatureEngineeringFeatureFunctionLookupEntitiesInput struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}.
 	Feature *FeatureEngineeringFeatureFunctionLookupEntitiesInputFeature `field:"optional" json:"feature" yaml:"feature"`
 }
 

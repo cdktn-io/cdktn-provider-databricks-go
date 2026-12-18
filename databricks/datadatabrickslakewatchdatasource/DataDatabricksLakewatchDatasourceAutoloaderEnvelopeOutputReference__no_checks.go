@@ -51,6 +51,10 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourceAutoloaderEnvelopeOutputRefe
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourceAutoloaderEnvelopeOutputReference) validatePutCriblParameters(value *DataDatabricksLakewatchDatasourceAutoloaderEnvelopeCribl) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchDatasourceAutoloaderEnvelopeOutputReference) validatePutJsonArrayParameters(value *DataDatabricksLakewatchDatasourceAutoloaderEnvelopeJsonArray) error {
 	return nil
 }

@@ -5,7 +5,7 @@ package policyinfo
 
 
 type PolicyInfoServiceCustomSqlFunction struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#function_name PolicyInfo#function_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#function_name PolicyInfo#function_name}.
 	FunctionName *string `field:"required" json:"functionName" yaml:"functionName"`
 }
 

@@ -5,7 +5,7 @@ package accountsettingv2
 
 
 type AccountSettingV2RepoAllowlistPermission struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_setting_v2#permission AccountSettingV2#permission}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_setting_v2#permission AccountSettingV2#permission}.
 	Permission *string `field:"required" json:"permission" yaml:"permission"`
 }
 

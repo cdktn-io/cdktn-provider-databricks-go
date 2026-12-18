@@ -63,10 +63,6 @@ func (j *jsiiProxy_SandboxSpecNetworkOutputReference) validateSetInternalValuePa
 	return nil
 }
 
-func (j *jsiiProxy_SandboxSpecNetworkOutputReference) validateSetInternetAccessParameters(val interface{}) error {
-	return nil
-}
-
 func (j *jsiiProxy_SandboxSpecNetworkOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

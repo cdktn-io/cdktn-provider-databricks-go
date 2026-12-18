@@ -39,8 +39,6 @@ type LakewatchAlertConfigSecurityAlertExportConfigOutputReference interface {
 	JiraInput() interface{}
 	ServiceNow() LakewatchAlertConfigSecurityAlertExportConfigServiceNowOutputReference
 	ServiceNowInput() interface{}
-	Slack() LakewatchAlertConfigSecurityAlertExportConfigSlackOutputReference
-	SlackInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -82,13 +80,11 @@ type LakewatchAlertConfigSecurityAlertExportConfigOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutJira(value *LakewatchAlertConfigSecurityAlertExportConfigJira)
 	PutServiceNow(value *LakewatchAlertConfigSecurityAlertExportConfigServiceNow)
-	PutSlack(value *LakewatchAlertConfigSecurityAlertExportConfigSlack)
 	PutTines(value *LakewatchAlertConfigSecurityAlertExportConfigTines)
 	PutWebhook(value *LakewatchAlertConfigSecurityAlertExportConfigWebhook)
 	ResetEnabled()
 	ResetJira()
 	ResetServiceNow()
-	ResetSlack()
 	ResetTines()
 	ResetWebhook()
 	ResetWorkspaceId()
@@ -212,26 +208,6 @@ func (j *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference)
 	_jsii_.Get(
 		j,
 		"serviceNowInput",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference) Slack() LakewatchAlertConfigSecurityAlertExportConfigSlackOutputReference {
-	var returns LakewatchAlertConfigSecurityAlertExportConfigSlackOutputReference
-	_jsii_.Get(
-		j,
-		"slack",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference) SlackInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"slackInput",
 		&returns,
 	)
 	return returns
@@ -630,17 +606,6 @@ func (l *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference)
 	)
 }
 
-func (l *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference) PutSlack(value *LakewatchAlertConfigSecurityAlertExportConfigSlack) {
-	if err := l.validatePutSlackParameters(value); err != nil {
-		panic(err)
-	}
-	_jsii_.InvokeVoid(
-		l,
-		"putSlack",
-		[]interface{}{value},
-	)
-}
-
 func (l *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference) PutTines(value *LakewatchAlertConfigSecurityAlertExportConfigTines) {
 	if err := l.validatePutTinesParameters(value); err != nil {
 		panic(err)
@@ -683,14 +648,6 @@ func (l *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference)
 	_jsii_.InvokeVoid(
 		l,
 		"resetServiceNow",
-		nil, // no parameters
-	)
-}
-
-func (l *jsiiProxy_LakewatchAlertConfigSecurityAlertExportConfigOutputReference) ResetSlack() {
-	_jsii_.InvokeVoid(
-		l,
-		"resetSlack",
 		nil, // no parameters
 	)
 }

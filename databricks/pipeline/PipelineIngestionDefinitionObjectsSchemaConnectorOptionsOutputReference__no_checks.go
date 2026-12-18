@@ -47,6 +47,10 @@ func (p *jsiiProxy_PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutpu
 	return nil
 }
 
+func (p *jsiiProxy_PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputReference) validatePutAdobeAnalyticsOptionsParameters(value *PipelineIngestionDefinitionObjectsSchemaConnectorOptionsAdobeAnalyticsOptions) error {
+	return nil
+}
+
 func (p *jsiiProxy_PipelineIngestionDefinitionObjectsSchemaConnectorOptionsOutputReference) validatePutApiSourceConnectorOptionsParameters(value *PipelineIngestionDefinitionObjectsSchemaConnectorOptionsApiSourceConnectorOptions) error {
 	return nil
 }

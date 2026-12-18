@@ -32,9 +32,6 @@ type SandboxSpecNetworkOutputReference interface {
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
-	InternetAccess() interface{}
-	SetInternetAccess(val interface{})
-	InternetAccessInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -67,7 +64,6 @@ type SandboxSpecNetworkOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
-	ResetInternetAccess()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -128,26 +124,6 @@ func (j *jsiiProxy_SandboxSpecNetworkOutputReference) InternalValue() interface{
 	_jsii_.Get(
 		j,
 		"internalValue",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_SandboxSpecNetworkOutputReference) InternetAccess() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccess",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_SandboxSpecNetworkOutputReference) InternetAccessInput() interface{} {
-	var returns interface{}
-	_jsii_.Get(
-		j,
-		"internetAccessInput",
 		&returns,
 	)
 	return returns
@@ -230,17 +206,6 @@ func (j *jsiiProxy_SandboxSpecNetworkOutputReference)SetInternalValue(val interf
 	_jsii_.Set(
 		j,
 		"internalValue",
-		val,
-	)
-}
-
-func (j *jsiiProxy_SandboxSpecNetworkOutputReference)SetInternetAccess(val interface{}) {
-	if err := j.validateSetInternetAccessParameters(val); err != nil {
-		panic(err)
-	}
-	_jsii_.Set(
-		j,
-		"internetAccess",
 		val,
 	)
 }
@@ -451,14 +416,6 @@ func (s *jsiiProxy_SandboxSpecNetworkOutputReference) InterpolationForAttribute(
 	)
 
 	return returns
-}
-
-func (s *jsiiProxy_SandboxSpecNetworkOutputReference) ResetInternetAccess() {
-	_jsii_.InvokeVoid(
-		s,
-		"resetInternetAccess",
-		nil, // no parameters
-	)
 }
 
 func (s *jsiiProxy_SandboxSpecNetworkOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

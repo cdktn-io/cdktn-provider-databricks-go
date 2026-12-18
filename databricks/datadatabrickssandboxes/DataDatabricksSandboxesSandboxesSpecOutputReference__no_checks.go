@@ -55,6 +55,10 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validate
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validatePutIdentityParameters(value *DataDatabricksSandboxesSandboxesSpecIdentity) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) validatePutNetworkParameters(value *DataDatabricksSandboxesSandboxesSpecNetwork) error {
 	return nil
 }

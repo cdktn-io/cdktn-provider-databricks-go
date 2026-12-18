@@ -67,6 +67,10 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutput
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference) validateSetIngestHistoricalDataParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference) validateSetInternalValueParameters(val *DataDatabricksLakewatchDatasourceUnityCatalogConnection) error {
 	return nil
 }

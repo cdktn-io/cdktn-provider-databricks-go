@@ -47,6 +47,10 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) val
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) validatePutFileArrivalParameters(value *DataDatabricksLakewatchDatasourceScheduleFileArrival) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchDatasourceScheduleOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

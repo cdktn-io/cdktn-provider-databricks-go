@@ -1,0 +1,11 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package datadatabrickssandbox
+
+
+type DataDatabricksSandboxSpecIdentity struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/sandbox#api_scopes DataDatabricksSandbox#api_scopes}.
+	ApiScopes *[]*string `field:"optional" json:"apiScopes" yaml:"apiScopes"`
+}
+

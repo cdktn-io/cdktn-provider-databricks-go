@@ -51,6 +51,10 @@ func (d *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetCleanRoomSecureConnectEnablementParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetCloudParameters(val *string) error {
 	return nil
 }
@@ -84,6 +88,10 @@ func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) v
 }
 
 func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetDeltaSharingScopeParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetDeltaSharingSecureConnectEnablementParameters(val *string) error {
 	return nil
 }
 

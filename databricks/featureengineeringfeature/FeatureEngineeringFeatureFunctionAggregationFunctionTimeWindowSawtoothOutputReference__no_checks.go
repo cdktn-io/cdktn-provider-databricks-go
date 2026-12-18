@@ -67,6 +67,14 @@ func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindo
 	return nil
 }
 
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtoothOutputReference) validateSetStepDurationParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtoothOutputReference) validateSetStepPolicyParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtoothOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

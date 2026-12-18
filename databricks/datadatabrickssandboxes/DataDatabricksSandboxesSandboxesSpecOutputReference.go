@@ -34,6 +34,8 @@ type DataDatabricksSandboxesSandboxesSpecOutputReference interface {
 	EnvironmentInput() interface{}
 	// Experimental.
 	Fqn() *string
+	Identity() DataDatabricksSandboxesSandboxesSpecIdentityOutputReference
+	IdentityInput() interface{}
 	InternalValue() *DataDatabricksSandboxesSandboxesSpec
 	SetInternalValue(val *DataDatabricksSandboxesSandboxesSpec)
 	Network() DataDatabricksSandboxesSandboxesSpecNetworkOutputReference
@@ -74,10 +76,12 @@ type DataDatabricksSandboxesSandboxesSpecOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCompute(value *DataDatabricksSandboxesSandboxesSpecCompute)
 	PutEnvironment(value *DataDatabricksSandboxesSandboxesSpecEnvironment)
+	PutIdentity(value *DataDatabricksSandboxesSandboxesSpecIdentity)
 	PutNetwork(value *DataDatabricksSandboxesSandboxesSpecNetwork)
 	PutStorage(value *DataDatabricksSandboxesSandboxesSpecStorage)
 	ResetCompute()
 	ResetEnvironment()
+	ResetIdentity()
 	ResetNetwork()
 	ResetStorage()
 	// Produce the Token's value at resolution time.
@@ -170,6 +174,26 @@ func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) Fqn() *s
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) Identity() DataDatabricksSandboxesSandboxesSpecIdentityOutputReference {
+	var returns DataDatabricksSandboxesSandboxesSpecIdentityOutputReference
+	_jsii_.Get(
+		j,
+		"identity",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) IdentityInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"identityInput",
 		&returns,
 	)
 	return returns
@@ -536,6 +560,17 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutEnvir
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutIdentity(value *DataDatabricksSandboxesSandboxesSpecIdentity) {
+	if err := d.validatePutIdentityParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putIdentity",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) PutNetwork(value *DataDatabricksSandboxesSandboxesSpecNetwork) {
 	if err := d.validatePutNetworkParameters(value); err != nil {
 		panic(err)
@@ -570,6 +605,14 @@ func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetEnv
 	_jsii_.InvokeVoid(
 		d,
 		"resetEnvironment",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksSandboxesSandboxesSpecOutputReference) ResetIdentity() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetIdentity",
 		nil, // no parameters
 	)
 }

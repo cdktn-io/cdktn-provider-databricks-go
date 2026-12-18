@@ -282,6 +282,14 @@ func (j *jsiiProxy_Metastore) validateSetApiParameters(val *string) error {
 	return nil
 }
 
+func (j *jsiiProxy_Metastore) validateSetCleanRoomSecureConnectEnablementParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_Metastore) validateSetConnectionParameters(val interface{}) error {
 	switch val.(type) {
 	case *cdktn.SSHProvisionerConnection:
@@ -397,6 +405,14 @@ func (j *jsiiProxy_Metastore) validateSetDeltaSharingRecipientTokenLifetimeInSec
 }
 
 func (j *jsiiProxy_Metastore) validateSetDeltaSharingScopeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_Metastore) validateSetDeltaSharingSecureConnectEnablementParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

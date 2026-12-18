@@ -31,10 +31,18 @@ type DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunction
 	Delay() *string
 	SetDelay(val *string)
 	DelayInput() *string
+	EffectiveStepDuration() *string
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	RefreshCutoffOffset() *string
+	StepDuration() *string
+	SetStepDuration(val *string)
+	StepDurationInput() *string
+	StepPolicy() *string
+	SetStepPolicy(val *string)
+	StepPolicyInput() *string
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -71,6 +79,8 @@ type DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunction
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetDelay()
+	ResetStepDuration()
+	ResetStepPolicy()
 	ResetWindowDuration()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -137,6 +147,16 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggre
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) EffectiveStepDuration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveStepDuration",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
@@ -152,6 +172,56 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggre
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) RefreshCutoffOffset() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"refreshCutoffOffset",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) StepDuration() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"stepDuration",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) StepDurationInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"stepDurationInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) StepPolicy() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"stepPolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) StepPolicyInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"stepPolicyInput",
 		&returns,
 	)
 	return returns
@@ -265,6 +335,28 @@ func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggre
 	_jsii_.Set(
 		j,
 		"internalValue",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference)SetStepDuration(val *string) {
+	if err := j.validateSetStepDurationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"stepDuration",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference)SetStepPolicy(val *string) {
+	if err := j.validateSetStepPolicyParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"stepPolicy",
 		val,
 	)
 }
@@ -492,6 +584,22 @@ func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggre
 	_jsii_.InvokeVoid(
 		d,
 		"resetDelay",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) ResetStepDuration() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStepDuration",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksFeatureEngineeringFeaturesFeaturesFunctionAggregationFunctionTimeWindowSawtoothOutputReference) ResetStepPolicy() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetStepPolicy",
 		nil, // no parameters
 	)
 }

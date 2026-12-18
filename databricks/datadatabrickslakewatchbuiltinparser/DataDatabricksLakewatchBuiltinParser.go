@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser}.
 type DataDatabricksLakewatchBuiltinParser interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -354,7 +354,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchBuiltinParser) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser} Data Source.
 func NewDataDatabricksLakewatchBuiltinParser(scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserConfig) DataDatabricksLakewatchBuiltinParser {
 	_init_.Initialize()
 
@@ -372,7 +372,7 @@ func NewDataDatabricksLakewatchBuiltinParser(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser databricks_lakewatch_builtin_parser} Data Source.
 func NewDataDatabricksLakewatchBuiltinParser_Override(d DataDatabricksLakewatchBuiltinParser, scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserConfig) {
 	_init_.Initialize()
 

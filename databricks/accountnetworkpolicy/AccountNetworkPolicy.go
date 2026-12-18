@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_network_policy databricks_account_network_policy}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy databricks_account_network_policy}.
 type AccountNetworkPolicy interface {
 	cdktn.TerraformResource
 	AccountId() *string
@@ -30,6 +30,8 @@ type AccountNetworkPolicy interface {
 	Count() interface{}
 	// Experimental.
 	SetCount(val interface{})
+	CrossWorkspacePolicy() AccountNetworkPolicyCrossWorkspacePolicyOutputReference
+	CrossWorkspacePolicyInput() interface{}
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -152,6 +154,7 @@ type AccountNetworkPolicy interface {
 	// Overrides the auto-generated logical ID with a specific ID.
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
+	PutCrossWorkspacePolicy(value *AccountNetworkPolicyCrossWorkspacePolicy)
 	PutEgress(value *AccountNetworkPolicyEgress)
 	PutIngress(value *AccountNetworkPolicyIngress)
 	PutIngressDryRun(value *AccountNetworkPolicyIngressDryRun)
@@ -169,6 +172,7 @@ type AccountNetworkPolicy interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetAccountId()
+	ResetCrossWorkspacePolicy()
 	ResetEgress()
 	ResetIngress()
 	ResetIngressDryRun()
@@ -258,6 +262,26 @@ func (j *jsiiProxy_AccountNetworkPolicy) Count() interface{} {
 	_jsii_.Get(
 		j,
 		"count",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicy) CrossWorkspacePolicy() AccountNetworkPolicyCrossWorkspacePolicyOutputReference {
+	var returns AccountNetworkPolicyCrossWorkspacePolicyOutputReference
+	_jsii_.Get(
+		j,
+		"crossWorkspacePolicy",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicy) CrossWorkspacePolicyInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"crossWorkspacePolicyInput",
 		&returns,
 	)
 	return returns
@@ -464,7 +488,7 @@ func (j *jsiiProxy_AccountNetworkPolicy) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_network_policy databricks_account_network_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy databricks_account_network_policy} Resource.
 func NewAccountNetworkPolicy(scope constructs.Construct, id *string, config *AccountNetworkPolicyConfig) AccountNetworkPolicy {
 	_init_.Initialize()
 
@@ -482,7 +506,7 @@ func NewAccountNetworkPolicy(scope constructs.Construct, id *string, config *Acc
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_network_policy databricks_account_network_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_network_policy databricks_account_network_policy} Resource.
 func NewAccountNetworkPolicy_Override(a AccountNetworkPolicy, scope constructs.Construct, id *string, config *AccountNetworkPolicyConfig) {
 	_init_.Initialize()
 
@@ -952,6 +976,17 @@ func (a *jsiiProxy_AccountNetworkPolicy) OverrideLogicalId(newLogicalId *string)
 	)
 }
 
+func (a *jsiiProxy_AccountNetworkPolicy) PutCrossWorkspacePolicy(value *AccountNetworkPolicyCrossWorkspacePolicy) {
+	if err := a.validatePutCrossWorkspacePolicyParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putCrossWorkspacePolicy",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AccountNetworkPolicy) PutEgress(value *AccountNetworkPolicyEgress) {
 	if err := a.validatePutEgressParameters(value); err != nil {
 		panic(err)
@@ -1000,6 +1035,14 @@ func (a *jsiiProxy_AccountNetworkPolicy) ResetAccountId() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetAccountId",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AccountNetworkPolicy) ResetCrossWorkspacePolicy() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetCrossWorkspacePolicy",
 		nil, // no parameters
 	)
 }

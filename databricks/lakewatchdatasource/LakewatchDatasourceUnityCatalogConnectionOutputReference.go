@@ -38,6 +38,9 @@ type LakewatchDatasourceUnityCatalogConnectionOutputReference interface {
 	EffectiveStartTime() *string
 	// Experimental.
 	Fqn() *string
+	IngestHistoricalData() interface{}
+	SetIngestHistoricalData(val interface{})
+	IngestHistoricalDataInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	StartTime() *string
@@ -76,6 +79,7 @@ type LakewatchDatasourceUnityCatalogConnectionOutputReference interface {
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetConfiguration()
+	ResetIngestHistoricalData()
 	ResetStartTime()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -187,6 +191,26 @@ func (j *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference) Fqn
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference) IngestHistoricalData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestHistoricalData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference) IngestHistoricalDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestHistoricalDataInput",
 		&returns,
 	)
 	return returns
@@ -310,6 +334,17 @@ func (j *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference)SetC
 	_jsii_.Set(
 		j,
 		"connectionName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference)SetIngestHistoricalData(val interface{}) {
+	if err := j.validateSetIngestHistoricalDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ingestHistoricalData",
 		val,
 	)
 }
@@ -548,6 +583,14 @@ func (l *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference) Res
 	_jsii_.InvokeVoid(
 		l,
 		"resetConfiguration",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LakewatchDatasourceUnityCatalogConnectionOutputReference) ResetIngestHistoricalData() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetIngestHistoricalData",
 		nil, // no parameters
 	)
 }

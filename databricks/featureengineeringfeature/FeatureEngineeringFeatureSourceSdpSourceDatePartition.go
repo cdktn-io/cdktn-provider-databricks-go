@@ -5,9 +5,9 @@ package featureengineeringfeature
 
 
 type FeatureEngineeringFeatureSourceSdpSourceDatePartition struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#column FeatureEngineeringFeature#column}.
 	Column *string `field:"required" json:"column" yaml:"column"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#spark_datetime_format FeatureEngineeringFeature#spark_datetime_format}.
 	SparkDatetimeFormat *string `field:"optional" json:"sparkDatetimeFormat" yaml:"sparkDatetimeFormat"`
 }
 

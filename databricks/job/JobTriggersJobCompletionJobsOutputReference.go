@@ -70,6 +70,7 @@ type JobTriggersJobCompletionJobsOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetJobId()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -484,6 +485,14 @@ func (j *jsiiProxy_JobTriggersJobCompletionJobsOutputReference) InterpolationFor
 	)
 
 	return returns
+}
+
+func (j *jsiiProxy_JobTriggersJobCompletionJobsOutputReference) ResetJobId() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetJobId",
+		nil, // no parameters
+	)
 }
 
 func (j *jsiiProxy_JobTriggersJobCompletionJobsOutputReference) Resolve(context cdktn.IResolveContext) interface{} {

@@ -5,13 +5,13 @@ package genieagent
 
 
 type GenieAgentDefinitionInstructions struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/genie_agent#example_question_sqls GenieAgent#example_question_sqls}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#example_question_sqls GenieAgent#example_question_sqls}.
 	ExampleQuestionSqls interface{} `field:"optional" json:"exampleQuestionSqls" yaml:"exampleQuestionSqls"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/genie_agent#join_specs GenieAgent#join_specs}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#join_specs GenieAgent#join_specs}.
 	JoinSpecs interface{} `field:"optional" json:"joinSpecs" yaml:"joinSpecs"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/genie_agent#sql_snippets GenieAgent#sql_snippets}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#sql_snippets GenieAgent#sql_snippets}.
 	SqlSnippets *GenieAgentDefinitionInstructionsSqlSnippets `field:"optional" json:"sqlSnippets" yaml:"sqlSnippets"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/genie_agent#text_instruction GenieAgent#text_instruction}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#text_instruction GenieAgent#text_instruction}.
 	TextInstruction *GenieAgentDefinitionInstructionsTextInstruction `field:"optional" json:"textInstruction" yaml:"textInstruction"`
 }
 

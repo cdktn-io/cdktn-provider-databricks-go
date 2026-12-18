@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore databricks_metastore}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore databricks_metastore}.
 type Metastore interface {
 	cdktn.TerraformResource
 	Api() *string
@@ -20,6 +20,9 @@ type Metastore interface {
 	ApiInput() *string
 	// Experimental.
 	CdktfStack() cdktn.TerraformStack
+	CleanRoomSecureConnectEnablement() *string
+	SetCleanRoomSecureConnectEnablement(val *string)
+	CleanRoomSecureConnectEnablementInput() *string
 	Cloud() *string
 	// Experimental.
 	Connection() interface{}
@@ -45,6 +48,9 @@ type Metastore interface {
 	DeltaSharingScope() *string
 	SetDeltaSharingScope(val *string)
 	DeltaSharingScopeInput() *string
+	DeltaSharingSecureConnectEnablement() *string
+	SetDeltaSharingSecureConnectEnablement(val *string)
+	DeltaSharingSecureConnectEnablementInput() *string
 	// Experimental.
 	DependsOn() *[]*string
 	// Experimental.
@@ -209,10 +215,12 @@ type Metastore interface {
 	// Experimental.
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetApi()
+	ResetCleanRoomSecureConnectEnablement()
 	ResetDefaultDataAccessConfigId()
 	ResetDeltaSharingOrganizationName()
 	ResetDeltaSharingRecipientTokenLifetimeInSeconds()
 	ResetDeltaSharingScope()
+	ResetDeltaSharingSecureConnectEnablement()
 	ResetExternalAccessEnabled()
 	ResetForceDestroy()
 	ResetId()
@@ -279,6 +287,26 @@ func (j *jsiiProxy_Metastore) CdktfStack() cdktn.TerraformStack {
 	_jsii_.Get(
 		j,
 		"cdktfStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Metastore) CleanRoomSecureConnectEnablement() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cleanRoomSecureConnectEnablement",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Metastore) CleanRoomSecureConnectEnablementInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cleanRoomSecureConnectEnablementInput",
 		&returns,
 	)
 	return returns
@@ -419,6 +447,26 @@ func (j *jsiiProxy_Metastore) DeltaSharingScopeInput() *string {
 	_jsii_.Get(
 		j,
 		"deltaSharingScopeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Metastore) DeltaSharingSecureConnectEnablement() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deltaSharingSecureConnectEnablement",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Metastore) DeltaSharingSecureConnectEnablementInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deltaSharingSecureConnectEnablementInput",
 		&returns,
 	)
 	return returns
@@ -805,7 +853,7 @@ func (j *jsiiProxy_Metastore) UpdatedBy() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore databricks_metastore} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore databricks_metastore} Resource.
 func NewMetastore(scope constructs.Construct, id *string, config *MetastoreConfig) Metastore {
 	_init_.Initialize()
 
@@ -823,7 +871,7 @@ func NewMetastore(scope constructs.Construct, id *string, config *MetastoreConfi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/metastore databricks_metastore} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/metastore databricks_metastore} Resource.
 func NewMetastore_Override(m Metastore, scope constructs.Construct, id *string, config *MetastoreConfig) {
 	_init_.Initialize()
 
@@ -841,6 +889,17 @@ func (j *jsiiProxy_Metastore)SetApi(val *string) {
 	_jsii_.Set(
 		j,
 		"api",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Metastore)SetCleanRoomSecureConnectEnablement(val *string) {
+	if err := j.validateSetCleanRoomSecureConnectEnablementParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"cleanRoomSecureConnectEnablement",
 		val,
 	)
 }
@@ -907,6 +966,17 @@ func (j *jsiiProxy_Metastore)SetDeltaSharingScope(val *string) {
 	_jsii_.Set(
 		j,
 		"deltaSharingScope",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Metastore)SetDeltaSharingSecureConnectEnablement(val *string) {
+	if err := j.validateSetDeltaSharingSecureConnectEnablementParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deltaSharingSecureConnectEnablement",
 		val,
 	)
 }
@@ -1466,6 +1536,14 @@ func (m *jsiiProxy_Metastore) ResetApi() {
 	)
 }
 
+func (m *jsiiProxy_Metastore) ResetCleanRoomSecureConnectEnablement() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetCleanRoomSecureConnectEnablement",
+		nil, // no parameters
+	)
+}
+
 func (m *jsiiProxy_Metastore) ResetDefaultDataAccessConfigId() {
 	_jsii_.InvokeVoid(
 		m,
@@ -1494,6 +1572,14 @@ func (m *jsiiProxy_Metastore) ResetDeltaSharingScope() {
 	_jsii_.InvokeVoid(
 		m,
 		"resetDeltaSharingScope",
+		nil, // no parameters
+	)
+}
+
+func (m *jsiiProxy_Metastore) ResetDeltaSharingSecureConnectEnablement() {
+	_jsii_.InvokeVoid(
+		m,
+		"resetDeltaSharingSecureConnectEnablement",
 		nil, // no parameters
 	)
 }

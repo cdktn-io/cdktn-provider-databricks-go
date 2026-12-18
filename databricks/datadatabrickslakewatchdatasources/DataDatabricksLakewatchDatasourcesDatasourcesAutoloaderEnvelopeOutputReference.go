@@ -30,6 +30,8 @@ type DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputRefere
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	Cribl() DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblOutputReference
+	CriblInput() interface{}
 	// Experimental.
 	Fqn() *string
 	InternalValue() interface{}
@@ -69,8 +71,10 @@ type DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputRefere
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCloudWatchLogs(value *DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCloudWatchLogs)
+	PutCribl(value *DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl)
 	PutJsonArray(value *DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArray)
 	ResetCloudWatchLogs()
+	ResetCribl()
 	ResetJsonArray()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -132,6 +136,26 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelo
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputReference) Cribl() DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblOutputReference {
+	var returns DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCriblOutputReference
+	_jsii_.Get(
+		j,
+		"cribl",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputReference) CriblInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"criblInput",
 		&returns,
 	)
 	return returns
@@ -477,6 +501,17 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelo
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputReference) PutCribl(value *DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeCribl) {
+	if err := d.validatePutCriblParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putCribl",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputReference) PutJsonArray(value *DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeJsonArray) {
 	if err := d.validatePutJsonArrayParameters(value); err != nil {
 		panic(err)
@@ -492,6 +527,14 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelo
 	_jsii_.InvokeVoid(
 		d,
 		"resetCloudWatchLogs",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesAutoloaderEnvelopeOutputReference) ResetCribl() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCribl",
 		nil, // no parameters
 	)
 }

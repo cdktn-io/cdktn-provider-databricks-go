@@ -55,10 +55,6 @@ func (l *jsiiProxy_LakewatchAlertConfigSystemAlertExportConfigOutputReference) v
 	return nil
 }
 
-func (l *jsiiProxy_LakewatchAlertConfigSystemAlertExportConfigOutputReference) validatePutSlackParameters(value *LakewatchAlertConfigSystemAlertExportConfigSlack) error {
-	return nil
-}
-
 func (l *jsiiProxy_LakewatchAlertConfigSystemAlertExportConfigOutputReference) validatePutTinesParameters(value *LakewatchAlertConfigSystemAlertExportConfigTines) error {
 	return nil
 }

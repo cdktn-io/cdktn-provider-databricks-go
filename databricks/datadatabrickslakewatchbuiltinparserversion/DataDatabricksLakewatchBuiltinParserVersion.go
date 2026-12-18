@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version}.
 type DataDatabricksLakewatchBuiltinParserVersion interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -365,7 +365,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersion) Version() *float
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version} Data Source.
 func NewDataDatabricksLakewatchBuiltinParserVersion(scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserVersionConfig) DataDatabricksLakewatchBuiltinParserVersion {
 	_init_.Initialize()
 
@@ -383,7 +383,7 @@ func NewDataDatabricksLakewatchBuiltinParserVersion(scope constructs.Construct, 
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_version databricks_lakewatch_builtin_parser_version} Data Source.
 func NewDataDatabricksLakewatchBuiltinParserVersion_Override(d DataDatabricksLakewatchBuiltinParserVersion, scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserVersionConfig) {
 	_init_.Initialize()
 

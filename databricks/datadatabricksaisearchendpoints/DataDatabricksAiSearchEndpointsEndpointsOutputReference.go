@@ -37,6 +37,7 @@ type DataDatabricksAiSearchEndpointsEndpointsOutputReference interface {
 	EndpointType() *string
 	// Experimental.
 	Fqn() *string
+	Guidance() DataDatabricksAiSearchEndpointsEndpointsGuidanceOutputReference
 	Id() *string
 	IndexCount() *float64
 	InternalValue() *DataDatabricksAiSearchEndpointsEndpoints
@@ -61,6 +62,7 @@ type DataDatabricksAiSearchEndpointsEndpointsOutputReference interface {
 	ThroughputInfo() DataDatabricksAiSearchEndpointsEndpointsThroughputInfoOutputReference
 	UpdateTime() *string
 	UsagePolicyId() *string
+	Warnings() DataDatabricksAiSearchEndpointsEndpointsWarningsList
 	// Experimental.
 	ComputeFqn() *string
 	// Experimental.
@@ -207,6 +209,16 @@ func (j *jsiiProxy_DataDatabricksAiSearchEndpointsEndpointsOutputReference) Fqn(
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAiSearchEndpointsEndpointsOutputReference) Guidance() DataDatabricksAiSearchEndpointsEndpointsGuidanceOutputReference {
+	var returns DataDatabricksAiSearchEndpointsEndpointsGuidanceOutputReference
+	_jsii_.Get(
+		j,
+		"guidance",
 		&returns,
 	)
 	return returns
@@ -367,6 +379,16 @@ func (j *jsiiProxy_DataDatabricksAiSearchEndpointsEndpointsOutputReference) Usag
 	_jsii_.Get(
 		j,
 		"usagePolicyId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAiSearchEndpointsEndpointsOutputReference) Warnings() DataDatabricksAiSearchEndpointsEndpointsWarningsList {
+	var returns DataDatabricksAiSearchEndpointsEndpointsWarningsList
+	_jsii_.Get(
+		j,
+		"warnings",
 		&returns,
 	)
 	return returns

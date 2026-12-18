@@ -1,0 +1,13 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package zeroopsagent
+
+
+type ZeroOpsAgentRunAs struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#service_principal_name ZeroOpsAgent#service_principal_name}.
+	ServicePrincipalName *string `field:"optional" json:"servicePrincipalName" yaml:"servicePrincipalName"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#user_name ZeroOpsAgent#user_name}.
+	UserName *string `field:"optional" json:"userName" yaml:"userName"`
+}
+

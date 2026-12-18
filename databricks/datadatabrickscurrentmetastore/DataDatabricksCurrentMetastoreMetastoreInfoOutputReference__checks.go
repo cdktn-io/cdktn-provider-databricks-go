@@ -101,6 +101,14 @@ func (d *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) v
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetCleanRoomSecureConnectEnablementParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetCloudParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -215,6 +223,14 @@ func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) v
 }
 
 func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetDeltaSharingScopeParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_DataDatabricksCurrentMetastoreMetastoreInfoOutputReference) validateSetDeltaSharingSecureConnectEnablementParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

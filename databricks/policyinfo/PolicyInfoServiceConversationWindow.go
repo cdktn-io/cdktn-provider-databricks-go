@@ -5,7 +5,7 @@ package policyinfo
 
 
 type PolicyInfoServiceConversationWindow struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/policy_info#max_turns PolicyInfo#max_turns}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#max_turns PolicyInfo#max_turns}.
 	MaxTurns *float64 `field:"optional" json:"maxTurns" yaml:"maxTurns"`
 }
 

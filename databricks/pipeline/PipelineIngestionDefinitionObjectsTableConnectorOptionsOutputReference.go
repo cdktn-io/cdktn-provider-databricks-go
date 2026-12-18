@@ -13,6 +13,8 @@ import (
 
 type PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference interface {
 	cdktn.ComplexObject
+	AdobeAnalyticsOptions() PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference
+	AdobeAnalyticsOptionsInput() *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions
 	ApiSourceConnectorOptions() PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptionsOutputReference
 	ApiSourceConnectorOptionsInput() *PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptions
 	// the index of the complex object in a list.
@@ -98,6 +100,7 @@ type PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference inte
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutAdobeAnalyticsOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions)
 	PutApiSourceConnectorOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptions)
 	PutConfluenceOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsConfluenceOptions)
 	PutGdriveOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsGdriveOptions)
@@ -115,6 +118,7 @@ type PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference inte
 	PutSmartsheetOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsSmartsheetOptions)
 	PutTiktokAdsOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsTiktokAdsOptions)
 	PutZendeskSupportOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsZendeskSupportOptions)
+	ResetAdobeAnalyticsOptions()
 	ResetApiSourceConnectorOptions()
 	ResetConfluenceOptions()
 	ResetGdriveOptions()
@@ -145,6 +149,26 @@ type PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference inte
 // The jsii proxy struct for PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference
 type jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) AdobeAnalyticsOptions() PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference {
+	var returns PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsOutputReference
+	_jsii_.Get(
+		j,
+		"adobeAnalyticsOptions",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) AdobeAnalyticsOptionsInput() *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions {
+	var returns *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions
+	_jsii_.Get(
+		j,
+		"adobeAnalyticsOptionsInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) ApiSourceConnectorOptions() PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptionsOutputReference {
@@ -826,6 +850,17 @@ func (p *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutput
 	return returns
 }
 
+func (p *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) PutAdobeAnalyticsOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions) {
+	if err := p.validatePutAdobeAnalyticsOptionsParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		p,
+		"putAdobeAnalyticsOptions",
+		[]interface{}{value},
+	)
+}
+
 func (p *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) PutApiSourceConnectorOptions(value *PipelineIngestionDefinitionObjectsTableConnectorOptionsApiSourceConnectorOptions) {
 	if err := p.validatePutApiSourceConnectorOptionsParameters(value); err != nil {
 		panic(err)
@@ -1010,6 +1045,14 @@ func (p *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutput
 		p,
 		"putZendeskSupportOptions",
 		[]interface{}{value},
+	)
+}
+
+func (p *jsiiProxy_PipelineIngestionDefinitionObjectsTableConnectorOptionsOutputReference) ResetAdobeAnalyticsOptions() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetAdobeAnalyticsOptions",
+		nil, // no parameters
 	)
 }
 

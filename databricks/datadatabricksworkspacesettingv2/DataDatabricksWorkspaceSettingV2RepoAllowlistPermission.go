@@ -5,7 +5,7 @@ package datadatabricksworkspacesettingv2
 
 
 type DataDatabricksWorkspaceSettingV2RepoAllowlistPermission struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/workspace_setting_v2#permission DataDatabricksWorkspaceSettingV2#permission}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/workspace_setting_v2#permission DataDatabricksWorkspaceSettingV2#permission}.
 	Permission *string `field:"required" json:"permission" yaml:"permission"`
 }
 

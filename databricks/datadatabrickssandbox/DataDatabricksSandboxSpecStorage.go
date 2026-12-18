@@ -5,7 +5,7 @@ package datadatabrickssandbox
 
 
 type DataDatabricksSandboxSpecStorage struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/data-sources/sandbox#persistence_enabled DataDatabricksSandbox#persistence_enabled}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/sandbox#persistence_enabled DataDatabricksSandbox#persistence_enabled}.
 	PersistenceEnabled interface{} `field:"optional" json:"persistenceEnabled" yaml:"persistenceEnabled"`
 }
 

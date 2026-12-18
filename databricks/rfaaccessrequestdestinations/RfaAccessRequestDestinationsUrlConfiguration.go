@@ -5,11 +5,11 @@ package rfaaccessrequestdestinations
 
 
 type RfaAccessRequestDestinationsUrlConfiguration struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations#dynamic_url RfaAccessRequestDestinations#dynamic_url}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/rfa_access_request_destinations#dynamic_url RfaAccessRequestDestinations#dynamic_url}.
 	DynamicUrl *string `field:"optional" json:"dynamicUrl" yaml:"dynamicUrl"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations#redirect_url RfaAccessRequestDestinations#redirect_url}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/rfa_access_request_destinations#redirect_url RfaAccessRequestDestinations#redirect_url}.
 	RedirectUrl *string `field:"optional" json:"redirectUrl" yaml:"redirectUrl"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/rfa_access_request_destinations#syntax_version RfaAccessRequestDestinations#syntax_version}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/rfa_access_request_destinations#syntax_version RfaAccessRequestDestinations#syntax_version}.
 	SyntaxVersion *float64 `field:"optional" json:"syntaxVersion" yaml:"syntaxVersion"`
 }
 

@@ -63,10 +63,6 @@ func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) validateSetI
 	return nil
 }
 
-func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) validateSetInternetAccessParameters(val interface{}) error {
-	return nil
-}
-
 func (j *jsiiProxy_DataDatabricksSandboxSpecNetworkOutputReference) validateSetTerraformAttributeParameters(val *string) error {
 	return nil
 }

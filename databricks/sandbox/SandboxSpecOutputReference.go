@@ -34,6 +34,8 @@ type SandboxSpecOutputReference interface {
 	EnvironmentInput() interface{}
 	// Experimental.
 	Fqn() *string
+	Identity() SandboxSpecIdentityOutputReference
+	IdentityInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Network() SandboxSpecNetworkOutputReference
@@ -74,10 +76,12 @@ type SandboxSpecOutputReference interface {
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutCompute(value *SandboxSpecCompute)
 	PutEnvironment(value *SandboxSpecEnvironment)
+	PutIdentity(value *SandboxSpecIdentity)
 	PutNetwork(value *SandboxSpecNetwork)
 	PutStorage(value *SandboxSpecStorage)
 	ResetCompute()
 	ResetEnvironment()
+	ResetIdentity()
 	ResetNetwork()
 	ResetStorage()
 	// Produce the Token's value at resolution time.
@@ -170,6 +174,26 @@ func (j *jsiiProxy_SandboxSpecOutputReference) Fqn() *string {
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) Identity() SandboxSpecIdentityOutputReference {
+	var returns SandboxSpecIdentityOutputReference
+	_jsii_.Get(
+		j,
+		"identity",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_SandboxSpecOutputReference) IdentityInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"identityInput",
 		&returns,
 	)
 	return returns
@@ -536,6 +560,17 @@ func (s *jsiiProxy_SandboxSpecOutputReference) PutEnvironment(value *SandboxSpec
 	)
 }
 
+func (s *jsiiProxy_SandboxSpecOutputReference) PutIdentity(value *SandboxSpecIdentity) {
+	if err := s.validatePutIdentityParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		s,
+		"putIdentity",
+		[]interface{}{value},
+	)
+}
+
 func (s *jsiiProxy_SandboxSpecOutputReference) PutNetwork(value *SandboxSpecNetwork) {
 	if err := s.validatePutNetworkParameters(value); err != nil {
 		panic(err)
@@ -570,6 +605,14 @@ func (s *jsiiProxy_SandboxSpecOutputReference) ResetEnvironment() {
 	_jsii_.InvokeVoid(
 		s,
 		"resetEnvironment",
+		nil, // no parameters
+	)
+}
+
+func (s *jsiiProxy_SandboxSpecOutputReference) ResetIdentity() {
+	_jsii_.InvokeVoid(
+		s,
+		"resetIdentity",
 		nil, // no parameters
 	)
 }

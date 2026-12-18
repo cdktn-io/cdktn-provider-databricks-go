@@ -38,6 +38,9 @@ type DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference inte
 	EffectiveStartTime() *string
 	// Experimental.
 	Fqn() *string
+	IngestHistoricalData() interface{}
+	SetIngestHistoricalData(val interface{})
+	IngestHistoricalDataInput() interface{}
 	InternalValue() *DataDatabricksLakewatchDatasourceUnityCatalogConnection
 	SetInternalValue(val *DataDatabricksLakewatchDatasourceUnityCatalogConnection)
 	StartTime() *string
@@ -76,6 +79,7 @@ type DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference inte
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetConfiguration()
+	ResetIngestHistoricalData()
 	ResetStartTime()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -187,6 +191,26 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutput
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference) IngestHistoricalData() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestHistoricalData",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference) IngestHistoricalDataInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"ingestHistoricalDataInput",
 		&returns,
 	)
 	return returns
@@ -310,6 +334,17 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutput
 	_jsii_.Set(
 		j,
 		"connectionName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference)SetIngestHistoricalData(val interface{}) {
+	if err := j.validateSetIngestHistoricalDataParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"ingestHistoricalData",
 		val,
 	)
 }
@@ -548,6 +583,14 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutput
 	_jsii_.InvokeVoid(
 		d,
 		"resetConfiguration",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksLakewatchDatasourceUnityCatalogConnectionOutputReference) ResetIngestHistoricalData() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetIngestHistoricalData",
 		nil, // no parameters
 	)
 }

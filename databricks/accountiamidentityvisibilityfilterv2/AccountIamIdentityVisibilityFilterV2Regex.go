@@ -5,7 +5,7 @@ package accountiamidentityvisibilityfilterv2
 
 
 type AccountIamIdentityVisibilityFilterV2Regex struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/account_iam_identity_visibility_filter_v2#display_name_regex AccountIamIdentityVisibilityFilterV2#display_name_regex}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/account_iam_identity_visibility_filter_v2#display_name_regex AccountIamIdentityVisibilityFilterV2#display_name_regex}.
 	DisplayNameRegex *string `field:"required" json:"displayNameRegex" yaml:"displayNameRegex"`
 }
 

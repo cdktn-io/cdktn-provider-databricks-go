@@ -13,6 +13,9 @@ import (
 
 type DataDatabricksMetastoreMetastoreInfoOutputReference interface {
 	cdktn.ComplexObject
+	CleanRoomSecureConnectEnablement() *string
+	SetCleanRoomSecureConnectEnablement(val *string)
+	CleanRoomSecureConnectEnablementInput() *string
 	Cloud() *string
 	SetCloud(val *string)
 	CloudInput() *string
@@ -49,6 +52,9 @@ type DataDatabricksMetastoreMetastoreInfoOutputReference interface {
 	DeltaSharingScope() *string
 	SetDeltaSharingScope(val *string)
 	DeltaSharingScopeInput() *string
+	DeltaSharingSecureConnectEnablement() *string
+	SetDeltaSharingSecureConnectEnablement(val *string)
+	DeltaSharingSecureConnectEnablementInput() *string
 	ExternalAccessEnabled() interface{}
 	SetExternalAccessEnabled(val interface{})
 	ExternalAccessEnabledInput() interface{}
@@ -121,6 +127,7 @@ type DataDatabricksMetastoreMetastoreInfoOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetCleanRoomSecureConnectEnablement()
 	ResetCloud()
 	ResetCreatedAt()
 	ResetCreatedBy()
@@ -128,6 +135,7 @@ type DataDatabricksMetastoreMetastoreInfoOutputReference interface {
 	ResetDeltaSharingOrganizationName()
 	ResetDeltaSharingRecipientTokenLifetimeInSeconds()
 	ResetDeltaSharingScope()
+	ResetDeltaSharingSecureConnectEnablement()
 	ResetExternalAccessEnabled()
 	ResetGlobalMetastoreId()
 	ResetMetastoreId()
@@ -153,6 +161,26 @@ type DataDatabricksMetastoreMetastoreInfoOutputReference interface {
 // The jsii proxy struct for DataDatabricksMetastoreMetastoreInfoOutputReference
 type jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) CleanRoomSecureConnectEnablement() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cleanRoomSecureConnectEnablement",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) CleanRoomSecureConnectEnablementInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"cleanRoomSecureConnectEnablementInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) Cloud() *string {
@@ -320,6 +348,26 @@ func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) DeltaSha
 	_jsii_.Get(
 		j,
 		"deltaSharingScopeInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) DeltaSharingSecureConnectEnablement() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deltaSharingSecureConnectEnablement",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) DeltaSharingSecureConnectEnablementInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"deltaSharingSecureConnectEnablementInput",
 		&returns,
 	)
 	return returns
@@ -633,6 +681,17 @@ func NewDataDatabricksMetastoreMetastoreInfoOutputReference_Override(d DataDatab
 	)
 }
 
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference)SetCleanRoomSecureConnectEnablement(val *string) {
+	if err := j.validateSetCleanRoomSecureConnectEnablementParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"cleanRoomSecureConnectEnablement",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference)SetCloud(val *string) {
 	if err := j.validateSetCloudParameters(val); err != nil {
 		panic(err)
@@ -728,6 +787,17 @@ func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference)SetDeltaS
 	_jsii_.Set(
 		j,
 		"deltaSharingScope",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference)SetDeltaSharingSecureConnectEnablement(val *string) {
+	if err := j.validateSetDeltaSharingSecureConnectEnablementParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"deltaSharingSecureConnectEnablement",
 		val,
 	)
 }
@@ -1083,6 +1153,14 @@ func (d *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) Interpol
 	return returns
 }
 
+func (d *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) ResetCleanRoomSecureConnectEnablement() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetCleanRoomSecureConnectEnablement",
+		nil, // no parameters
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) ResetCloud() {
 	_jsii_.InvokeVoid(
 		d,
@@ -1135,6 +1213,14 @@ func (d *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) ResetDel
 	_jsii_.InvokeVoid(
 		d,
 		"resetDeltaSharingScope",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksMetastoreMetastoreInfoOutputReference) ResetDeltaSharingSecureConnectEnablement() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDeltaSharingSecureConnectEnablement",
 		nil, // no parameters
 	)
 }

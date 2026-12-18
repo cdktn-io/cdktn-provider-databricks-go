@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/ai_search_endpoint databricks_ai_search_endpoint}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/ai_search_endpoint databricks_ai_search_endpoint}.
 type AiSearchEndpoint interface {
 	cdktn.TerraformResource
 	BudgetPolicyId() *string
@@ -54,6 +54,7 @@ type AiSearchEndpoint interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	Guidance() AiSearchEndpointGuidanceOutputReference
 	Id() *string
 	IndexCount() *float64
 	LastUpdatedUser() *string
@@ -97,6 +98,7 @@ type AiSearchEndpoint interface {
 	UsagePolicyId() *string
 	SetUsagePolicyId(val *string)
 	UsagePolicyIdInput() *string
+	Warnings() AiSearchEndpointWarningsList
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -428,6 +430,16 @@ func (j *jsiiProxy_AiSearchEndpoint) FriendlyUniqueId() *string {
 	return returns
 }
 
+func (j *jsiiProxy_AiSearchEndpoint) Guidance() AiSearchEndpointGuidanceOutputReference {
+	var returns AiSearchEndpointGuidanceOutputReference
+	_jsii_.Get(
+		j,
+		"guidance",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_AiSearchEndpoint) Id() *string {
 	var returns *string
 	_jsii_.Get(
@@ -678,8 +690,18 @@ func (j *jsiiProxy_AiSearchEndpoint) UsagePolicyIdInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_AiSearchEndpoint) Warnings() AiSearchEndpointWarningsList {
+	var returns AiSearchEndpointWarningsList
+	_jsii_.Get(
+		j,
+		"warnings",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/ai_search_endpoint databricks_ai_search_endpoint} Resource.
+
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/ai_search_endpoint databricks_ai_search_endpoint} Resource.
 func NewAiSearchEndpoint(scope constructs.Construct, id *string, config *AiSearchEndpointConfig) AiSearchEndpoint {
 	_init_.Initialize()
 
@@ -697,7 +719,7 @@ func NewAiSearchEndpoint(scope constructs.Construct, id *string, config *AiSearc
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/ai_search_endpoint databricks_ai_search_endpoint} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/ai_search_endpoint databricks_ai_search_endpoint} Resource.
 func NewAiSearchEndpoint_Override(a AiSearchEndpoint, scope constructs.Construct, id *string, config *AiSearchEndpointConfig) {
 	_init_.Initialize()
 

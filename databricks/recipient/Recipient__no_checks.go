@@ -115,6 +115,14 @@ func validateRecipient_IsTerraformResourceParameters(x interface{}) error {
 	return nil
 }
 
+func (j *jsiiProxy_Recipient) validateSetAllowedAcceptanceTypesParameters(val *[]*string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Recipient) validateSetAllowedDataRecipientGlobalMetastoreIdsParameters(val *[]*string) error {
+	return nil
+}
+
 func (j *jsiiProxy_Recipient) validateSetAuthenticationTypeParameters(val *string) error {
 	return nil
 }
@@ -132,6 +140,10 @@ func (j *jsiiProxy_Recipient) validateSetCountParameters(val interface{}) error 
 }
 
 func (j *jsiiProxy_Recipient) validateSetDataRecipientGlobalMetastoreIdParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Recipient) validateSetEmailParameters(val *string) error {
 	return nil
 }
 
@@ -156,6 +168,10 @@ func (j *jsiiProxy_Recipient) validateSetOwnerParameters(val *string) error {
 }
 
 func (j *jsiiProxy_Recipient) validateSetProvisionersParameters(val *[]interface{}) error {
+	return nil
+}
+
+func (j *jsiiProxy_Recipient) validateSetSecureConnectEnablementParameters(val *string) error {
 	return nil
 }
 

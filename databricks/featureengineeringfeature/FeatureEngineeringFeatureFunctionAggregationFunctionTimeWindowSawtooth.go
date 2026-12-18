@@ -5,9 +5,13 @@ package featureengineeringfeature
 
 
 type FeatureEngineeringFeatureFunctionAggregationFunctionTimeWindowSawtooth struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#delay FeatureEngineeringFeature#delay}.
 	Delay *string `field:"optional" json:"delay" yaml:"delay"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.147.1/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#step_duration FeatureEngineeringFeature#step_duration}.
+	StepDuration *string `field:"optional" json:"stepDuration" yaml:"stepDuration"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#step_policy FeatureEngineeringFeature#step_policy}.
+	StepPolicy *string `field:"optional" json:"stepPolicy" yaml:"stepPolicy"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#window_duration FeatureEngineeringFeature#window_duration}.
 	WindowDuration *string `field:"optional" json:"windowDuration" yaml:"windowDuration"`
 }
 
