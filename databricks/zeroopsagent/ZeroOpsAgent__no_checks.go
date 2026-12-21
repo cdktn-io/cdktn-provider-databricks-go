@@ -7,6 +7,10 @@ package zeroopsagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (z *jsiiProxy_ZeroOpsAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (z *jsiiProxy_ZeroOpsAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (z *jsiiProxy_ZeroOpsAgent) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (z *jsiiProxy_ZeroOpsAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (z *jsiiProxy_ZeroOpsAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

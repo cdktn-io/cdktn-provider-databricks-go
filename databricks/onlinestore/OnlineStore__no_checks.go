@@ -7,6 +7,10 @@ package onlinestore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OnlineStore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OnlineStore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OnlineStore) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (o *jsiiProxy_OnlineStore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OnlineStore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

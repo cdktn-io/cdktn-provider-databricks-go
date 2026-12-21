@@ -7,6 +7,10 @@ package notebook
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_Notebook) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_Notebook) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_Notebook) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (n *jsiiProxy_Notebook) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_Notebook) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

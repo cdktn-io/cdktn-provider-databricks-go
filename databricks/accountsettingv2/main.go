@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.accountSettingV2.AccountSettingV2",
 		reflect.TypeOf((*AccountSettingV2)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "aibiDashboardEmbeddingAccessPolicy", GoGetter: "AibiDashboardEmbeddingAccessPolicy"},
@@ -67,6 +68,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "getStringMapAttribute", GoMethod: "GetStringMapAttribute"},
 			_jsii_.MemberMethod{JsiiMethod: "hasResourceMove", GoMethod: "HasResourceMove"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "integerVal", GoGetter: "IntegerVal"},
 			_jsii_.MemberProperty{JsiiProperty: "integerValInput", GoGetter: "IntegerValInput"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},

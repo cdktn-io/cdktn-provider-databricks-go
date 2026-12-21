@@ -7,6 +7,10 @@ package knowledgeassistantknowledgesource
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (k *jsiiProxy_KnowledgeAssistantKnowledgeSource) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (k *jsiiProxy_KnowledgeAssistantKnowledgeSource) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (k *jsiiProxy_KnowledgeAssistantKnowledgeSource) validateGetStringMapAttrib
 }
 
 func (k *jsiiProxy_KnowledgeAssistantKnowledgeSource) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (k *jsiiProxy_KnowledgeAssistantKnowledgeSource) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

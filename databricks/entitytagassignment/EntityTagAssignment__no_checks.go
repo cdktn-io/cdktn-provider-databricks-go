@@ -7,6 +7,10 @@ package entitytagassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EntityTagAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EntityTagAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EntityTagAssignment) validateGetStringMapAttributeParameters(
 }
 
 func (e *jsiiProxy_EntityTagAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EntityTagAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

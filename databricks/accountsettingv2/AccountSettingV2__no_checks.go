@@ -7,6 +7,10 @@ package accountsettingv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccountSettingV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccountSettingV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccountSettingV2) validateGetStringMapAttributeParameters(ter
 }
 
 func (a *jsiiProxy_AccountSettingV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccountSettingV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

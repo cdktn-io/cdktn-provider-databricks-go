@@ -7,6 +7,10 @@ package datadatabrickslakewatchdatasources
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksLakewatchDatasources) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchDatasources) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksLakewatchDatasources) validateGetStringAttribut
 }
 
 func (d *jsiiProxy_DataDatabricksLakewatchDatasources) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksLakewatchDatasources) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

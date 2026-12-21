@@ -7,6 +7,10 @@ package postgresdataapi
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresDataApi) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresDataApi) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresDataApi) validateGetStringMapAttributeParameters(terr
 }
 
 func (p *jsiiProxy_PostgresDataApi) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresDataApi) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

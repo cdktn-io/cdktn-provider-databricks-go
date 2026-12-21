@@ -7,6 +7,10 @@ package disasterrecoveryfailovergroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DisasterRecoveryFailoverGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DisasterRecoveryFailoverGroup) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DisasterRecoveryFailoverGroup) validateGetStringMapAttributeP
 }
 
 func (d *jsiiProxy_DisasterRecoveryFailoverGroup) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DisasterRecoveryFailoverGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.instancePool.InstancePool",
 		reflect.TypeOf((*InstancePool)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "awsAttributes", GoGetter: "AwsAttributes"},
@@ -51,6 +52,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "idleInstanceAutoterminationMinutes", GoGetter: "IdleInstanceAutoterminationMinutes"},
 			_jsii_.MemberProperty{JsiiProperty: "idleInstanceAutoterminationMinutesInput", GoGetter: "IdleInstanceAutoterminationMinutesInput"},
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberProperty{JsiiProperty: "instancePoolFleetAttributes", GoGetter: "InstancePoolFleetAttributes"},
 			_jsii_.MemberProperty{JsiiProperty: "instancePoolFleetAttributesInput", GoGetter: "InstancePoolFleetAttributesInput"},
 			_jsii_.MemberProperty{JsiiProperty: "instancePoolId", GoGetter: "InstancePoolId"},

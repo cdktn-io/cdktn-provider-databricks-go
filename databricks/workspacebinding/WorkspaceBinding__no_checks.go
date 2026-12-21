@@ -7,6 +7,10 @@ package workspacebinding
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkspaceBinding) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceBinding) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkspaceBinding) validateGetStringMapAttributeParameters(ter
 }
 
 func (w *jsiiProxy_WorkspaceBinding) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkspaceBinding) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

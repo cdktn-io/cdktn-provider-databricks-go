@@ -7,6 +7,10 @@ package mwsvpcendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsVpcEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsVpcEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsVpcEndpoint) validateGetStringMapAttributeParameters(terra
 }
 
 func (m *jsiiProxy_MwsVpcEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsVpcEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

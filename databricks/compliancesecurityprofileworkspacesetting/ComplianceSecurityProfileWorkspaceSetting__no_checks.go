@@ -7,6 +7,10 @@ package compliancesecurityprofileworkspacesetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_ComplianceSecurityProfileWorkspaceSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_ComplianceSecurityProfileWorkspaceSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_ComplianceSecurityProfileWorkspaceSetting) validateGetStringM
 }
 
 func (c *jsiiProxy_ComplianceSecurityProfileWorkspaceSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_ComplianceSecurityProfileWorkspaceSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

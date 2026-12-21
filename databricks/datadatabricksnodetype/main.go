@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.dataDatabricksNodeType.DataDatabricksNodeType",
 		reflect.TypeOf((*DataDatabricksNodeType)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "arm", GoGetter: "Arm"},
 			_jsii_.MemberProperty{JsiiProperty: "armInput", GoGetter: "ArmInput"},
@@ -43,6 +44,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "gravitonInput", GoGetter: "GravitonInput"},
 			_jsii_.MemberProperty{JsiiProperty: "id", GoGetter: "Id"},
 			_jsii_.MemberProperty{JsiiProperty: "idInput", GoGetter: "IdInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "isIoCacheEnabled", GoGetter: "IsIoCacheEnabled"},
 			_jsii_.MemberProperty{JsiiProperty: "isIoCacheEnabledInput", GoGetter: "IsIoCacheEnabledInput"},

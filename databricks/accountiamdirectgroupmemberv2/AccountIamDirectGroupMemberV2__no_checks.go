@@ -7,6 +7,10 @@ package accountiamdirectgroupmemberv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AccountIamDirectGroupMemberV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccountIamDirectGroupMemberV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AccountIamDirectGroupMemberV2) validateGetStringMapAttributeP
 }
 
 func (a *jsiiProxy_AccountIamDirectGroupMemberV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AccountIamDirectGroupMemberV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

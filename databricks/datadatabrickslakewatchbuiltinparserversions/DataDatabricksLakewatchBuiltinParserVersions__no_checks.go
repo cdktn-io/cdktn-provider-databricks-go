@@ -7,6 +7,10 @@ package datadatabrickslakewatchbuiltinparserversions
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) validateGetStri
 }
 
 func (d *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

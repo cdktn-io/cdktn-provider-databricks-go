@@ -7,6 +7,10 @@ package notificationdestination
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (n *jsiiProxy_NotificationDestination) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (n *jsiiProxy_NotificationDestination) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (n *jsiiProxy_NotificationDestination) validateGetStringMapAttributeParamet
 }
 
 func (n *jsiiProxy_NotificationDestination) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (n *jsiiProxy_NotificationDestination) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

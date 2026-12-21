@@ -126,6 +126,9 @@ type Grant interface {
 	Volume() *string
 	SetVolume(val *string)
 	VolumeInput() *string
+	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
+	// Experimental.
+	AddDependsOn(dependency cdktn.ITerraformDependable)
 	// Adds a user defined moveTarget string to this resource to be later used in .moveTo(moveTarget) to resolve the location of the move.
 	// Experimental.
 	AddMoveTarget(moveTarget *string)
@@ -153,6 +156,9 @@ type Grant interface {
 	HasResourceMove() interface{}
 	// Experimental.
 	ImportFrom(id *string, provider cdktn.TerraformProvider)
+	// Address of one instance of this resource when it was created with `forEach` or `count`, usable wherever an `fqn` is, e.g. to reach an attribute of that instance with `Fn.lookupNested(res.instanceFqn("key"), ["attr"])`, which renders `type.id["key"].attr`. `Fn.lookupNested(res.fqn, ["key", "attr"])` would render `type.id.key.attr`, which Terraform rejects for `for_each`.
+	// Experimental.
+	InstanceFqn(key interface{}) *string
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	// Wraps a write-only attribute's already-mapped value so that `ProviderFeature.WRITE_ONLY_ATTRIBUTES` usage is registered at *resolve* time instead of at mutation time (setter/constructor). Called by generated bindings from `synthesizeAttributes()` and `synthesizeHclAttributes()`, e.g. `secret_key_wo: this.markWriteOnlyAttribute(cdktn.stringToTerraform(this._secretKeyWo))`; not intended to be called directly.
@@ -1301,6 +1307,17 @@ func Grant_TfResourceType() *string {
 	return returns
 }
 
+func (g *jsiiProxy_Grant) AddDependsOn(dependency cdktn.ITerraformDependable) {
+	if err := g.validateAddDependsOnParameters(dependency); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		g,
+		"addDependsOn",
+		[]interface{}{dependency},
+	)
+}
+
 func (g *jsiiProxy_Grant) AddMoveTarget(moveTarget *string) {
 	if err := g.validateAddMoveTargetParameters(moveTarget); err != nil {
 		panic(err)
@@ -1489,6 +1506,22 @@ func (g *jsiiProxy_Grant) ImportFrom(id *string, provider cdktn.TerraformProvide
 		"importFrom",
 		[]interface{}{id, provider},
 	)
+}
+
+func (g *jsiiProxy_Grant) InstanceFqn(key interface{}) *string {
+	if err := g.validateInstanceFqnParameters(key); err != nil {
+		panic(err)
+	}
+	var returns *string
+
+	_jsii_.Invoke(
+		g,
+		"instanceFqn",
+		[]interface{}{key},
+		&returns,
+	)
+
+	return returns
 }
 
 func (g *jsiiProxy_Grant) InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable {

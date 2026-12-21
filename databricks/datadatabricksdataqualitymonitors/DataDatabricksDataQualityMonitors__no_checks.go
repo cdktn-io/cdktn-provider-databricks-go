@@ -7,6 +7,10 @@ package datadatabricksdataqualitymonitors
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksDataQualityMonitors) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksDataQualityMonitors) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksDataQualityMonitors) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataDatabricksDataQualityMonitors) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksDataQualityMonitors) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

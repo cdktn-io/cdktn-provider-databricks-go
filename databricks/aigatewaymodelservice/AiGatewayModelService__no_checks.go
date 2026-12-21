@@ -7,6 +7,10 @@ package aigatewaymodelservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AiGatewayModelService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AiGatewayModelService) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AiGatewayModelService) validateGetStringMapAttributeParameter
 }
 
 func (a *jsiiProxy_AiGatewayModelService) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AiGatewayModelService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

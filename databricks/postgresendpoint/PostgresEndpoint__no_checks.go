@@ -7,6 +7,10 @@ package postgresendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresEndpoint) validateGetStringMapAttributeParameters(ter
 }
 
 func (p *jsiiProxy_PostgresEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

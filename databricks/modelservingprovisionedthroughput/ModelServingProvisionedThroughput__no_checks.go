@@ -7,6 +7,10 @@ package modelservingprovisionedthroughput
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ModelServingProvisionedThroughput) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ModelServingProvisionedThroughput) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ModelServingProvisionedThroughput) validateGetStringMapAttrib
 }
 
 func (m *jsiiProxy_ModelServingProvisionedThroughput) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ModelServingProvisionedThroughput) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

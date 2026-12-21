@@ -7,6 +7,10 @@ package restrictworkspaceadminssetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RestrictWorkspaceAdminsSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RestrictWorkspaceAdminsSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RestrictWorkspaceAdminsSetting) validateGetStringMapAttribute
 }
 
 func (r *jsiiProxy_RestrictWorkspaceAdminsSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RestrictWorkspaceAdminsSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package qualitymonitorv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (q *jsiiProxy_QualityMonitorV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (q *jsiiProxy_QualityMonitorV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (q *jsiiProxy_QualityMonitorV2) validateGetStringMapAttributeParameters(ter
 }
 
 func (q *jsiiProxy_QualityMonitorV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (q *jsiiProxy_QualityMonitorV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

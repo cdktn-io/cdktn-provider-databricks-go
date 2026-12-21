@@ -7,6 +7,10 @@ package datadatabricksdisasterrecoveryfailovergroup
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksDisasterRecoveryFailoverGroup) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksDisasterRecoveryFailoverGroup) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksDisasterRecoveryFailoverGroup) validateGetStrin
 }
 
 func (d *jsiiProxy_DataDatabricksDisasterRecoveryFailoverGroup) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksDisasterRecoveryFailoverGroup) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package userinstanceprofile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (u *jsiiProxy_UserInstanceProfile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (u *jsiiProxy_UserInstanceProfile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (u *jsiiProxy_UserInstanceProfile) validateGetStringMapAttributeParameters(
 }
 
 func (u *jsiiProxy_UserInstanceProfile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (u *jsiiProxy_UserInstanceProfile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

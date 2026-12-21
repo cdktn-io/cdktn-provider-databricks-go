@@ -7,6 +7,10 @@ package mwsprivateaccesssettings
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsPrivateAccessSettings) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsPrivateAccessSettings) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsPrivateAccessSettings) validateGetStringMapAttributeParame
 }
 
 func (m *jsiiProxy_MwsPrivateAccessSettings) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsPrivateAccessSettings) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

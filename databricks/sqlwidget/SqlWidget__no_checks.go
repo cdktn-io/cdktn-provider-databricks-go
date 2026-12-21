@@ -7,6 +7,10 @@ package sqlwidget
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SqlWidget) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlWidget) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SqlWidget) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (s *jsiiProxy_SqlWidget) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SqlWidget) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package lakehousemonitor
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LakehouseMonitor) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LakehouseMonitor) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LakehouseMonitor) validateGetStringMapAttributeParameters(ter
 }
 
 func (l *jsiiProxy_LakehouseMonitor) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LakehouseMonitor) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

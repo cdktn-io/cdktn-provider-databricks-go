@@ -7,6 +7,10 @@ package disasterrecoverystableurl
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DisasterRecoveryStableUrl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DisasterRecoveryStableUrl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DisasterRecoveryStableUrl) validateGetStringMapAttributeParam
 }
 
 func (d *jsiiProxy_DisasterRecoveryStableUrl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DisasterRecoveryStableUrl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

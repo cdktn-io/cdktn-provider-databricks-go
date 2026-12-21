@@ -7,6 +7,10 @@ package datadatabricksdashboards
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksDashboards) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksDashboards) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksDashboards) validateGetStringAttributeParameter
 }
 
 func (d *jsiiProxy_DataDatabricksDashboards) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksDashboards) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

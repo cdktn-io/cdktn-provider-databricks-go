@@ -7,6 +7,10 @@ package metastore
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_Metastore) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_Metastore) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_Metastore) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (m *jsiiProxy_Metastore) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_Metastore) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

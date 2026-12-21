@@ -7,6 +7,10 @@ package serviceprincipalrole
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicePrincipalRole) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicePrincipalRole) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicePrincipalRole) validateGetStringMapAttributeParameters
 }
 
 func (s *jsiiProxy_ServicePrincipalRole) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicePrincipalRole) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

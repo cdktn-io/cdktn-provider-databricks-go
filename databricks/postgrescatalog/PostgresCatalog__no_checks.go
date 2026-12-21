@@ -7,6 +7,10 @@ package postgrescatalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresCatalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresCatalog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresCatalog) validateGetStringMapAttributeParameters(terr
 }
 
 func (p *jsiiProxy_PostgresCatalog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresCatalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

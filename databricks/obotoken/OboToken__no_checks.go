@@ -7,6 +7,10 @@ package obotoken
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (o *jsiiProxy_OboToken) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (o *jsiiProxy_OboToken) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (o *jsiiProxy_OboToken) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (o *jsiiProxy_OboToken) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (o *jsiiProxy_OboToken) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

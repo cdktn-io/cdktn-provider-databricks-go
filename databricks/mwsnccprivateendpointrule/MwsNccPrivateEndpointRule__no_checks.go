@@ -7,6 +7,10 @@ package mwsnccprivateendpointrule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsNccPrivateEndpointRule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsNccPrivateEndpointRule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsNccPrivateEndpointRule) validateGetStringMapAttributeParam
 }
 
 func (m *jsiiProxy_MwsNccPrivateEndpointRule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsNccPrivateEndpointRule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

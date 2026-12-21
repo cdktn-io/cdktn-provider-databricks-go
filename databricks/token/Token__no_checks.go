@@ -7,6 +7,10 @@ package token
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (t *jsiiProxy_Token) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (t *jsiiProxy_Token) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (t *jsiiProxy_Token) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (t *jsiiProxy_Token) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (t *jsiiProxy_Token) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

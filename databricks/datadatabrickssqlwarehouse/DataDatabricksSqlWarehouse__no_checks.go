@@ -7,6 +7,10 @@ package datadatabrickssqlwarehouse
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksSqlWarehouse) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksSqlWarehouse) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksSqlWarehouse) validateGetStringAttributeParamet
 }
 
 func (d *jsiiProxy_DataDatabricksSqlWarehouse) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksSqlWarehouse) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

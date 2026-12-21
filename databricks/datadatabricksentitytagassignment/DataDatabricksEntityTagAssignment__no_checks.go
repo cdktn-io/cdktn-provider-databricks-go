@@ -7,6 +7,10 @@ package datadatabricksentitytagassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksEntityTagAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksEntityTagAssignment) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksEntityTagAssignment) validateGetStringAttribute
 }
 
 func (d *jsiiProxy_DataDatabricksEntityTagAssignment) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksEntityTagAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

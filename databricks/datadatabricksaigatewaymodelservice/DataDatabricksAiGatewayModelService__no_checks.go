@@ -7,6 +7,10 @@ package datadatabricksaigatewaymodelservice
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksAiGatewayModelService) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksAiGatewayModelService) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksAiGatewayModelService) validateGetStringAttribu
 }
 
 func (d *jsiiProxy_DataDatabricksAiGatewayModelService) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAiGatewayModelService) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

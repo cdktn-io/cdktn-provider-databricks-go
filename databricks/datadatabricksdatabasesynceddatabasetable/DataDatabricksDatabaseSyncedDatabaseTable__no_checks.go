@@ -7,6 +7,10 @@ package datadatabricksdatabasesynceddatabasetable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksDatabaseSyncedDatabaseTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksDatabaseSyncedDatabaseTable) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksDatabaseSyncedDatabaseTable) validateGetStringA
 }
 
 func (d *jsiiProxy_DataDatabricksDatabaseSyncedDatabaseTable) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksDatabaseSyncedDatabaseTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

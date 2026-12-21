@@ -7,6 +7,10 @@ package permissionassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PermissionAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PermissionAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PermissionAssignment) validateGetStringMapAttributeParameters
 }
 
 func (p *jsiiProxy_PermissionAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PermissionAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

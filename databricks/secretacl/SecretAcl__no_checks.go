@@ -7,6 +7,10 @@ package secretacl
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SecretAcl) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SecretAcl) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SecretAcl) validateGetStringMapAttributeParameters(terraformA
 }
 
 func (s *jsiiProxy_SecretAcl) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SecretAcl) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

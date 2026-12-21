@@ -7,6 +7,10 @@ package featureengineeringfeature
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (f *jsiiProxy_FeatureEngineeringFeature) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (f *jsiiProxy_FeatureEngineeringFeature) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (f *jsiiProxy_FeatureEngineeringFeature) validateGetStringMapAttributeParam
 }
 
 func (f *jsiiProxy_FeatureEngineeringFeature) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (f *jsiiProxy_FeatureEngineeringFeature) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

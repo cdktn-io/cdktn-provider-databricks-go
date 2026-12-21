@@ -7,6 +7,10 @@ package mwspermissionassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsPermissionAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsPermissionAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsPermissionAssignment) validateGetStringMapAttributeParamet
 }
 
 func (m *jsiiProxy_MwsPermissionAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsPermissionAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

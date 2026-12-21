@@ -7,6 +7,10 @@ package datadatabricksworkspacenetworkoption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksWorkspaceNetworkOption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksWorkspaceNetworkOption) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksWorkspaceNetworkOption) validateGetStringAttrib
 }
 
 func (d *jsiiProxy_DataDatabricksWorkspaceNetworkOption) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksWorkspaceNetworkOption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

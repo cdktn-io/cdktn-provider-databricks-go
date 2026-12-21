@@ -7,6 +7,10 @@ package ipaccesslist
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_IpAccessList) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_IpAccessList) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_IpAccessList) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (i *jsiiProxy_IpAccessList) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_IpAccessList) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

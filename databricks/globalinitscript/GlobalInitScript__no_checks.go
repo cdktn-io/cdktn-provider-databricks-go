@@ -7,6 +7,10 @@ package globalinitscript
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GlobalInitScript) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GlobalInitScript) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GlobalInitScript) validateGetStringMapAttributeParameters(ter
 }
 
 func (g *jsiiProxy_GlobalInitScript) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GlobalInitScript) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

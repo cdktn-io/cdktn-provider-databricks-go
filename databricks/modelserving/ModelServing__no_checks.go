@@ -7,6 +7,10 @@ package modelserving
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_ModelServing) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_ModelServing) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_ModelServing) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (m *jsiiProxy_ModelServing) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_ModelServing) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

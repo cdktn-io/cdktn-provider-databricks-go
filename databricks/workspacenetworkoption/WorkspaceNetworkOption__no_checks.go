@@ -7,6 +7,10 @@ package workspacenetworkoption
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkspaceNetworkOption) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceNetworkOption) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkspaceNetworkOption) validateGetStringMapAttributeParamete
 }
 
 func (w *jsiiProxy_WorkspaceNetworkOption) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkspaceNetworkOption) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datadatabricksmaterializedfeaturesfeaturetag
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksMaterializedFeaturesFeatureTag) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksMaterializedFeaturesFeatureTag) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksMaterializedFeaturesFeatureTag) validateGetStri
 }
 
 func (d *jsiiProxy_DataDatabricksMaterializedFeaturesFeatureTag) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksMaterializedFeaturesFeatureTag) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

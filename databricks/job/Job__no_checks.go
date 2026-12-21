@@ -7,6 +7,10 @@ package job
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (j *jsiiProxy_Job) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (j *jsiiProxy_Job) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (j *jsiiProxy_Job) validateGetStringMapAttributeParameters(terraformAttribu
 }
 
 func (j *jsiiProxy_Job) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_Job) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

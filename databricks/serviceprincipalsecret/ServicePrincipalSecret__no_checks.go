@@ -7,6 +7,10 @@ package serviceprincipalsecret
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_ServicePrincipalSecret) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_ServicePrincipalSecret) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_ServicePrincipalSecret) validateGetStringMapAttributeParamete
 }
 
 func (s *jsiiProxy_ServicePrincipalSecret) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_ServicePrincipalSecret) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

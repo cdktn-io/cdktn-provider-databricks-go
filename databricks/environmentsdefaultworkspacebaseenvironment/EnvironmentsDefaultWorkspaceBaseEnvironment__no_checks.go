@@ -7,6 +7,10 @@ package environmentsdefaultworkspacebaseenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (e *jsiiProxy_EnvironmentsDefaultWorkspaceBaseEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (e *jsiiProxy_EnvironmentsDefaultWorkspaceBaseEnvironment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (e *jsiiProxy_EnvironmentsDefaultWorkspaceBaseEnvironment) validateGetStrin
 }
 
 func (e *jsiiProxy_EnvironmentsDefaultWorkspaceBaseEnvironment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (e *jsiiProxy_EnvironmentsDefaultWorkspaceBaseEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

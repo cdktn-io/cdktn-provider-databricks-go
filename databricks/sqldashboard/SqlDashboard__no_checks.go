@@ -7,6 +7,10 @@ package sqldashboard
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SqlDashboard) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlDashboard) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SqlDashboard) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (s *jsiiProxy_SqlDashboard) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SqlDashboard) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

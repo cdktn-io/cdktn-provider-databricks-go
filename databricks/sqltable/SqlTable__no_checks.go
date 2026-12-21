@@ -7,6 +7,10 @@ package sqltable
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SqlTable) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlTable) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SqlTable) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (s *jsiiProxy_SqlTable) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SqlTable) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

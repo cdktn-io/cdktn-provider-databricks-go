@@ -7,6 +7,10 @@ package share
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_Share) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_Share) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_Share) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (s *jsiiProxy_Share) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_Share) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

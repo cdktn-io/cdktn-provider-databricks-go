@@ -7,6 +7,10 @@ package datadatabricksserviceprincipals
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksServicePrincipals) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksServicePrincipals) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksServicePrincipals) validateGetStringAttributePa
 }
 
 func (d *jsiiProxy_DataDatabricksServicePrincipals) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksServicePrincipals) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

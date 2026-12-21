@@ -7,6 +7,10 @@ package registeredmodel
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_RegisteredModel) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_RegisteredModel) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_RegisteredModel) validateGetStringMapAttributeParameters(terr
 }
 
 func (r *jsiiProxy_RegisteredModel) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_RegisteredModel) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

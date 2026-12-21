@@ -7,6 +7,10 @@ package sqlquery
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (s *jsiiProxy_SqlQuery) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (s *jsiiProxy_SqlQuery) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (s *jsiiProxy_SqlQuery) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (s *jsiiProxy_SqlQuery) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (s *jsiiProxy_SqlQuery) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

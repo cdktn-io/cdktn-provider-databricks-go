@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.secretScope.SecretScope",
 		reflect.TypeOf((*SecretScope)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "backendType", GoGetter: "BackendType"},
@@ -41,6 +42,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "initialManagePrincipal", GoGetter: "InitialManagePrincipal"},
 			_jsii_.MemberProperty{JsiiProperty: "initialManagePrincipalInput", GoGetter: "InitialManagePrincipalInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "keyvaultMetadata", GoGetter: "KeyvaultMetadata"},
 			_jsii_.MemberProperty{JsiiProperty: "keyvaultMetadataInput", GoGetter: "KeyvaultMetadataInput"},

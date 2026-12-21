@@ -7,6 +7,10 @@ package metastoreassignment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MetastoreAssignment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MetastoreAssignment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MetastoreAssignment) validateGetStringMapAttributeParameters(
 }
 
 func (m *jsiiProxy_MetastoreAssignment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MetastoreAssignment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

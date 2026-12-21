@@ -7,6 +7,10 @@ package datadatabricksserviceprincipalfederationpolicy
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksServicePrincipalFederationPolicy) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksServicePrincipalFederationPolicy) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksServicePrincipalFederationPolicy) validateGetSt
 }
 
 func (d *jsiiProxy_DataDatabricksServicePrincipalFederationPolicy) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksServicePrincipalFederationPolicy) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

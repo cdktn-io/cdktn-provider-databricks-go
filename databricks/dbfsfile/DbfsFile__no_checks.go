@@ -7,6 +7,10 @@ package dbfsfile
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DbfsFile) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DbfsFile) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DbfsFile) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (d *jsiiProxy_DbfsFile) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DbfsFile) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

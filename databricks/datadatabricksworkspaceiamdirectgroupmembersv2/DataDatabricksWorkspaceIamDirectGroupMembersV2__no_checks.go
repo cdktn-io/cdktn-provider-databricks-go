@@ -7,6 +7,10 @@ package datadatabricksworkspaceiamdirectgroupmembersv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksWorkspaceIamDirectGroupMembersV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksWorkspaceIamDirectGroupMembersV2) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksWorkspaceIamDirectGroupMembersV2) validateGetSt
 }
 
 func (d *jsiiProxy_DataDatabricksWorkspaceIamDirectGroupMembersV2) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksWorkspaceIamDirectGroupMembersV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

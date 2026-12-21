@@ -7,6 +7,10 @@ package datadatabricksmlflowmodels
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksMlflowModels) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksMlflowModels) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksMlflowModels) validateGetStringAttributeParamet
 }
 
 func (d *jsiiProxy_DataDatabricksMlflowModels) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksMlflowModels) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

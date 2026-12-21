@@ -7,6 +7,10 @@ package lakewatchcommonconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (l *jsiiProxy_LakewatchCommonConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchCommonConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (l *jsiiProxy_LakewatchCommonConfig) validateGetStringMapAttributeParameter
 }
 
 func (l *jsiiProxy_LakewatchCommonConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (l *jsiiProxy_LakewatchCommonConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

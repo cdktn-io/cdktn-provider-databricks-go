@@ -7,6 +7,10 @@ package aibidashboardembeddingapproveddomainssetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AibiDashboardEmbeddingApprovedDomainsSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AibiDashboardEmbeddingApprovedDomainsSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AibiDashboardEmbeddingApprovedDomainsSetting) validateGetStri
 }
 
 func (a *jsiiProxy_AibiDashboardEmbeddingApprovedDomainsSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AibiDashboardEmbeddingApprovedDomainsSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

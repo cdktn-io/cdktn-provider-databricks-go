@@ -7,6 +7,10 @@ package datadatabricksgenieagents
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksGenieAgents) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksGenieAgents) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksGenieAgents) validateGetStringAttributeParamete
 }
 
 func (d *jsiiProxy_DataDatabricksGenieAgents) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksGenieAgents) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

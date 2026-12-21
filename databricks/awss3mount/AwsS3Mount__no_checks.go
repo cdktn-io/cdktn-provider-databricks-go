@@ -7,6 +7,10 @@ package awss3mount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AwsS3Mount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AwsS3Mount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AwsS3Mount) validateGetStringMapAttributeParameters(terraform
 }
 
 func (a *jsiiProxy_AwsS3Mount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AwsS3Mount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

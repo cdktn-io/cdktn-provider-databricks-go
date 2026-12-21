@@ -7,6 +7,10 @@ package instancepool
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (i *jsiiProxy_InstancePool) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (i *jsiiProxy_InstancePool) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (i *jsiiProxy_InstancePool) validateGetStringMapAttributeParameters(terrafo
 }
 
 func (i *jsiiProxy_InstancePool) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (i *jsiiProxy_InstancePool) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

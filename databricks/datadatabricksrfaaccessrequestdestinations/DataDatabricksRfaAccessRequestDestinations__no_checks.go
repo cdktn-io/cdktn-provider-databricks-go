@@ -7,6 +7,10 @@ package datadatabricksrfaaccessrequestdestinations
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksRfaAccessRequestDestinations) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksRfaAccessRequestDestinations) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksRfaAccessRequestDestinations) validateGetString
 }
 
 func (d *jsiiProxy_DataDatabricksRfaAccessRequestDestinations) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksRfaAccessRequestDestinations) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

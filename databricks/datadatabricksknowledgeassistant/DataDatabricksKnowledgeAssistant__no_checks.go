@@ -7,6 +7,10 @@ package datadatabricksknowledgeassistant
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksKnowledgeAssistant) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksKnowledgeAssistant) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksKnowledgeAssistant) validateGetStringAttributeP
 }
 
 func (d *jsiiProxy_DataDatabricksKnowledgeAssistant) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksKnowledgeAssistant) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

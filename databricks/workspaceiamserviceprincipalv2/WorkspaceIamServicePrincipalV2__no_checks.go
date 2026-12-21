@@ -7,6 +7,10 @@ package workspaceiamserviceprincipalv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkspaceIamServicePrincipalV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceIamServicePrincipalV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkspaceIamServicePrincipalV2) validateGetStringMapAttribute
 }
 
 func (w *jsiiProxy_WorkspaceIamServicePrincipalV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkspaceIamServicePrincipalV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

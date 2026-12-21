@@ -7,6 +7,10 @@ package disablelegacydbfssetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DisableLegacyDbfsSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DisableLegacyDbfsSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DisableLegacyDbfsSetting) validateGetStringMapAttributeParame
 }
 
 func (d *jsiiProxy_DisableLegacyDbfsSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DisableLegacyDbfsSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

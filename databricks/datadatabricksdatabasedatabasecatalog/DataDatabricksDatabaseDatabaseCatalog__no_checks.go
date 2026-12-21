@@ -7,6 +7,10 @@ package datadatabricksdatabasedatabasecatalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksDatabaseDatabaseCatalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksDatabaseDatabaseCatalog) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksDatabaseDatabaseCatalog) validateGetStringAttri
 }
 
 func (d *jsiiProxy_DataDatabricksDatabaseDatabaseCatalog) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksDatabaseDatabaseCatalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

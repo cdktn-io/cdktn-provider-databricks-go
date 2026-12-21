@@ -7,6 +7,10 @@ package aisearchindex
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AiSearchIndex) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AiSearchIndex) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AiSearchIndex) validateGetStringMapAttributeParameters(terraf
 }
 
 func (a *jsiiProxy_AiSearchIndex) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AiSearchIndex) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

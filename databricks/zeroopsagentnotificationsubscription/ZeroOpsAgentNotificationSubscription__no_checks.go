@@ -7,6 +7,10 @@ package zeroopsagentnotificationsubscription
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (z *jsiiProxy_ZeroOpsAgentNotificationSubscription) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (z *jsiiProxy_ZeroOpsAgentNotificationSubscription) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (z *jsiiProxy_ZeroOpsAgentNotificationSubscription) validateGetStringMapAtt
 }
 
 func (z *jsiiProxy_ZeroOpsAgentNotificationSubscription) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (z *jsiiProxy_ZeroOpsAgentNotificationSubscription) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

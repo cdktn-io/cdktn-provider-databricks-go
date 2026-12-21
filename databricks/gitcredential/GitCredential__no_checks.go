@@ -7,6 +7,10 @@ package gitcredential
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GitCredential) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GitCredential) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GitCredential) validateGetStringMapAttributeParameters(terraf
 }
 
 func (g *jsiiProxy_GitCredential) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GitCredential) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

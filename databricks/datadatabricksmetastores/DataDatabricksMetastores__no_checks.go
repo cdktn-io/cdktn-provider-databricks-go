@@ -7,6 +7,10 @@ package datadatabricksmetastores
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksMetastores) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksMetastores) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksMetastores) validateGetStringAttributeParameter
 }
 
 func (d *jsiiProxy_DataDatabricksMetastores) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksMetastores) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

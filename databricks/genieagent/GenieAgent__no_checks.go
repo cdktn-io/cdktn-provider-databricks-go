@@ -7,6 +7,10 @@ package genieagent
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GenieAgent) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GenieAgent) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GenieAgent) validateGetStringMapAttributeParameters(terraform
 }
 
 func (g *jsiiProxy_GenieAgent) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GenieAgent) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

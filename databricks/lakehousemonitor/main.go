@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.lakehouseMonitor.LakehouseMonitor",
 		reflect.TypeOf((*LakehouseMonitor)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "assetsDir", GoGetter: "AssetsDir"},
@@ -49,6 +50,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "importFrom", GoMethod: "ImportFrom"},
 			_jsii_.MemberProperty{JsiiProperty: "inferenceLog", GoGetter: "InferenceLog"},
 			_jsii_.MemberProperty{JsiiProperty: "inferenceLogInput", GoGetter: "InferenceLogInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "latestMonitorFailureMsg", GoGetter: "LatestMonitorFailureMsg"},
 			_jsii_.MemberProperty{JsiiProperty: "latestMonitorFailureMsgInput", GoGetter: "LatestMonitorFailureMsgInput"},

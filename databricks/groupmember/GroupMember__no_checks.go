@@ -7,6 +7,10 @@ package groupmember
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (g *jsiiProxy_GroupMember) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (g *jsiiProxy_GroupMember) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (g *jsiiProxy_GroupMember) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (g *jsiiProxy_GroupMember) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (g *jsiiProxy_GroupMember) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

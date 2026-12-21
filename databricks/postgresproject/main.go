@@ -14,6 +14,7 @@ func init() {
 		"@cdktn/provider-databricks.postgresProject.PostgresProject",
 		reflect.TypeOf((*PostgresProject)(nil)).Elem(),
 		[]_jsii_.Member{
+			_jsii_.MemberMethod{JsiiMethod: "addDependsOn", GoMethod: "AddDependsOn"},
 			_jsii_.MemberMethod{JsiiMethod: "addMoveTarget", GoMethod: "AddMoveTarget"},
 			_jsii_.MemberMethod{JsiiMethod: "addOverride", GoMethod: "AddOverride"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -41,6 +42,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "initialBranchSpecInput", GoGetter: "InitialBranchSpecInput"},
 			_jsii_.MemberProperty{JsiiProperty: "initialEndpointSpec", GoGetter: "InitialEndpointSpec"},
 			_jsii_.MemberProperty{JsiiProperty: "initialEndpointSpecInput", GoGetter: "InitialEndpointSpecInput"},
+			_jsii_.MemberMethod{JsiiMethod: "instanceFqn", GoMethod: "InstanceFqn"},
 			_jsii_.MemberMethod{JsiiMethod: "interpolationForAttribute", GoMethod: "InterpolationForAttribute"},
 			_jsii_.MemberProperty{JsiiProperty: "lifecycle", GoGetter: "Lifecycle"},
 			_jsii_.MemberMethod{JsiiMethod: "markWriteOnlyAttribute", GoMethod: "MarkWriteOnlyAttribute"},

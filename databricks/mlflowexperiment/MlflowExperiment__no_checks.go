@@ -7,6 +7,10 @@ package mlflowexperiment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MlflowExperiment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MlflowExperiment) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MlflowExperiment) validateGetStringMapAttributeParameters(ter
 }
 
 func (m *jsiiProxy_MlflowExperiment) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MlflowExperiment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

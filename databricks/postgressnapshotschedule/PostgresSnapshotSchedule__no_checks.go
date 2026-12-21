@@ -7,6 +7,10 @@ package postgressnapshotschedule
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresSnapshotSchedule) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresSnapshotSchedule) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresSnapshotSchedule) validateGetStringMapAttributeParame
 }
 
 func (p *jsiiProxy_PostgresSnapshotSchedule) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresSnapshotSchedule) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datadatabricksenvironmentsworkspacebaseenvironment
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksEnvironmentsWorkspaceBaseEnvironment) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksEnvironmentsWorkspaceBaseEnvironment) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksEnvironmentsWorkspaceBaseEnvironment) validateG
 }
 
 func (d *jsiiProxy_DataDatabricksEnvironmentsWorkspaceBaseEnvironment) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksEnvironmentsWorkspaceBaseEnvironment) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

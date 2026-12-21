@@ -7,6 +7,10 @@ package mwscustomermanagedkeys
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsCustomerManagedKeys) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsCustomerManagedKeys) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsCustomerManagedKeys) validateGetStringMapAttributeParamete
 }
 
 func (m *jsiiProxy_MwsCustomerManagedKeys) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsCustomerManagedKeys) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package appspace
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AppSpace) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AppSpace) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AppSpace) validateGetStringMapAttributeParameters(terraformAt
 }
 
 func (a *jsiiProxy_AppSpace) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AppSpace) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

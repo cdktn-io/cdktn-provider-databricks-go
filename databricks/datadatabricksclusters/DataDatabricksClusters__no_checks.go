@@ -7,6 +7,10 @@ package datadatabricksclusters
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksClusters) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksClusters) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksClusters) validateGetStringAttributeParameters(
 }
 
 func (d *jsiiProxy_DataDatabricksClusters) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksClusters) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package disablelegacyfeaturessetting
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DisableLegacyFeaturesSetting) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DisableLegacyFeaturesSetting) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DisableLegacyFeaturesSetting) validateGetStringMapAttributePa
 }
 
 func (d *jsiiProxy_DisableLegacyFeaturesSetting) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DisableLegacyFeaturesSetting) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

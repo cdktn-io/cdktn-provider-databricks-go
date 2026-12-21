@@ -7,6 +7,10 @@ package azureadlsgen2mount
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AzureAdlsGen2Mount) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AzureAdlsGen2Mount) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AzureAdlsGen2Mount) validateGetStringMapAttributeParameters(t
 }
 
 func (a *jsiiProxy_AzureAdlsGen2Mount) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AzureAdlsGen2Mount) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

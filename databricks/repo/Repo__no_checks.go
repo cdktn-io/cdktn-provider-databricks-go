@@ -7,6 +7,10 @@ package repo
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (r *jsiiProxy_Repo) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (r *jsiiProxy_Repo) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (r *jsiiProxy_Repo) validateGetStringMapAttributeParameters(terraformAttrib
 }
 
 func (r *jsiiProxy_Repo) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (r *jsiiProxy_Repo) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

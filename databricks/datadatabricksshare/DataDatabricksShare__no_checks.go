@@ -7,6 +7,10 @@ package datadatabricksshare
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksShare) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksShare) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksShare) validateGetStringAttributeParameters(ter
 }
 
 func (d *jsiiProxy_DataDatabricksShare) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksShare) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

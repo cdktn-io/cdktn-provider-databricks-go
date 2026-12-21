@@ -7,6 +7,10 @@ package materializedfeaturesfeaturetag
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MaterializedFeaturesFeatureTag) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MaterializedFeaturesFeatureTag) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MaterializedFeaturesFeatureTag) validateGetStringMapAttribute
 }
 
 func (m *jsiiProxy_MaterializedFeaturesFeatureTag) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MaterializedFeaturesFeatureTag) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package aisearchendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AiSearchEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AiSearchEndpoint) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AiSearchEndpoint) validateGetStringMapAttributeParameters(ter
 }
 
 func (a *jsiiProxy_AiSearchEndpoint) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AiSearchEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

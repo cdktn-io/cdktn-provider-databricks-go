@@ -7,6 +7,10 @@ package catalog
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_Catalog) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_Catalog) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_Catalog) validateGetStringMapAttributeParameters(terraformAtt
 }
 
 func (c *jsiiProxy_Catalog) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_Catalog) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

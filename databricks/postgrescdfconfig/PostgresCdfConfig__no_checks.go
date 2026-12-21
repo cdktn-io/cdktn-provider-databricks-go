@@ -7,6 +7,10 @@ package postgrescdfconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (p *jsiiProxy_PostgresCdfConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (p *jsiiProxy_PostgresCdfConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (p *jsiiProxy_PostgresCdfConfig) validateGetStringMapAttributeParameters(te
 }
 
 func (p *jsiiProxy_PostgresCdfConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (p *jsiiProxy_PostgresCdfConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

@@ -7,6 +7,10 @@ package datadatabricksaisearchendpoint
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksAiSearchEndpoint) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksAiSearchEndpoint) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksAiSearchEndpoint) validateGetStringAttributePar
 }
 
 func (d *jsiiProxy_DataDatabricksAiSearchEndpoint) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAiSearchEndpoint) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

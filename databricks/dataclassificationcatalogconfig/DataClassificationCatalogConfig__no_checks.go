@@ -7,6 +7,10 @@ package dataclassificationcatalogconfig
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataClassificationCatalogConfig) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataClassificationCatalogConfig) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataClassificationCatalogConfig) validateGetStringMapAttribut
 }
 
 func (d *jsiiProxy_DataClassificationCatalogConfig) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataClassificationCatalogConfig) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

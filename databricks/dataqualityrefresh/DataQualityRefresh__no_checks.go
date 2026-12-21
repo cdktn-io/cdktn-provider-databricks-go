@@ -7,6 +7,10 @@ package dataqualityrefresh
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataQualityRefresh) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataQualityRefresh) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (d *jsiiProxy_DataQualityRefresh) validateGetStringMapAttributeParameters(t
 }
 
 func (d *jsiiProxy_DataQualityRefresh) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataQualityRefresh) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

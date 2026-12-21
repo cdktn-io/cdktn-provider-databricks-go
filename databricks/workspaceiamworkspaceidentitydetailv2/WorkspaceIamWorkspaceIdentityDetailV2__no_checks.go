@@ -7,6 +7,10 @@ package workspaceiamworkspaceidentitydetailv2
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (w *jsiiProxy_WorkspaceIamWorkspaceIdentityDetailV2) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (w *jsiiProxy_WorkspaceIamWorkspaceIdentityDetailV2) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (w *jsiiProxy_WorkspaceIamWorkspaceIdentityDetailV2) validateGetStringMapAt
 }
 
 func (w *jsiiProxy_WorkspaceIamWorkspaceIdentityDetailV2) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (w *jsiiProxy_WorkspaceIamWorkspaceIdentityDetailV2) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

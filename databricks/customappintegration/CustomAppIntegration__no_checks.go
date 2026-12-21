@@ -7,6 +7,10 @@ package customappintegration
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (c *jsiiProxy_CustomAppIntegration) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (c *jsiiProxy_CustomAppIntegration) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (c *jsiiProxy_CustomAppIntegration) validateGetStringMapAttributeParameters
 }
 
 func (c *jsiiProxy_CustomAppIntegration) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (c *jsiiProxy_CustomAppIntegration) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

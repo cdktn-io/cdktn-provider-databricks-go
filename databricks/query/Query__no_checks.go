@@ -7,6 +7,10 @@ package query
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (q *jsiiProxy_Query) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (q *jsiiProxy_Query) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (q *jsiiProxy_Query) validateGetStringMapAttributeParameters(terraformAttri
 }
 
 func (q *jsiiProxy_Query) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (q *jsiiProxy_Query) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

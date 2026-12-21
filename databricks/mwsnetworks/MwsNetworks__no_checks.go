@@ -7,6 +7,10 @@ package mwsnetworks
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (m *jsiiProxy_MwsNetworks) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (m *jsiiProxy_MwsNetworks) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (m *jsiiProxy_MwsNetworks) validateGetStringMapAttributeParameters(terrafor
 }
 
 func (m *jsiiProxy_MwsNetworks) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (m *jsiiProxy_MwsNetworks) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

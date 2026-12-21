@@ -7,6 +7,10 @@ package agentkitsession
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (a *jsiiProxy_AgentKitSession) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (a *jsiiProxy_AgentKitSession) validateAddMoveTargetParameters(moveTarget *string) error {
 	return nil
 }
@@ -52,6 +56,10 @@ func (a *jsiiProxy_AgentKitSession) validateGetStringMapAttributeParameters(terr
 }
 
 func (a *jsiiProxy_AgentKitSession) validateImportFromParameters(id *string) error {
+	return nil
+}
+
+func (a *jsiiProxy_AgentKitSession) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 

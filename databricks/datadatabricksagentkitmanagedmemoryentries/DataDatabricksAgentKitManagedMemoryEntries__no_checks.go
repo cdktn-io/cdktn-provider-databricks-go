@@ -7,6 +7,10 @@ package datadatabricksagentkitmanagedmemoryentries
 
 // Building without runtime type checking enabled, so all the below just return nil
 
+func (d *jsiiProxy_DataDatabricksAgentKitManagedMemoryEntries) validateAddDependsOnParameters(dependency cdktn.ITerraformDependable) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksAgentKitManagedMemoryEntries) validateAddOverrideParameters(path *string, value interface{}) error {
 	return nil
 }
@@ -44,6 +48,10 @@ func (d *jsiiProxy_DataDatabricksAgentKitManagedMemoryEntries) validateGetString
 }
 
 func (d *jsiiProxy_DataDatabricksAgentKitManagedMemoryEntries) validateGetStringMapAttributeParameters(terraformAttribute *string) error {
+	return nil
+}
+
+func (d *jsiiProxy_DataDatabricksAgentKitManagedMemoryEntries) validateInstanceFqnParameters(key interface{}) error {
 	return nil
 }
 
