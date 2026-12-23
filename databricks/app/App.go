@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/app databricks_app}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/app databricks_app}.
 type App interface {
 	cdktn.TerraformResource
 	ActiveDeployment() AppActiveDeploymentOutputReference
@@ -32,6 +32,9 @@ type App interface {
 	SetComputeSize(val *string)
 	ComputeSizeInput() *string
 	ComputeStatus() AppComputeStatusOutputReference
+	ComputeType() *string
+	SetComputeType(val *string)
+	ComputeTypeInput() *string
 	// Experimental.
 	Connection() interface{}
 	// Experimental.
@@ -54,6 +57,7 @@ type App interface {
 	SetDescription(val *string)
 	DescriptionInput() *string
 	EffectiveBudgetPolicyId() *string
+	EffectiveComputeType() *string
 	EffectiveResources() AppEffectiveResourcesList
 	EffectiveUsagePolicyId() *string
 	EffectiveUserApiScopes() *[]*string
@@ -240,6 +244,7 @@ type App interface {
 	ResetComputeMaxInstances()
 	ResetComputeMinInstances()
 	ResetComputeSize()
+	ResetComputeType()
 	ResetDescription()
 	ResetForwardUserAccessToken()
 	ResetGitRepository()
@@ -403,6 +408,26 @@ func (j *jsiiProxy_App) ComputeStatus() AppComputeStatusOutputReference {
 	return returns
 }
 
+func (j *jsiiProxy_App) ComputeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computeType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_App) ComputeTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computeTypeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_App) Connection() interface{} {
 	var returns interface{}
 	_jsii_.Get(
@@ -508,6 +533,16 @@ func (j *jsiiProxy_App) EffectiveBudgetPolicyId() *string {
 	_jsii_.Get(
 		j,
 		"effectiveBudgetPolicyId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_App) EffectiveComputeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveComputeType",
 		&returns,
 	)
 	return returns
@@ -1034,7 +1069,7 @@ func (j *jsiiProxy_App) UserApiScopesInput() *[]*string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/app databricks_app} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/app databricks_app} Resource.
 func NewApp(scope constructs.Construct, id *string, config *AppConfig) App {
 	_init_.Initialize()
 
@@ -1052,7 +1087,7 @@ func NewApp(scope constructs.Construct, id *string, config *AppConfig) App {
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/app databricks_app} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/app databricks_app} Resource.
 func NewApp_Override(a App, scope constructs.Construct, id *string, config *AppConfig) {
 	_init_.Initialize()
 
@@ -1103,6 +1138,17 @@ func (j *jsiiProxy_App)SetComputeSize(val *string) {
 	_jsii_.Set(
 		j,
 		"computeSize",
+		val,
+	)
+}
+
+func (j *jsiiProxy_App)SetComputeType(val *string) {
+	if err := j.validateSetComputeTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"computeType",
 		val,
 	)
 }
@@ -1764,6 +1810,14 @@ func (a *jsiiProxy_App) ResetComputeSize() {
 	_jsii_.InvokeVoid(
 		a,
 		"resetComputeSize",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_App) ResetComputeType() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetComputeType",
 		nil, // no parameters
 	)
 }

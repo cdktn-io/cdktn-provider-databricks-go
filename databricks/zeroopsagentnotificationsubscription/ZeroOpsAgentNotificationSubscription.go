@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
 type ZeroOpsAgentNotificationSubscription interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -432,7 +432,7 @@ func (j *jsiiProxy_ZeroOpsAgentNotificationSubscription) TerraformResourceType()
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Resource.
 func NewZeroOpsAgentNotificationSubscription(scope constructs.Construct, id *string, config *ZeroOpsAgentNotificationSubscriptionConfig) ZeroOpsAgentNotificationSubscription {
 	_init_.Initialize()
 
@@ -450,7 +450,7 @@ func NewZeroOpsAgentNotificationSubscription(scope constructs.Construct, id *str
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Resource.
 func NewZeroOpsAgentNotificationSubscription_Override(z ZeroOpsAgentNotificationSubscription, scope constructs.Construct, id *string, config *ZeroOpsAgentNotificationSubscriptionConfig) {
 	_init_.Initialize()
 

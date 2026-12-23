@@ -5,7 +5,7 @@ package sandbox
 
 
 type SandboxSpecIdentity struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#api_scopes Sandbox#api_scopes}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#api_scopes Sandbox#api_scopes}.
 	ApiScopes *[]*string `field:"optional" json:"apiScopes" yaml:"apiScopes"`
 }
 

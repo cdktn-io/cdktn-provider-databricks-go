@@ -5,7 +5,7 @@ package datadatabricksaccountiamidentityvisibilityfilterv2
 
 
 type DataDatabricksAccountIamIdentityVisibilityFilterV2Exact struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filter_v2#external_id DataDatabricksAccountIamIdentityVisibilityFilterV2#external_id}.
 	ExternalId *string `field:"required" json:"externalId" yaml:"externalId"`
 }
 

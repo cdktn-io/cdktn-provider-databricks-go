@@ -22,9 +22,9 @@ type DataDatabricksZeroOpsAgentConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent#name DataDatabricksZeroOpsAgent#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent#name DataDatabricksZeroOpsAgent#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent#provider_config DataDatabricksZeroOpsAgent#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent#provider_config DataDatabricksZeroOpsAgent#provider_config}.
 	ProviderConfig *DataDatabricksZeroOpsAgentProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

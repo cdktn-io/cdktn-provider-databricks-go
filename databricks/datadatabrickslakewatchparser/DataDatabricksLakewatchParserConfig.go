@@ -22,9 +22,9 @@ type DataDatabricksLakewatchParserConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_parser#name DataDatabricksLakewatchParser#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_parser#name DataDatabricksLakewatchParser#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_parser#provider_config DataDatabricksLakewatchParser#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_parser#provider_config DataDatabricksLakewatchParser#provider_config}.
 	ProviderConfig *DataDatabricksLakewatchParserProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

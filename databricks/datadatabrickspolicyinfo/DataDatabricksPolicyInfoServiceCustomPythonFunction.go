@@ -5,9 +5,9 @@ package datadatabrickspolicyinfo
 
 
 type DataDatabricksPolicyInfoServiceCustomPythonFunction struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#function_name DataDatabricksPolicyInfo#function_name}.
 	FunctionName *string `field:"required" json:"functionName" yaml:"functionName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#config DataDatabricksPolicyInfo#config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#config DataDatabricksPolicyInfo#config}.
 	Config *map[string]*string `field:"optional" json:"config" yaml:"config"`
 }
 

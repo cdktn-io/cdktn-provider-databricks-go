@@ -5,7 +5,7 @@ package query
 
 
 type QueryParameterTextValue struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/query#value Query#value}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/query#value Query#value}.
 	Value *string `field:"required" json:"value" yaml:"value"`
 }
 

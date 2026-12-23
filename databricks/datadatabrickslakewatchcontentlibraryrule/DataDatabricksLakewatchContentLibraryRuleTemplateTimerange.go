@@ -5,7 +5,7 @@ package datadatabrickslakewatchcontentlibraryrule
 
 
 type DataDatabricksLakewatchContentLibraryRuleTemplateTimerange struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule#extend_lookback DataDatabricksLakewatchContentLibraryRule#extend_lookback}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule#extend_lookback DataDatabricksLakewatchContentLibraryRule#extend_lookback}.
 	ExtendLookback *string `field:"optional" json:"extendLookback" yaml:"extendLookback"`
 }
 

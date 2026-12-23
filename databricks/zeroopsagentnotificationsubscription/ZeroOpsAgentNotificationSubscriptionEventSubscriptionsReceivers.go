@@ -5,7 +5,7 @@ package zeroopsagentnotificationsubscription
 
 
 type ZeroOpsAgentNotificationSubscriptionEventSubscriptionsReceivers struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription#destination_id ZeroOpsAgentNotificationSubscription#destination_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#destination_id ZeroOpsAgentNotificationSubscription#destination_id}.
 	DestinationId *string `field:"optional" json:"destinationId" yaml:"destinationId"`
 }
 

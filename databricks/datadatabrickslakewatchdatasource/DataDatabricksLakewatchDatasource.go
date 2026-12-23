@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource}.
 type DataDatabricksLakewatchDatasource interface {
 	cdktn.TerraformDataSource
 	Annotations() cdktn.StringMap
@@ -39,9 +39,12 @@ type DataDatabricksLakewatchDatasource interface {
 	Description() *string
 	EffectiveCatalogName() *string
 	EffectiveDatasourceName() *string
+	EffectiveEventRecoveryQueue() DataDatabricksLakewatchDatasourceEffectiveEventRecoveryQueueOutputReference
+	EffectiveHealthChecks() DataDatabricksLakewatchDatasourceEffectiveHealthChecksOutputReference
 	EffectiveRunAsPrincipal() *string
 	EffectiveSchemaName() *string
 	Etag() *string
+	EventRecoveryQueue() DataDatabricksLakewatchDatasourceEventRecoveryQueueOutputReference
 	ExistingTable() DataDatabricksLakewatchDatasourceExistingTableOutputReference
 	// Experimental.
 	ForEach() cdktn.ITerraformIterator
@@ -51,6 +54,7 @@ type DataDatabricksLakewatchDatasource interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	HealthChecks() DataDatabricksLakewatchDatasourceHealthChecksOutputReference
 	// Experimental.
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
@@ -322,6 +326,26 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasource) EffectiveDatasourceName() 
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksLakewatchDatasource) EffectiveEventRecoveryQueue() DataDatabricksLakewatchDatasourceEffectiveEventRecoveryQueueOutputReference {
+	var returns DataDatabricksLakewatchDatasourceEffectiveEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveEventRecoveryQueue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasource) EffectiveHealthChecks() DataDatabricksLakewatchDatasourceEffectiveHealthChecksOutputReference {
+	var returns DataDatabricksLakewatchDatasourceEffectiveHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveHealthChecks",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksLakewatchDatasource) EffectiveRunAsPrincipal() *string {
 	var returns *string
 	_jsii_.Get(
@@ -347,6 +371,16 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasource) Etag() *string {
 	_jsii_.Get(
 		j,
 		"etag",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasource) EventRecoveryQueue() DataDatabricksLakewatchDatasourceEventRecoveryQueueOutputReference {
+	var returns DataDatabricksLakewatchDatasourceEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"eventRecoveryQueue",
 		&returns,
 	)
 	return returns
@@ -387,6 +421,16 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasource) FriendlyUniqueId() *string
 	_jsii_.Get(
 		j,
 		"friendlyUniqueId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasource) HealthChecks() DataDatabricksLakewatchDatasourceHealthChecksOutputReference {
+	var returns DataDatabricksLakewatchDatasourceHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"healthChecks",
 		&returns,
 	)
 	return returns
@@ -613,7 +657,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasource) WarehouseId() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource} Data Source.
 func NewDataDatabricksLakewatchDatasource(scope constructs.Construct, id *string, config *DataDatabricksLakewatchDatasourceConfig) DataDatabricksLakewatchDatasource {
 	_init_.Initialize()
 
@@ -631,7 +675,7 @@ func NewDataDatabricksLakewatchDatasource(scope constructs.Construct, id *string
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource databricks_lakewatch_datasource} Data Source.
 func NewDataDatabricksLakewatchDatasource_Override(d DataDatabricksLakewatchDatasource, scope constructs.Construct, id *string, config *DataDatabricksLakewatchDatasourceConfig) {
 	_init_.Initialize()
 

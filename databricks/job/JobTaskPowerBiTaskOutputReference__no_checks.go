@@ -47,6 +47,10 @@ func (j *jsiiProxy_JobTaskPowerBiTaskOutputReference) validateInterpolationForAt
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskPowerBiTaskOutputReference) validatePutIncrementalRefreshConfigParameters(value *JobTaskPowerBiTaskIncrementalRefreshConfig) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskPowerBiTaskOutputReference) validatePutPowerBiModelParameters(value *JobTaskPowerBiTaskPowerBiModel) error {
 	return nil
 }

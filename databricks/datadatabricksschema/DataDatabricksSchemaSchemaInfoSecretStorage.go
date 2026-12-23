@@ -5,9 +5,9 @@ package datadatabricksschema
 
 
 type DataDatabricksSchemaSchemaInfoSecretStorage struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/schema#connection_name DataDatabricksSchema#connection_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/schema#connection_name DataDatabricksSchema#connection_name}.
 	ConnectionName *string `field:"optional" json:"connectionName" yaml:"connectionName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/schema#storage_type DataDatabricksSchema#storage_type}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/schema#storage_type DataDatabricksSchema#storage_type}.
 	StorageType *string `field:"optional" json:"storageType" yaml:"storageType"`
 }
 

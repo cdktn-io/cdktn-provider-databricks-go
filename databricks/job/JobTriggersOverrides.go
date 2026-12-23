@@ -1,0 +1,11 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package job
+
+
+type JobTriggersOverrides struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/job#job_parameters Job#job_parameters}.
+	JobParameters *map[string]*string `field:"optional" json:"jobParameters" yaml:"jobParameters"`
+}
+

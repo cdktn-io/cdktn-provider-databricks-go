@@ -55,6 +55,10 @@ func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessDenyRule
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessDenyRulesOriginOutputReference) validatePutManagedClientApplicationParameters(value *DataDatabricksAccountNetworkPolicyIngressPublicAccessDenyRulesOriginManagedClientApplication) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessDenyRulesOriginOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

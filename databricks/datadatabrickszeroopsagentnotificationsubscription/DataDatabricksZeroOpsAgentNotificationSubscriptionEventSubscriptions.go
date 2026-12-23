@@ -5,9 +5,9 @@ package datadatabrickszeroopsagentnotificationsubscription
 
 
 type DataDatabricksZeroOpsAgentNotificationSubscriptionEventSubscriptions struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#event_type DataDatabricksZeroOpsAgentNotificationSubscription#event_type}.
 	EventType *string `field:"required" json:"eventType" yaml:"eventType"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription#receivers DataDatabricksZeroOpsAgentNotificationSubscription#receivers}.
 	Receivers interface{} `field:"required" json:"receivers" yaml:"receivers"`
 }
 

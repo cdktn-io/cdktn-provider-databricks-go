@@ -43,9 +43,7 @@ type DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesOutputReferenc
 	ParserIds() *[]*string
 	ProviderConfig() DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesProviderConfigOutputReference
 	ProviderConfigInput() interface{}
-	ReleaseNotes() *string
 	Resource() *string
-	Revision() *float64
 	RuleType() *string
 	Severity() *string
 	Template() DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesTemplateOutputReference
@@ -248,31 +246,11 @@ func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRulesContentLibraryRules
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesOutputReference) ReleaseNotes() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"releaseNotes",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesOutputReference) Resource() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"resource",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesOutputReference) Revision() *float64 {
-	var returns *float64
-	_jsii_.Get(
-		j,
-		"revision",
 		&returns,
 	)
 	return returns

@@ -91,6 +91,10 @@ func (j *jsiiProxy_DataDatabricksAppAppOutputReference) validateSetComputeSizePa
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksAppAppOutputReference) validateSetComputeTypeParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksAppAppOutputReference) validateSetDescriptionParameters(val *string) error {
 	return nil
 }

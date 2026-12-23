@@ -22,11 +22,11 @@ type ZeroOpsAgentNotificationSubscriptionConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#parent ZeroOpsAgentNotificationSubscription#parent}.
 	Parent *string `field:"required" json:"parent" yaml:"parent"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#event_subscriptions ZeroOpsAgentNotificationSubscription#event_subscriptions}.
 	EventSubscriptions interface{} `field:"optional" json:"eventSubscriptions" yaml:"eventSubscriptions"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent_notification_subscription#provider_config ZeroOpsAgentNotificationSubscription#provider_config}.
 	ProviderConfig *ZeroOpsAgentNotificationSubscriptionProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

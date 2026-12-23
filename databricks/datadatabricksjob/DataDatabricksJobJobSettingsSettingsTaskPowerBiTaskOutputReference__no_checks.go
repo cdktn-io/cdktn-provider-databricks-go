@@ -47,6 +47,10 @@ func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputRefe
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) validatePutIncrementalRefreshConfigParameters(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) validatePutPowerBiModelParameters(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskPowerBiModel) error {
 	return nil
 }

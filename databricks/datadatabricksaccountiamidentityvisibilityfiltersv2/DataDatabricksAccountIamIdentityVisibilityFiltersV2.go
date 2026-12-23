@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2}.
 type DataDatabricksAccountIamIdentityVisibilityFiltersV2 interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -327,7 +327,7 @@ func (j *jsiiProxy_DataDatabricksAccountIamIdentityVisibilityFiltersV2) Terrafor
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2} Data Source.
 func NewDataDatabricksAccountIamIdentityVisibilityFiltersV2(scope constructs.Construct, id *string, config *DataDatabricksAccountIamIdentityVisibilityFiltersV2Config) DataDatabricksAccountIamIdentityVisibilityFiltersV2 {
 	_init_.Initialize()
 
@@ -345,7 +345,7 @@ func NewDataDatabricksAccountIamIdentityVisibilityFiltersV2(scope constructs.Con
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filters_v2 databricks_account_iam_identity_visibility_filters_v2} Data Source.
 func NewDataDatabricksAccountIamIdentityVisibilityFiltersV2_Override(d DataDatabricksAccountIamIdentityVisibilityFiltersV2, scope constructs.Construct, id *string, config *DataDatabricksAccountIamIdentityVisibilityFiltersV2Config) {
 	_init_.Initialize()
 

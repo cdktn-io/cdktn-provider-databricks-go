@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource}.
 type LakewatchDatasource interface {
 	cdktn.TerraformResource
 	Annotations() *map[string]*string
@@ -54,9 +54,13 @@ type LakewatchDatasource interface {
 	DescriptionInput() *string
 	EffectiveCatalogName() *string
 	EffectiveDatasourceName() *string
+	EffectiveEventRecoveryQueue() LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference
+	EffectiveHealthChecks() LakewatchDatasourceEffectiveHealthChecksOutputReference
 	EffectiveRunAsPrincipal() *string
 	EffectiveSchemaName() *string
 	Etag() *string
+	EventRecoveryQueue() LakewatchDatasourceEventRecoveryQueueOutputReference
+	EventRecoveryQueueInput() interface{}
 	ExistingTable() LakewatchDatasourceExistingTableOutputReference
 	ExistingTableInput() interface{}
 	// Experimental.
@@ -67,6 +71,8 @@ type LakewatchDatasource interface {
 	Fqn() *string
 	// Experimental.
 	FriendlyUniqueId() *string
+	HealthChecks() LakewatchDatasourceHealthChecksOutputReference
+	HealthChecksInput() interface{}
 	// Experimental.
 	Lifecycle() *cdktn.TerraformResourceLifecycle
 	// Experimental.
@@ -198,7 +204,9 @@ type LakewatchDatasource interface {
 	// Experimental.
 	OverrideLogicalId(newLogicalId *string)
 	PutAutoloader(value *LakewatchDatasourceAutoloader)
+	PutEventRecoveryQueue(value *LakewatchDatasourceEventRecoveryQueue)
 	PutExistingTable(value *LakewatchDatasourceExistingTable)
+	PutHealthChecks(value *LakewatchDatasourceHealthChecks)
 	PutParsers(value interface{})
 	PutProviderConfig(value *LakewatchDatasourceProviderConfig)
 	PutSchedule(value *LakewatchDatasourceSchedule)
@@ -220,7 +228,9 @@ type LakewatchDatasource interface {
 	ResetAutoloader()
 	ResetComputeMode()
 	ResetDescription()
+	ResetEventRecoveryQueue()
 	ResetExistingTable()
+	ResetHealthChecks()
 	// Resets a previously passed logical Id to use the auto-generated logical id again.
 	// Experimental.
 	ResetOverrideLogicalId()
@@ -486,6 +496,26 @@ func (j *jsiiProxy_LakewatchDatasource) EffectiveDatasourceName() *string {
 	return returns
 }
 
+func (j *jsiiProxy_LakewatchDatasource) EffectiveEventRecoveryQueue() LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference {
+	var returns LakewatchDatasourceEffectiveEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveEventRecoveryQueue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasource) EffectiveHealthChecks() LakewatchDatasourceEffectiveHealthChecksOutputReference {
+	var returns LakewatchDatasourceEffectiveHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveHealthChecks",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_LakewatchDatasource) EffectiveRunAsPrincipal() *string {
 	var returns *string
 	_jsii_.Get(
@@ -511,6 +541,26 @@ func (j *jsiiProxy_LakewatchDatasource) Etag() *string {
 	_jsii_.Get(
 		j,
 		"etag",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasource) EventRecoveryQueue() LakewatchDatasourceEventRecoveryQueueOutputReference {
+	var returns LakewatchDatasourceEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"eventRecoveryQueue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasource) EventRecoveryQueueInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"eventRecoveryQueueInput",
 		&returns,
 	)
 	return returns
@@ -561,6 +611,26 @@ func (j *jsiiProxy_LakewatchDatasource) FriendlyUniqueId() *string {
 	_jsii_.Get(
 		j,
 		"friendlyUniqueId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasource) HealthChecks() LakewatchDatasourceHealthChecksOutputReference {
+	var returns LakewatchDatasourceHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"healthChecks",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_LakewatchDatasource) HealthChecksInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"healthChecksInput",
 		&returns,
 	)
 	return returns
@@ -847,7 +917,7 @@ func (j *jsiiProxy_LakewatchDatasource) WarehouseIdInput() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource} Resource.
 func NewLakewatchDatasource(scope constructs.Construct, id *string, config *LakewatchDatasourceConfig) LakewatchDatasource {
 	_init_.Initialize()
 
@@ -865,7 +935,7 @@ func NewLakewatchDatasource(scope constructs.Construct, id *string, config *Lake
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource databricks_lakewatch_datasource} Resource.
 func NewLakewatchDatasource_Override(l LakewatchDatasource, scope constructs.Construct, id *string, config *LakewatchDatasourceConfig) {
 	_init_.Initialize()
 
@@ -1439,6 +1509,17 @@ func (l *jsiiProxy_LakewatchDatasource) PutAutoloader(value *LakewatchDatasource
 	)
 }
 
+func (l *jsiiProxy_LakewatchDatasource) PutEventRecoveryQueue(value *LakewatchDatasourceEventRecoveryQueue) {
+	if err := l.validatePutEventRecoveryQueueParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"putEventRecoveryQueue",
+		[]interface{}{value},
+	)
+}
+
 func (l *jsiiProxy_LakewatchDatasource) PutExistingTable(value *LakewatchDatasourceExistingTable) {
 	if err := l.validatePutExistingTableParameters(value); err != nil {
 		panic(err)
@@ -1446,6 +1527,17 @@ func (l *jsiiProxy_LakewatchDatasource) PutExistingTable(value *LakewatchDatasou
 	_jsii_.InvokeVoid(
 		l,
 		"putExistingTable",
+		[]interface{}{value},
+	)
+}
+
+func (l *jsiiProxy_LakewatchDatasource) PutHealthChecks(value *LakewatchDatasourceHealthChecks) {
+	if err := l.validatePutHealthChecksParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		l,
+		"putHealthChecks",
 		[]interface{}{value},
 	)
 }
@@ -1537,10 +1629,26 @@ func (l *jsiiProxy_LakewatchDatasource) ResetDescription() {
 	)
 }
 
+func (l *jsiiProxy_LakewatchDatasource) ResetEventRecoveryQueue() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetEventRecoveryQueue",
+		nil, // no parameters
+	)
+}
+
 func (l *jsiiProxy_LakewatchDatasource) ResetExistingTable() {
 	_jsii_.InvokeVoid(
 		l,
 		"resetExistingTable",
+		nil, // no parameters
+	)
+}
+
+func (l *jsiiProxy_LakewatchDatasource) ResetHealthChecks() {
+	_jsii_.InvokeVoid(
+		l,
+		"resetHealthChecks",
 		nil, // no parameters
 	)
 }

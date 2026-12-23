@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules}.
 type DataDatabricksLakewatchContentLibraryRules interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -328,7 +328,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRules) TerraformResource
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRules(scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRulesConfig) DataDatabricksLakewatchContentLibraryRules {
 	_init_.Initialize()
 
@@ -346,7 +346,7 @@ func NewDataDatabricksLakewatchContentLibraryRules(scope constructs.Construct, i
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules databricks_lakewatch_content_library_rules} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRules_Override(d DataDatabricksLakewatchContentLibraryRules, scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRulesConfig) {
 	_init_.Initialize()
 

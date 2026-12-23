@@ -5,11 +5,11 @@ package policyinfo
 
 
 type PolicyInfoServiceCustomLlmJudge struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#action PolicyInfo#action}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/policy_info#action PolicyInfo#action}.
 	Action *string `field:"required" json:"action" yaml:"action"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#model_service_name PolicyInfo#model_service_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/policy_info#model_service_name PolicyInfo#model_service_name}.
 	ModelServiceName *string `field:"required" json:"modelServiceName" yaml:"modelServiceName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#prompt PolicyInfo#prompt}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/policy_info#prompt PolicyInfo#prompt}.
 	Prompt *string `field:"required" json:"prompt" yaml:"prompt"`
 }
 

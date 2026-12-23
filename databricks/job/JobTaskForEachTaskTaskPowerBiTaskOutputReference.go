@@ -33,6 +33,8 @@ type JobTaskForEachTaskTaskPowerBiTaskOutputReference interface {
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IncrementalRefreshConfig() JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfigOutputReference
+	IncrementalRefreshConfigInput() *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig
 	InternalValue() *JobTaskForEachTaskTaskPowerBiTask
 	SetInternalValue(val *JobTaskForEachTaskTaskPowerBiTask)
 	PowerBiModel() JobTaskForEachTaskTaskPowerBiTaskPowerBiModelOutputReference
@@ -77,9 +79,11 @@ type JobTaskForEachTaskTaskPowerBiTaskOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutIncrementalRefreshConfig(value *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig)
 	PutPowerBiModel(value *JobTaskForEachTaskTaskPowerBiTaskPowerBiModel)
 	PutTables(value interface{})
 	ResetConnectionResourceName()
+	ResetIncrementalRefreshConfig()
 	ResetPowerBiModel()
 	ResetRefreshAfterUpdate()
 	ResetTables()
@@ -154,6 +158,26 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) Fqn() *stri
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) IncrementalRefreshConfig() JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfigOutputReference {
+	var returns JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfigOutputReference
+	_jsii_.Get(
+		j,
+		"incrementalRefreshConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) IncrementalRefreshConfigInput() *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig {
+	var returns *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig
+	_jsii_.Get(
+		j,
+		"incrementalRefreshConfigInput",
 		&returns,
 	)
 	return returns
@@ -571,6 +595,17 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) Interpolati
 	return returns
 }
 
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) PutIncrementalRefreshConfig(value *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig) {
+	if err := j.validatePutIncrementalRefreshConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		j,
+		"putIncrementalRefreshConfig",
+		[]interface{}{value},
+	)
+}
+
 func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) PutPowerBiModel(value *JobTaskForEachTaskTaskPowerBiTaskPowerBiModel) {
 	if err := j.validatePutPowerBiModelParameters(value); err != nil {
 		panic(err)
@@ -597,6 +632,14 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) ResetConnec
 	_jsii_.InvokeVoid(
 		j,
 		"resetConnectionResourceName",
+		nil, // no parameters
+	)
+}
+
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) ResetIncrementalRefreshConfig() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetIncrementalRefreshConfig",
 		nil, // no parameters
 	)
 }

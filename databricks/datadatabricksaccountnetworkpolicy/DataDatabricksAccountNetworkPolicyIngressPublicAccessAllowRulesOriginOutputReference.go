@@ -39,6 +39,8 @@ type DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutput
 	IncludedIpRangesInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	ManagedClientApplication() DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference
+	ManagedClientApplicationInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,9 +75,11 @@ type DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutput
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutExcludedIpRanges(value *DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginExcludedIpRanges)
 	PutIncludedIpRanges(value *DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginIncludedIpRanges)
+	PutManagedClientApplication(value *DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplication)
 	ResetAllIpRanges()
 	ResetExcludedIpRanges()
 	ResetIncludedIpRanges()
+	ResetManagedClientApplication()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -196,6 +200,26 @@ func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRul
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ManagedClientApplication() DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference {
+	var returns DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference
+	_jsii_.Get(
+		j,
+		"managedClientApplication",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ManagedClientApplicationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"managedClientApplicationInput",
 		&returns,
 	)
 	return returns
@@ -523,6 +547,17 @@ func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRul
 	)
 }
 
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) PutManagedClientApplication(value *DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplication) {
+	if err := d.validatePutManagedClientApplicationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putManagedClientApplication",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ResetAllIpRanges() {
 	_jsii_.InvokeVoid(
 		d,
@@ -543,6 +578,14 @@ func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRul
 	_jsii_.InvokeVoid(
 		d,
 		"resetIncludedIpRanges",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksAccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ResetManagedClientApplication() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetManagedClientApplication",
 		nil, // no parameters
 	)
 }

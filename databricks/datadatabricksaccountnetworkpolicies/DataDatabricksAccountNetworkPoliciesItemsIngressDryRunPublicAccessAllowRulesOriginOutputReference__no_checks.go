@@ -55,6 +55,10 @@ func (d *jsiiProxy_DataDatabricksAccountNetworkPoliciesItemsIngressDryRunPublicA
 	return nil
 }
 
+func (d *jsiiProxy_DataDatabricksAccountNetworkPoliciesItemsIngressDryRunPublicAccessAllowRulesOriginOutputReference) validatePutManagedClientApplicationParameters(value *DataDatabricksAccountNetworkPoliciesItemsIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication) error {
+	return nil
+}
+
 func (d *jsiiProxy_DataDatabricksAccountNetworkPoliciesItemsIngressDryRunPublicAccessAllowRulesOriginOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

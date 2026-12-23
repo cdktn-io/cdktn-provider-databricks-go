@@ -5,7 +5,7 @@ package zeroopsagent
 
 
 type ZeroOpsAgentScopeIncludeAllAccessible struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#resource_types ZeroOpsAgent#resource_types}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#resource_types ZeroOpsAgent#resource_types}.
 	ResourceTypes *[]*string `field:"optional" json:"resourceTypes" yaml:"resourceTypes"`
 }
 

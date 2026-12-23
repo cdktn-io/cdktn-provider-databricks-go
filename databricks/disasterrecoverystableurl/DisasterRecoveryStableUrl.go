@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url}.
 type DisasterRecoveryStableUrl interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -474,7 +474,7 @@ func (j *jsiiProxy_DisasterRecoveryStableUrl) Url() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url} Resource.
 func NewDisasterRecoveryStableUrl(scope constructs.Construct, id *string, config *DisasterRecoveryStableUrlConfig) DisasterRecoveryStableUrl {
 	_init_.Initialize()
 
@@ -492,7 +492,7 @@ func NewDisasterRecoveryStableUrl(scope constructs.Construct, id *string, config
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/disaster_recovery_stable_url databricks_disaster_recovery_stable_url} Resource.
 func NewDisasterRecoveryStableUrl_Override(d DisasterRecoveryStableUrl, scope constructs.Construct, id *string, config *DisasterRecoveryStableUrlConfig) {
 	_init_.Initialize()
 

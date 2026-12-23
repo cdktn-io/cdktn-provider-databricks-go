@@ -5,11 +5,11 @@ package sandbox
 
 
 type SandboxSpecCompute struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#cpu Sandbox#cpu}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#cpu Sandbox#cpu}.
 	Cpu *float64 `field:"optional" json:"cpu" yaml:"cpu"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#inactivity_timeout Sandbox#inactivity_timeout}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#inactivity_timeout Sandbox#inactivity_timeout}.
 	InactivityTimeout *string `field:"optional" json:"inactivityTimeout" yaml:"inactivityTimeout"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/sandbox#memory_mib Sandbox#memory_mib}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/sandbox#memory_mib Sandbox#memory_mib}.
 	MemoryMib *float64 `field:"optional" json:"memoryMib" yaml:"memoryMib"`
 }
 

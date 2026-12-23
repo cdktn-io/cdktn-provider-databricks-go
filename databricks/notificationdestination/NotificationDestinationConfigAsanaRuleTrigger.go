@@ -5,9 +5,9 @@ package notificationdestination
 
 
 type NotificationDestinationConfigAsanaRuleTrigger struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#anchor_task_gid NotificationDestination#anchor_task_gid}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#anchor_task_gid NotificationDestination#anchor_task_gid}.
 	AnchorTaskGid *string `field:"optional" json:"anchorTaskGid" yaml:"anchorTaskGid"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#rule_trigger_gid NotificationDestination#rule_trigger_gid}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#rule_trigger_gid NotificationDestination#rule_trigger_gid}.
 	RuleTriggerGid *string `field:"optional" json:"ruleTriggerGid" yaml:"ruleTriggerGid"`
 }
 

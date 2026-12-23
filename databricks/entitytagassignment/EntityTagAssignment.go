@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment}.
 type EntityTagAssignment interface {
 	cdktn.TerraformResource
 	// Experimental.
@@ -500,7 +500,7 @@ func (j *jsiiProxy_EntityTagAssignment) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment} Resource.
 func NewEntityTagAssignment(scope constructs.Construct, id *string, config *EntityTagAssignmentConfig) EntityTagAssignment {
 	_init_.Initialize()
 
@@ -518,7 +518,7 @@ func NewEntityTagAssignment(scope constructs.Construct, id *string, config *Enti
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/entity_tag_assignment databricks_entity_tag_assignment} Resource.
 func NewEntityTagAssignment_Override(e EntityTagAssignment, scope constructs.Construct, id *string, config *EntityTagAssignmentConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions}.
 type DataDatabricksLakewatchBuiltinParserVersions interface {
 	cdktn.TerraformDataSource
 	BuiltinParserVersions() DataDatabricksLakewatchBuiltinParserVersionsBuiltinParserVersionsList
@@ -351,7 +351,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchBuiltinParserVersions) TerraformResour
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions} Data Source.
 func NewDataDatabricksLakewatchBuiltinParserVersions(scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserVersionsConfig) DataDatabricksLakewatchBuiltinParserVersions {
 	_init_.Initialize()
 
@@ -369,7 +369,7 @@ func NewDataDatabricksLakewatchBuiltinParserVersions(scope constructs.Construct,
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_builtin_parser_versions databricks_lakewatch_builtin_parser_versions} Data Source.
 func NewDataDatabricksLakewatchBuiltinParserVersions_Override(d DataDatabricksLakewatchBuiltinParserVersions, scope constructs.Construct, id *string, config *DataDatabricksLakewatchBuiltinParserVersionsConfig) {
 	_init_.Initialize()
 

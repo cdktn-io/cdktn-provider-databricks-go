@@ -1,0 +1,11 @@
+// Copyright IBM Corp. 2021, 2026
+// SPDX-License-Identifier: MPL-2.0
+
+package datadatabrickslakewatchdatasource
+
+
+type DataDatabricksLakewatchDatasourceEventRecoveryQueue struct {
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource#enabled DataDatabricksLakewatchDatasource#enabled}.
+	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
+}
+

@@ -39,6 +39,8 @@ type AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference inte
 	IncludedIpRangesInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	ManagedClientApplication() AccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference
+	ManagedClientApplicationInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,9 +75,11 @@ type AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference inte
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutExcludedIpRanges(value *AccountNetworkPolicyIngressPublicAccessAllowRulesOriginExcludedIpRanges)
 	PutIncludedIpRanges(value *AccountNetworkPolicyIngressPublicAccessAllowRulesOriginIncludedIpRanges)
+	PutManagedClientApplication(value *AccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplication)
 	ResetAllIpRanges()
 	ResetExcludedIpRanges()
 	ResetIncludedIpRanges()
+	ResetManagedClientApplication()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -196,6 +200,26 @@ func (j *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutput
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ManagedClientApplication() AccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference {
+	var returns AccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplicationOutputReference
+	_jsii_.Get(
+		j,
+		"managedClientApplication",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ManagedClientApplicationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"managedClientApplicationInput",
 		&returns,
 	)
 	return returns
@@ -523,6 +547,17 @@ func (a *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutput
 	)
 }
 
+func (a *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) PutManagedClientApplication(value *AccountNetworkPolicyIngressPublicAccessAllowRulesOriginManagedClientApplication) {
+	if err := a.validatePutManagedClientApplicationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putManagedClientApplication",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ResetAllIpRanges() {
 	_jsii_.InvokeVoid(
 		a,
@@ -543,6 +578,14 @@ func (a *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutput
 	_jsii_.InvokeVoid(
 		a,
 		"resetIncludedIpRanges",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AccountNetworkPolicyIngressPublicAccessAllowRulesOriginOutputReference) ResetManagedClientApplication() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetManagedClientApplication",
 		nil, // no parameters
 	)
 }

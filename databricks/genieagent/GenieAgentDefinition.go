@@ -5,13 +5,13 @@ package genieagent
 
 
 type GenieAgentDefinition struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#benchmarks GenieAgent#benchmarks}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/genie_agent#benchmarks GenieAgent#benchmarks}.
 	Benchmarks *GenieAgentDefinitionBenchmarks `field:"optional" json:"benchmarks" yaml:"benchmarks"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#config GenieAgent#config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/genie_agent#config GenieAgent#config}.
 	Config *GenieAgentDefinitionConfig `field:"optional" json:"config" yaml:"config"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#instructions GenieAgent#instructions}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/genie_agent#instructions GenieAgent#instructions}.
 	Instructions *GenieAgentDefinitionInstructions `field:"optional" json:"instructions" yaml:"instructions"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/genie_agent#resources GenieAgent#resources}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/genie_agent#resources GenieAgent#resources}.
 	Resources *GenieAgentDefinitionResources `field:"optional" json:"resources" yaml:"resources"`
 }
 

@@ -63,6 +63,14 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskTablesOutputReference) valid
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskTablesOutputReference) validateSetDetectDataChangesColumnParameters(val *string) error {
+	return nil
+}
+
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskTablesOutputReference) validateSetIncrementalRefreshDatetimeColumnParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskTablesOutputReference) validateSetInternalValueParameters(val interface{}) error {
 	return nil
 }

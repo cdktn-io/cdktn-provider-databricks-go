@@ -39,6 +39,8 @@ type AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference
 	IncludedIpRangesInput() interface{}
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
+	ManagedClientApplication() AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationOutputReference
+	ManagedClientApplicationInput() interface{}
 	// Experimental.
 	TerraformAttribute() *string
 	// Experimental.
@@ -73,9 +75,11 @@ type AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	PutExcludedIpRanges(value *AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginExcludedIpRanges)
 	PutIncludedIpRanges(value *AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginIncludedIpRanges)
+	PutManagedClientApplication(value *AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication)
 	ResetAllIpRanges()
 	ResetExcludedIpRanges()
 	ResetIncludedIpRanges()
+	ResetManagedClientApplication()
 	// Produce the Token's value at resolution time.
 	// Experimental.
 	Resolve(context cdktn.IResolveContext) interface{}
@@ -196,6 +200,26 @@ func (j *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginO
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference) ManagedClientApplication() AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationOutputReference {
+	var returns AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplicationOutputReference
+	_jsii_.Get(
+		j,
+		"managedClientApplication",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference) ManagedClientApplicationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"managedClientApplicationInput",
 		&returns,
 	)
 	return returns
@@ -523,6 +547,17 @@ func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginO
 	)
 }
 
+func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference) PutManagedClientApplication(value *AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginManagedClientApplication) {
+	if err := a.validatePutManagedClientApplicationParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		a,
+		"putManagedClientApplication",
+		[]interface{}{value},
+	)
+}
+
 func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference) ResetAllIpRanges() {
 	_jsii_.InvokeVoid(
 		a,
@@ -543,6 +578,14 @@ func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginO
 	_jsii_.InvokeVoid(
 		a,
 		"resetIncludedIpRanges",
+		nil, // no parameters
+	)
+}
+
+func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessDenyRulesOriginOutputReference) ResetManagedClientApplication() {
+	_jsii_.InvokeVoid(
+		a,
+		"resetManagedClientApplication",
 		nil, // no parameters
 	)
 }

@@ -5,9 +5,9 @@ package job
 
 
 type JobTriggersJobCompletionJobs struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/job#workspace_id Job#workspace_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/job#workspace_id Job#workspace_id}.
 	WorkspaceId *string `field:"required" json:"workspaceId" yaml:"workspaceId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/job#job_id Job#job_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/job#job_id Job#job_id}.
 	JobId *string `field:"optional" json:"jobId" yaml:"jobId"`
 }
 

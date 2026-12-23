@@ -5,7 +5,7 @@ package datadatabrickszeroopsagents
 
 
 type DataDatabricksZeroOpsAgentsProviderConfig struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#workspace_id DataDatabricksZeroOpsAgents#workspace_id}.
 	WorkspaceId *string `field:"optional" json:"workspaceId" yaml:"workspaceId"`
 }
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription}.
 type DataDatabricksZeroOpsAgentNotificationSubscription interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -327,7 +327,7 @@ func (j *jsiiProxy_DataDatabricksZeroOpsAgentNotificationSubscription) Terraform
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source.
 func NewDataDatabricksZeroOpsAgentNotificationSubscription(scope constructs.Construct, id *string, config *DataDatabricksZeroOpsAgentNotificationSubscriptionConfig) DataDatabricksZeroOpsAgentNotificationSubscription {
 	_init_.Initialize()
 
@@ -345,7 +345,7 @@ func NewDataDatabricksZeroOpsAgentNotificationSubscription(scope constructs.Cons
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent_notification_subscription databricks_zero_ops_agent_notification_subscription} Data Source.
 func NewDataDatabricksZeroOpsAgentNotificationSubscription_Override(d DataDatabricksZeroOpsAgentNotificationSubscription, scope constructs.Construct, id *string, config *DataDatabricksZeroOpsAgentNotificationSubscriptionConfig) {
 	_init_.Initialize()
 

@@ -63,6 +63,10 @@ func (j *jsiiProxy_JobTriggersOutputReference) validatePutModelParameters(value 
 	return nil
 }
 
+func (j *jsiiProxy_JobTriggersOutputReference) validatePutOverridesParameters(value *JobTriggersOverrides) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTriggersOutputReference) validatePutPeriodicParameters(value *JobTriggersPeriodic) error {
 	return nil
 }

@@ -59,6 +59,10 @@ func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) val
 	return nil
 }
 
+func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) validateSetDisableDomainCreationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) validateSetDisableGovTagCreationParameters(val interface{}) error {
 	return nil
 }

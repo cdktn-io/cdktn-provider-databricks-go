@@ -59,6 +59,10 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdm
 	return nil
 }
 
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference) validateSetDisableDomainCreationParameters(val interface{}) error {
+	return nil
+}
+
 func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2EffectiveRestrictWorkspaceAdminsOutputReference) validateSetDisableGovTagCreationParameters(val interface{}) error {
 	return nil
 }

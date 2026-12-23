@@ -5,9 +5,9 @@ package datadatabrickspolicyinfo
 
 
 type DataDatabricksPolicyInfoServiceBuiltinSensitiveData struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#action DataDatabricksPolicyInfo#action}.
 	Action *string `field:"required" json:"action" yaml:"action"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#classifiers DataDatabricksPolicyInfo#classifiers}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#classifiers DataDatabricksPolicyInfo#classifiers}.
 	Classifiers interface{} `field:"required" json:"classifiers" yaml:"classifiers"`
 }
 

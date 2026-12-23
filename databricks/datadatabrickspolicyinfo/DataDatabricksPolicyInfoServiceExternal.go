@@ -5,13 +5,13 @@ package datadatabrickspolicyinfo
 
 
 type DataDatabricksPolicyInfoServiceExternal struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#connection_name DataDatabricksPolicyInfo#connection_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#connection_name DataDatabricksPolicyInfo#connection_name}.
 	ConnectionName *string `field:"required" json:"connectionName" yaml:"connectionName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#path DataDatabricksPolicyInfo#path}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#path DataDatabricksPolicyInfo#path}.
 	Path *string `field:"optional" json:"path" yaml:"path"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#policy_config DataDatabricksPolicyInfo#policy_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#policy_config DataDatabricksPolicyInfo#policy_config}.
 	PolicyConfig *string `field:"optional" json:"policyConfig" yaml:"policyConfig"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_info#timeout DataDatabricksPolicyInfo#timeout}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_info#timeout DataDatabricksPolicyInfo#timeout}.
 	Timeout *string `field:"optional" json:"timeout" yaml:"timeout"`
 }
 

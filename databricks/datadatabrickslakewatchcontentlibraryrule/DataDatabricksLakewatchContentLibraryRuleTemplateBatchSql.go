@@ -5,11 +5,11 @@ package datadatabrickslakewatchcontentlibraryrule
 
 
 type DataDatabricksLakewatchContentLibraryRuleTemplateBatchSql struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule#query DataDatabricksLakewatchContentLibraryRule#query}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule#query DataDatabricksLakewatchContentLibraryRule#query}.
 	Query *string `field:"required" json:"query" yaml:"query"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule#default_catalog_name DataDatabricksLakewatchContentLibraryRule#default_catalog_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule#default_catalog_name DataDatabricksLakewatchContentLibraryRule#default_catalog_name}.
 	DefaultCatalogName *string `field:"optional" json:"defaultCatalogName" yaml:"defaultCatalogName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule#default_schema_name DataDatabricksLakewatchContentLibraryRule#default_schema_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule#default_schema_name DataDatabricksLakewatchContentLibraryRule#default_schema_name}.
 	DefaultSchemaName *string `field:"optional" json:"defaultSchemaName" yaml:"defaultSchemaName"`
 }
 

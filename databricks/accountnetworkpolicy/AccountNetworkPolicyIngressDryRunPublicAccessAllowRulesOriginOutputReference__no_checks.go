@@ -55,6 +55,10 @@ func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOrigin
 	return nil
 }
 
+func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutputReference) validatePutManagedClientApplicationParameters(value *AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginManagedClientApplication) error {
+	return nil
+}
+
 func (a *jsiiProxy_AccountNetworkPolicyIngressDryRunPublicAccessAllowRulesOriginOutputReference) validateResolveParameters(context cdktn.IResolveContext) error {
 	return nil
 }

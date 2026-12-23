@@ -5,13 +5,13 @@ package datadatabrickslakewatchcontentlibraryrules
 
 
 type DataDatabricksLakewatchContentLibraryRulesContentLibraryRulesTemplateOutput struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules#context DataDatabricksLakewatchContentLibraryRules#context}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules#context DataDatabricksLakewatchContentLibraryRules#context}.
 	Context *map[string]*string `field:"optional" json:"context" yaml:"context"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules#default_context DataDatabricksLakewatchContentLibraryRules#default_context}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules#default_context DataDatabricksLakewatchContentLibraryRules#default_context}.
 	DefaultContext interface{} `field:"optional" json:"defaultContext" yaml:"defaultContext"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules#event_time_column DataDatabricksLakewatchContentLibraryRules#event_time_column}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules#event_time_column DataDatabricksLakewatchContentLibraryRules#event_time_column}.
 	EventTimeColumn *string `field:"optional" json:"eventTimeColumn" yaml:"eventTimeColumn"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rules#summary DataDatabricksLakewatchContentLibraryRules#summary}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rules#summary DataDatabricksLakewatchContentLibraryRules#summary}.
 	Summary *string `field:"optional" json:"summary" yaml:"summary"`
 }
 

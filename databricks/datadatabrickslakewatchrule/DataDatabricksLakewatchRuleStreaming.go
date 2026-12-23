@@ -5,9 +5,9 @@ package datadatabrickslakewatchrule
 
 
 type DataDatabricksLakewatchRuleStreaming struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_rule#predicate DataDatabricksLakewatchRule#predicate}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_rule#predicate DataDatabricksLakewatchRule#predicate}.
 	Predicate *DataDatabricksLakewatchRuleStreamingPredicate `field:"required" json:"predicate" yaml:"predicate"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_rule#source DataDatabricksLakewatchRule#source}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_rule#source DataDatabricksLakewatchRule#source}.
 	Source *DataDatabricksLakewatchRuleStreamingSource `field:"required" json:"source" yaml:"source"`
 }
 

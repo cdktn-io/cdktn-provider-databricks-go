@@ -5,21 +5,21 @@ package notificationdestination
 
 
 type NotificationDestinationConfigSlack struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#channel_id NotificationDestination#channel_id}.
 	ChannelId *string `field:"optional" json:"channelId" yaml:"channelId"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#channel_id_set NotificationDestination#channel_id_set}.
 	ChannelIdSet interface{} `field:"optional" json:"channelIdSet" yaml:"channelIdSet"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#oauth_token NotificationDestination#oauth_token}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#oauth_token NotificationDestination#oauth_token}.
 	OauthToken *string `field:"optional" json:"oauthToken" yaml:"oauthToken"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#oauth_token_set NotificationDestination#oauth_token_set}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#oauth_token_set NotificationDestination#oauth_token_set}.
 	OauthTokenSet interface{} `field:"optional" json:"oauthTokenSet" yaml:"oauthTokenSet"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#oauth_token_wo NotificationDestination#oauth_token_wo}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#oauth_token_wo NotificationDestination#oauth_token_wo}.
 	OauthTokenWo *string `field:"optional" json:"oauthTokenWo" yaml:"oauthTokenWo"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#url NotificationDestination#url}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#url NotificationDestination#url}.
 	Url *string `field:"optional" json:"url" yaml:"url"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#url_set NotificationDestination#url_set}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#url_set NotificationDestination#url_set}.
 	UrlSet interface{} `field:"optional" json:"urlSet" yaml:"urlSet"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/notification_destination#url_wo NotificationDestination#url_wo}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/notification_destination#url_wo NotificationDestination#url_wo}.
 	UrlWo *string `field:"optional" json:"urlWo" yaml:"urlWo"`
 }
 

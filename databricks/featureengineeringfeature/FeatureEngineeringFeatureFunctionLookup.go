@@ -5,9 +5,9 @@ package featureengineeringfeature
 
 
 type FeatureEngineeringFeatureFunctionLookup struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#entities FeatureEngineeringFeature#entities}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/feature_engineering_feature#entities FeatureEngineeringFeature#entities}.
 	Entities interface{} `field:"required" json:"entities" yaml:"entities"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/feature_engineering_feature#feature FeatureEngineeringFeature#feature}.
 	Feature *FeatureEngineeringFeatureFunctionLookupFeature `field:"required" json:"feature" yaml:"feature"`
 }
 

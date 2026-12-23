@@ -33,6 +33,8 @@ type DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference interfac
 	CreationStack() *[]*string
 	// Experimental.
 	Fqn() *string
+	IncrementalRefreshConfig() DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfigOutputReference
+	IncrementalRefreshConfigInput() *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig
 	InternalValue() *DataDatabricksJobJobSettingsSettingsTaskPowerBiTask
 	SetInternalValue(val *DataDatabricksJobJobSettingsSettingsTaskPowerBiTask)
 	PowerBiModel() DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskPowerBiModelOutputReference
@@ -77,9 +79,11 @@ type DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference interfac
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	PutIncrementalRefreshConfig(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig)
 	PutPowerBiModel(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskPowerBiModel)
 	PutTables(value interface{})
 	ResetConnectionResourceName()
+	ResetIncrementalRefreshConfig()
 	ResetPowerBiModel()
 	ResetRefreshAfterUpdate()
 	ResetTables()
@@ -154,6 +158,26 @@ func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputRefe
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) IncrementalRefreshConfig() DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfigOutputReference {
+	var returns DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfigOutputReference
+	_jsii_.Get(
+		j,
+		"incrementalRefreshConfig",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) IncrementalRefreshConfigInput() *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig {
+	var returns *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig
+	_jsii_.Get(
+		j,
+		"incrementalRefreshConfigInput",
 		&returns,
 	)
 	return returns
@@ -571,6 +595,17 @@ func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputRefe
 	return returns
 }
 
+func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) PutIncrementalRefreshConfig(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskIncrementalRefreshConfig) {
+	if err := d.validatePutIncrementalRefreshConfigParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		d,
+		"putIncrementalRefreshConfig",
+		[]interface{}{value},
+	)
+}
+
 func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) PutPowerBiModel(value *DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskPowerBiModel) {
 	if err := d.validatePutPowerBiModelParameters(value); err != nil {
 		panic(err)
@@ -597,6 +632,14 @@ func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputRefe
 	_jsii_.InvokeVoid(
 		d,
 		"resetConnectionResourceName",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskPowerBiTaskOutputReference) ResetIncrementalRefreshConfig() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetIncrementalRefreshConfig",
 		nil, // no parameters
 	)
 }

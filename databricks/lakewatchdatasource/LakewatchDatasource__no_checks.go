@@ -91,7 +91,15 @@ func (l *jsiiProxy_LakewatchDatasource) validatePutAutoloaderParameters(value *L
 	return nil
 }
 
+func (l *jsiiProxy_LakewatchDatasource) validatePutEventRecoveryQueueParameters(value *LakewatchDatasourceEventRecoveryQueue) error {
+	return nil
+}
+
 func (l *jsiiProxy_LakewatchDatasource) validatePutExistingTableParameters(value *LakewatchDatasourceExistingTable) error {
+	return nil
+}
+
+func (l *jsiiProxy_LakewatchDatasource) validatePutHealthChecksParameters(value *LakewatchDatasourceHealthChecks) error {
 	return nil
 }
 

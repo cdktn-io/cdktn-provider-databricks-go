@@ -31,8 +31,14 @@ type DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOut
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DetectDataChangesColumn() *string
+	SetDetectDataChangesColumn(val *string)
+	DetectDataChangesColumnInput() *string
 	// Experimental.
 	Fqn() *string
+	IncrementalRefreshDatetimeColumn() *string
+	SetIncrementalRefreshDatetimeColumn(val *string)
+	IncrementalRefreshDatetimeColumnInput() *string
 	InternalValue() interface{}
 	SetInternalValue(val interface{})
 	Name() *string
@@ -77,6 +83,8 @@ type DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOut
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
 	ResetCatalog()
+	ResetDetectDataChangesColumn()
+	ResetIncrementalRefreshDatetimeColumn()
 	ResetName()
 	ResetSchema()
 	ResetStorageMode()
@@ -145,11 +153,51 @@ func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerB
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) DetectDataChangesColumn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"detectDataChangesColumn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) DetectDataChangesColumnInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"detectDataChangesColumnInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) Fqn() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) IncrementalRefreshDatetimeColumn() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"incrementalRefreshDatetimeColumn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) IncrementalRefreshDatetimeColumnInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"incrementalRefreshDatetimeColumnInput",
 		&returns,
 	)
 	return returns
@@ -302,6 +350,28 @@ func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerB
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference)SetDetectDataChangesColumn(val *string) {
+	if err := j.validateSetDetectDataChangesColumnParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"detectDataChangesColumn",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference)SetIncrementalRefreshDatetimeColumn(val *string) {
+	if err := j.validateSetIncrementalRefreshDatetimeColumnParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"incrementalRefreshDatetimeColumn",
 		val,
 	)
 }
@@ -562,6 +632,22 @@ func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerB
 	_jsii_.InvokeVoid(
 		d,
 		"resetCatalog",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) ResetDetectDataChangesColumn() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDetectDataChangesColumn",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksJobJobSettingsSettingsTaskForEachTaskTaskPowerBiTaskTablesOutputReference) ResetIncrementalRefreshDatetimeColumn() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetIncrementalRefreshDatetimeColumn",
 		nil, // no parameters
 	)
 }

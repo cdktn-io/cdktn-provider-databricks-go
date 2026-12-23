@@ -5,7 +5,7 @@ package datadatabricksaccountiamidentityvisibilityfiltersv2
 
 
 type DataDatabricksAccountIamIdentityVisibilityFiltersV2IdentityVisibilityFilters struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_iam_identity_visibility_filters_v2#name DataDatabricksAccountIamIdentityVisibilityFiltersV2#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_iam_identity_visibility_filters_v2#name DataDatabricksAccountIamIdentityVisibilityFiltersV2#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
 }
 

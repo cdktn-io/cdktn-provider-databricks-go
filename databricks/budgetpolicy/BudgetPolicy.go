@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/budget_policy databricks_budget_policy}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/budget_policy databricks_budget_policy}.
 type BudgetPolicy interface {
 	cdktn.TerraformResource
 	BindingWorkspaceIds() *[]*float64
@@ -446,7 +446,7 @@ func (j *jsiiProxy_BudgetPolicy) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/budget_policy databricks_budget_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/budget_policy databricks_budget_policy} Resource.
 func NewBudgetPolicy(scope constructs.Construct, id *string, config *BudgetPolicyConfig) BudgetPolicy {
 	_init_.Initialize()
 
@@ -464,7 +464,7 @@ func NewBudgetPolicy(scope constructs.Construct, id *string, config *BudgetPolic
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/budget_policy databricks_budget_policy} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/budget_policy databricks_budget_policy} Resource.
 func NewBudgetPolicy_Override(b BudgetPolicy, scope constructs.Construct, id *string, config *BudgetPolicyConfig) {
 	_init_.Initialize()
 

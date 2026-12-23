@@ -5,11 +5,11 @@ package datadatabrickspolicyinfos
 
 
 type DataDatabricksPolicyInfosPoliciesServiceCustom struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#llm_judge DataDatabricksPolicyInfos#llm_judge}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#llm_judge DataDatabricksPolicyInfos#llm_judge}.
 	LlmJudge *DataDatabricksPolicyInfosPoliciesServiceCustomLlmJudge `field:"optional" json:"llmJudge" yaml:"llmJudge"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#python_function DataDatabricksPolicyInfos#python_function}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#python_function DataDatabricksPolicyInfos#python_function}.
 	PythonFunction *DataDatabricksPolicyInfosPoliciesServiceCustomPythonFunction `field:"optional" json:"pythonFunction" yaml:"pythonFunction"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#sql_function DataDatabricksPolicyInfos#sql_function}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#sql_function DataDatabricksPolicyInfos#sql_function}.
 	SqlFunction *DataDatabricksPolicyInfosPoliciesServiceCustomSqlFunction `field:"optional" json:"sqlFunction" yaml:"sqlFunction"`
 }
 

@@ -22,23 +22,23 @@ type ZeroOpsAgentConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#display_name ZeroOpsAgent#display_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#display_name ZeroOpsAgent#display_name}.
 	DisplayName *string `field:"required" json:"displayName" yaml:"displayName"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#run_as ZeroOpsAgent#run_as}.
-	RunAs *ZeroOpsAgentRunAs `field:"required" json:"runAs" yaml:"runAs"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#automatic_maintenance ZeroOpsAgent#automatic_maintenance}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#automatic_maintenance ZeroOpsAgent#automatic_maintenance}.
 	AutomaticMaintenance *ZeroOpsAgentAutomaticMaintenance `field:"optional" json:"automaticMaintenance" yaml:"automaticMaintenance"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#custom_instructions_path ZeroOpsAgent#custom_instructions_path}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#custom_instructions_path ZeroOpsAgent#custom_instructions_path}.
 	CustomInstructionsPath *string `field:"optional" json:"customInstructionsPath" yaml:"customInstructionsPath"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#description ZeroOpsAgent#description}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#description ZeroOpsAgent#description}.
 	Description *string `field:"optional" json:"description" yaml:"description"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#pause_status ZeroOpsAgent#pause_status}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#pause_status ZeroOpsAgent#pause_status}.
 	PauseStatus *string `field:"optional" json:"pauseStatus" yaml:"pauseStatus"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#provider_config ZeroOpsAgent#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#provider_config ZeroOpsAgent#provider_config}.
 	ProviderConfig *ZeroOpsAgentProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#scope ZeroOpsAgent#scope}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#run_as ZeroOpsAgent#run_as}.
+	RunAs *ZeroOpsAgentRunAs `field:"optional" json:"runAs" yaml:"runAs"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#scope ZeroOpsAgent#scope}.
 	Scope *ZeroOpsAgentScope `field:"optional" json:"scope" yaml:"scope"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#zero_ops_agent_id ZeroOpsAgent#zero_ops_agent_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#zero_ops_agent_id ZeroOpsAgent#zero_ops_agent_id}.
 	ZeroOpsAgentId *string `field:"optional" json:"zeroOpsAgentId" yaml:"zeroOpsAgentId"`
 }
 

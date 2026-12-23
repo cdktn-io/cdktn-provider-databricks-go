@@ -5,9 +5,9 @@ package lakewatchdatasource
 
 
 type LakewatchDatasourceScheduleFileArrival struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#min_time_between_triggers LakewatchDatasource#min_time_between_triggers}.
 	MinTimeBetweenTriggers *string `field:"required" json:"minTimeBetweenTriggers" yaml:"minTimeBetweenTriggers"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#wait_after_last_change LakewatchDatasource#wait_after_last_change}.
 	WaitAfterLastChange *string `field:"optional" json:"waitAfterLastChange" yaml:"waitAfterLastChange"`
 }
 

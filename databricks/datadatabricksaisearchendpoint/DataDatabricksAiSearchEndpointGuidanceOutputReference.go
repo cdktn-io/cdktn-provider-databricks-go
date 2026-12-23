@@ -33,6 +33,8 @@ type DataDatabricksAiSearchEndpointGuidanceOutputReference interface {
 	Fqn() *string
 	InternalValue() *DataDatabricksAiSearchEndpointGuidance
 	SetInternalValue(val *DataDatabricksAiSearchEndpointGuidance)
+	TargetQpsIncrease() DataDatabricksAiSearchEndpointGuidanceTargetQpsIncreaseOutputReference
+	TargetQpsRecommendation() DataDatabricksAiSearchEndpointGuidanceTargetQpsRecommendationOutputReference
 	TargetQpsUpdateTime() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -136,6 +138,26 @@ func (j *jsiiProxy_DataDatabricksAiSearchEndpointGuidanceOutputReference) Intern
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAiSearchEndpointGuidanceOutputReference) TargetQpsIncrease() DataDatabricksAiSearchEndpointGuidanceTargetQpsIncreaseOutputReference {
+	var returns DataDatabricksAiSearchEndpointGuidanceTargetQpsIncreaseOutputReference
+	_jsii_.Get(
+		j,
+		"targetQpsIncrease",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAiSearchEndpointGuidanceOutputReference) TargetQpsRecommendation() DataDatabricksAiSearchEndpointGuidanceTargetQpsRecommendationOutputReference {
+	var returns DataDatabricksAiSearchEndpointGuidanceTargetQpsRecommendationOutputReference
+	_jsii_.Get(
+		j,
+		"targetQpsRecommendation",
 		&returns,
 	)
 	return returns

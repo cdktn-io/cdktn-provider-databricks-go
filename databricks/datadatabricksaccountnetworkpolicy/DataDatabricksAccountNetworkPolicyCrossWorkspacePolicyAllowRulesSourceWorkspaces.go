@@ -5,11 +5,11 @@ package datadatabricksaccountnetworkpolicy
 
 
 type DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesSourceWorkspaces struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy#all_workspaces DataDatabricksAccountNetworkPolicy#all_workspaces}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_network_policy#all_workspaces DataDatabricksAccountNetworkPolicy#all_workspaces}.
 	AllWorkspaces interface{} `field:"optional" json:"allWorkspaces" yaml:"allWorkspaces"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy#attached_workspaces DataDatabricksAccountNetworkPolicy#attached_workspaces}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_network_policy#attached_workspaces DataDatabricksAccountNetworkPolicy#attached_workspaces}.
 	AttachedWorkspaces interface{} `field:"optional" json:"attachedWorkspaces" yaml:"attachedWorkspaces"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/account_network_policy#selected_workspaces DataDatabricksAccountNetworkPolicy#selected_workspaces}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_network_policy#selected_workspaces DataDatabricksAccountNetworkPolicy#selected_workspaces}.
 	SelectedWorkspaces *DataDatabricksAccountNetworkPolicyCrossWorkspacePolicyAllowRulesSourceWorkspacesSelectedWorkspaces `field:"optional" json:"selectedWorkspaces" yaml:"selectedWorkspaces"`
 }
 

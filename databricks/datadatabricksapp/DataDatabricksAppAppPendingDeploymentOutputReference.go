@@ -50,9 +50,12 @@ type DataDatabricksAppAppPendingDeploymentOutputReference interface {
 	Mode() *string
 	SetMode(val *string)
 	ModeInput() *string
+	ScanIntegrityProtected() cdktn.IResolvable
 	ScanOmittedCountIsLowerBound() cdktn.IResolvable
 	ScanOmittedFindingsCount() *float64
 	ScanStatus() *string
+	ScanSuppressedFindingsCount() *float64
+	ScanVulnerabilityDbUpdateTime() *string
 	SourceCodePath() *string
 	SetSourceCodePath(val *string)
 	SourceCodePathInput() *string
@@ -315,6 +318,16 @@ func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ModeInp
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ScanIntegrityProtected() cdktn.IResolvable {
+	var returns cdktn.IResolvable
+	_jsii_.Get(
+		j,
+		"scanIntegrityProtected",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ScanOmittedCountIsLowerBound() cdktn.IResolvable {
 	var returns cdktn.IResolvable
 	_jsii_.Get(
@@ -340,6 +353,26 @@ func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ScanSta
 	_jsii_.Get(
 		j,
 		"scanStatus",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ScanSuppressedFindingsCount() *float64 {
+	var returns *float64
+	_jsii_.Get(
+		j,
+		"scanSuppressedFindingsCount",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAppAppPendingDeploymentOutputReference) ScanVulnerabilityDbUpdateTime() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"scanVulnerabilityDbUpdateTime",
 		&returns,
 	)
 	return returns

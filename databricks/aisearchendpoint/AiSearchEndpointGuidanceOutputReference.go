@@ -33,6 +33,8 @@ type AiSearchEndpointGuidanceOutputReference interface {
 	Fqn() *string
 	InternalValue() *AiSearchEndpointGuidance
 	SetInternalValue(val *AiSearchEndpointGuidance)
+	TargetQpsIncrease() AiSearchEndpointGuidanceTargetQpsIncreaseOutputReference
+	TargetQpsRecommendation() AiSearchEndpointGuidanceTargetQpsRecommendationOutputReference
 	TargetQpsUpdateTime() *string
 	// Experimental.
 	TerraformAttribute() *string
@@ -136,6 +138,26 @@ func (j *jsiiProxy_AiSearchEndpointGuidanceOutputReference) InternalValue() *AiS
 	_jsii_.Get(
 		j,
 		"internalValue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AiSearchEndpointGuidanceOutputReference) TargetQpsIncrease() AiSearchEndpointGuidanceTargetQpsIncreaseOutputReference {
+	var returns AiSearchEndpointGuidanceTargetQpsIncreaseOutputReference
+	_jsii_.Get(
+		j,
+		"targetQpsIncrease",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_AiSearchEndpointGuidanceOutputReference) TargetQpsRecommendation() AiSearchEndpointGuidanceTargetQpsRecommendationOutputReference {
+	var returns AiSearchEndpointGuidanceTargetQpsRecommendationOutputReference
+	_jsii_.Get(
+		j,
+		"targetQpsRecommendation",
 		&returns,
 	)
 	return returns

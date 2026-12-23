@@ -28,6 +28,9 @@ type DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference inte
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DisableDomainCreation() interface{}
+	SetDisableDomainCreation(val interface{})
+	DisableDomainCreationInput() interface{}
 	DisableGovTagCreation() interface{}
 	SetDisableGovTagCreation(val interface{})
 	DisableGovTagCreationInput() interface{}
@@ -70,6 +73,7 @@ type DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference inte
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetDisableDomainCreation()
 	ResetDisableGovTagCreation()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -111,6 +115,26 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutput
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) DisableDomainCreation() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableDomainCreation",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) DisableDomainCreationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableDomainCreationInput",
 		&returns,
 	)
 	return returns
@@ -242,6 +266,17 @@ func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutput
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference)SetDisableDomainCreation(val interface{}) {
+	if err := j.validateSetDisableDomainCreationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"disableDomainCreation",
 		val,
 	)
 }
@@ -485,6 +520,14 @@ func (d *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutput
 	)
 
 	return returns
+}
+
+func (d *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) ResetDisableDomainCreation() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetDisableDomainCreation",
+		nil, // no parameters
+	)
 }
 
 func (d *jsiiProxy_DataDatabricksWorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) ResetDisableGovTagCreation() {

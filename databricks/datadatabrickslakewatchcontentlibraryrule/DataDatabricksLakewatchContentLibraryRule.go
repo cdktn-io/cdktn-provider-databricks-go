@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule}.
 type DataDatabricksLakewatchContentLibraryRule interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -58,9 +58,7 @@ type DataDatabricksLakewatchContentLibraryRule interface {
 	ProviderConfigInput() interface{}
 	// Experimental.
 	RawOverrides() interface{}
-	ReleaseNotes() *string
 	Resource() *string
-	Revision() *float64
 	RuleType() *string
 	Severity() *string
 	Template() DataDatabricksLakewatchContentLibraryRuleTemplateOutputReference
@@ -357,31 +355,11 @@ func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) RawOverrides() int
 	return returns
 }
 
-func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) ReleaseNotes() *string {
-	var returns *string
-	_jsii_.Get(
-		j,
-		"releaseNotes",
-		&returns,
-	)
-	return returns
-}
-
 func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) Resource() *string {
 	var returns *string
 	_jsii_.Get(
 		j,
 		"resource",
-		&returns,
-	)
-	return returns
-}
-
-func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) Revision() *float64 {
-	var returns *float64
-	_jsii_.Get(
-		j,
-		"revision",
 		&returns,
 	)
 	return returns
@@ -448,7 +426,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) TerraformResourceT
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRule(scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRuleConfig) DataDatabricksLakewatchContentLibraryRule {
 	_init_.Initialize()
 
@@ -466,7 +444,7 @@ func NewDataDatabricksLakewatchContentLibraryRule(scope constructs.Construct, id
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRule_Override(d DataDatabricksLakewatchContentLibraryRule, scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRuleConfig) {
 	_init_.Initialize()
 

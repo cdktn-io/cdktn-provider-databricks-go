@@ -40,6 +40,8 @@ type JobTriggersOutputReference interface {
 	JobCompletionInput() *JobTriggersJobCompletion
 	Model() JobTriggersModelOutputReference
 	ModelInput() *JobTriggersModel
+	Overrides() JobTriggersOverridesOutputReference
+	OverridesInput() *JobTriggersOverrides
 	PauseStatus() *string
 	SetPauseStatus(val *string)
 	PauseStatusInput() *string
@@ -87,6 +89,7 @@ type JobTriggersOutputReference interface {
 	PutFileArrival(value *JobTriggersFileArrival)
 	PutJobCompletion(value *JobTriggersJobCompletion)
 	PutModel(value *JobTriggersModel)
+	PutOverrides(value *JobTriggersOverrides)
 	PutPeriodic(value *JobTriggersPeriodic)
 	PutSchedule(value *JobTriggersSchedule)
 	PutSqlCondition(value *JobTriggersSqlCondition)
@@ -95,6 +98,7 @@ type JobTriggersOutputReference interface {
 	ResetFileArrival()
 	ResetJobCompletion()
 	ResetModel()
+	ResetOverrides()
 	ResetPauseStatus()
 	ResetPeriodic()
 	ResetSchedule()
@@ -240,6 +244,26 @@ func (j *jsiiProxy_JobTriggersOutputReference) ModelInput() *JobTriggersModel {
 	_jsii_.Get(
 		j,
 		"modelInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTriggersOutputReference) Overrides() JobTriggersOverridesOutputReference {
+	var returns JobTriggersOverridesOutputReference
+	_jsii_.Get(
+		j,
+		"overrides",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTriggersOutputReference) OverridesInput() *JobTriggersOverrides {
+	var returns *JobTriggersOverrides
+	_jsii_.Get(
+		j,
+		"overridesInput",
 		&returns,
 	)
 	return returns
@@ -689,6 +713,17 @@ func (j *jsiiProxy_JobTriggersOutputReference) PutModel(value *JobTriggersModel)
 	)
 }
 
+func (j *jsiiProxy_JobTriggersOutputReference) PutOverrides(value *JobTriggersOverrides) {
+	if err := j.validatePutOverridesParameters(value); err != nil {
+		panic(err)
+	}
+	_jsii_.InvokeVoid(
+		j,
+		"putOverrides",
+		[]interface{}{value},
+	)
+}
+
 func (j *jsiiProxy_JobTriggersOutputReference) PutPeriodic(value *JobTriggersPeriodic) {
 	if err := j.validatePutPeriodicParameters(value); err != nil {
 		panic(err)
@@ -761,6 +796,14 @@ func (j *jsiiProxy_JobTriggersOutputReference) ResetModel() {
 	_jsii_.InvokeVoid(
 		j,
 		"resetModel",
+		nil, // no parameters
+	)
+}
+
+func (j *jsiiProxy_JobTriggersOutputReference) ResetOverrides() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetOverrides",
 		nil, // no parameters
 	)
 }

@@ -28,6 +28,9 @@ type WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference interface {
 	// If this returns an empty array the stack will not be attached.
 	// Experimental.
 	CreationStack() *[]*string
+	DisableDomainCreation() interface{}
+	SetDisableDomainCreation(val interface{})
+	DisableDomainCreationInput() interface{}
 	DisableGovTagCreation() interface{}
 	SetDisableGovTagCreation(val interface{})
 	DisableGovTagCreationInput() interface{}
@@ -70,6 +73,7 @@ type WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetDisableDomainCreation()
 	ResetDisableGovTagCreation()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -111,6 +115,26 @@ func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) Cre
 	_jsii_.Get(
 		j,
 		"creationStack",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) DisableDomainCreation() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableDomainCreation",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) DisableDomainCreationInput() interface{} {
+	var returns interface{}
+	_jsii_.Get(
+		j,
+		"disableDomainCreationInput",
 		&returns,
 	)
 	return returns
@@ -242,6 +266,17 @@ func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference)SetC
 	_jsii_.Set(
 		j,
 		"complexObjectIsFromSet",
+		val,
+	)
+}
+
+func (j *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference)SetDisableDomainCreation(val interface{}) {
+	if err := j.validateSetDisableDomainCreationParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"disableDomainCreation",
 		val,
 	)
 }
@@ -485,6 +520,14 @@ func (w *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) Int
 	)
 
 	return returns
+}
+
+func (w *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) ResetDisableDomainCreation() {
+	_jsii_.InvokeVoid(
+		w,
+		"resetDisableDomainCreation",
+		nil, // no parameters
+	)
 }
 
 func (w *jsiiProxy_WorkspaceSettingV2RestrictWorkspaceAdminsOutputReference) ResetDisableGovTagCreation() {

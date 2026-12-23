@@ -5,7 +5,7 @@ package zeroopsagent
 
 
 type ZeroOpsAgentScopeExclude struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/zero_ops_agent#job_id ZeroOpsAgent#job_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/zero_ops_agent#job_id ZeroOpsAgent#job_id}.
 	JobId *string `field:"optional" json:"jobId" yaml:"jobId"`
 }
 

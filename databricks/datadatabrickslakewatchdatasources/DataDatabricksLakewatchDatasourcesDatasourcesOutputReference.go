@@ -40,12 +40,16 @@ type DataDatabricksLakewatchDatasourcesDatasourcesOutputReference interface {
 	Description() *string
 	EffectiveCatalogName() *string
 	EffectiveDatasourceName() *string
+	EffectiveEventRecoveryQueue() DataDatabricksLakewatchDatasourcesDatasourcesEffectiveEventRecoveryQueueOutputReference
+	EffectiveHealthChecks() DataDatabricksLakewatchDatasourcesDatasourcesEffectiveHealthChecksOutputReference
 	EffectiveRunAsPrincipal() *string
 	EffectiveSchemaName() *string
 	Etag() *string
+	EventRecoveryQueue() DataDatabricksLakewatchDatasourcesDatasourcesEventRecoveryQueueOutputReference
 	ExistingTable() DataDatabricksLakewatchDatasourcesDatasourcesExistingTableOutputReference
 	// Experimental.
 	Fqn() *string
+	HealthChecks() DataDatabricksLakewatchDatasourcesDatasourcesHealthChecksOutputReference
 	InternalValue() *DataDatabricksLakewatchDatasourcesDatasources
 	SetInternalValue(val *DataDatabricksLakewatchDatasourcesDatasources)
 	Name() *string
@@ -263,6 +267,26 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) EffectiveEventRecoveryQueue() DataDatabricksLakewatchDatasourcesDatasourcesEffectiveEventRecoveryQueueOutputReference {
+	var returns DataDatabricksLakewatchDatasourcesDatasourcesEffectiveEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveEventRecoveryQueue",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) EffectiveHealthChecks() DataDatabricksLakewatchDatasourcesDatasourcesEffectiveHealthChecksOutputReference {
+	var returns DataDatabricksLakewatchDatasourcesDatasourcesEffectiveHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"effectiveHealthChecks",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) EffectiveRunAsPrincipal() *string {
 	var returns *string
 	_jsii_.Get(
@@ -293,6 +317,16 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference)
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) EventRecoveryQueue() DataDatabricksLakewatchDatasourcesDatasourcesEventRecoveryQueueOutputReference {
+	var returns DataDatabricksLakewatchDatasourcesDatasourcesEventRecoveryQueueOutputReference
+	_jsii_.Get(
+		j,
+		"eventRecoveryQueue",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) ExistingTable() DataDatabricksLakewatchDatasourcesDatasourcesExistingTableOutputReference {
 	var returns DataDatabricksLakewatchDatasourcesDatasourcesExistingTableOutputReference
 	_jsii_.Get(
@@ -308,6 +342,16 @@ func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference)
 	_jsii_.Get(
 		j,
 		"fqn",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksLakewatchDatasourcesDatasourcesOutputReference) HealthChecks() DataDatabricksLakewatchDatasourcesDatasourcesHealthChecksOutputReference {
+	var returns DataDatabricksLakewatchDatasourcesDatasourcesHealthChecksOutputReference
+	_jsii_.Get(
+		j,
+		"healthChecks",
 		&returns,
 	)
 	return returns

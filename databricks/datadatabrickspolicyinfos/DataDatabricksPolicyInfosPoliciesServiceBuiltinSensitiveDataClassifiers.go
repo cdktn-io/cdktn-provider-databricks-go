@@ -5,7 +5,7 @@ package datadatabrickspolicyinfos
 
 
 type DataDatabricksPolicyInfosPoliciesServiceBuiltinSensitiveDataClassifiers struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#classifier_name DataDatabricksPolicyInfos#classifier_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#classifier_name DataDatabricksPolicyInfos#classifier_name}.
 	ClassifierName *string `field:"required" json:"classifierName" yaml:"classifierName"`
 }
 

@@ -5,7 +5,7 @@ package lakewatchdatasource
 
 
 type LakewatchDatasourceAutoloaderEnvelopeCriblInputFormatCsv struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#options LakewatchDatasource#options}.
 	Options *map[string]*string `field:"optional" json:"options" yaml:"options"`
 }
 

@@ -5,7 +5,7 @@ package datadatabrickslakewatchrule
 
 
 type DataDatabricksLakewatchRuleStreamingPredicate struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_rule#expression DataDatabricksLakewatchRule#expression}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_rule#expression DataDatabricksLakewatchRule#expression}.
 	Expression *string `field:"required" json:"expression" yaml:"expression"`
 }
 

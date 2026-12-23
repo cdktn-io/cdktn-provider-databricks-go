@@ -5,9 +5,9 @@ package policyinfo
 
 
 type PolicyInfoServiceBuiltin struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#llm_judge PolicyInfo#llm_judge}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/policy_info#llm_judge PolicyInfo#llm_judge}.
 	LlmJudge *PolicyInfoServiceBuiltinLlmJudge `field:"optional" json:"llmJudge" yaml:"llmJudge"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/policy_info#sensitive_data PolicyInfo#sensitive_data}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/policy_info#sensitive_data PolicyInfo#sensitive_data}.
 	SensitiveData *PolicyInfoServiceBuiltinSensitiveData `field:"optional" json:"sensitiveData" yaml:"sensitiveData"`
 }
 

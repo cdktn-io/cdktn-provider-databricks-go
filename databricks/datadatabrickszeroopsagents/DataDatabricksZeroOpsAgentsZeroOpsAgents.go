@@ -5,9 +5,9 @@ package datadatabrickszeroopsagents
 
 
 type DataDatabricksZeroOpsAgentsZeroOpsAgents struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#name DataDatabricksZeroOpsAgents#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#name DataDatabricksZeroOpsAgents#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#provider_config DataDatabricksZeroOpsAgents#provider_config}.
 	ProviderConfig *DataDatabricksZeroOpsAgentsZeroOpsAgentsProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

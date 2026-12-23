@@ -5,7 +5,7 @@ package datadatabrickszeroopsagents
 
 
 type DataDatabricksZeroOpsAgentsZeroOpsAgentsScopeIncludeAllAccessible struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#resource_types DataDatabricksZeroOpsAgents#resource_types}.
 	ResourceTypes *[]*string `field:"optional" json:"resourceTypes" yaml:"resourceTypes"`
 }
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent}.
 type DataDatabricksZeroOpsAgent interface {
 	cdktn.TerraformDataSource
 	AutomaticMaintenance() DataDatabricksZeroOpsAgentAutomaticMaintenanceOutputReference
@@ -415,7 +415,7 @@ func (j *jsiiProxy_DataDatabricksZeroOpsAgent) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent} Data Source.
 func NewDataDatabricksZeroOpsAgent(scope constructs.Construct, id *string, config *DataDatabricksZeroOpsAgentConfig) DataDatabricksZeroOpsAgent {
 	_init_.Initialize()
 
@@ -433,7 +433,7 @@ func NewDataDatabricksZeroOpsAgent(scope constructs.Construct, id *string, confi
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent databricks_zero_ops_agent} Data Source.
 func NewDataDatabricksZeroOpsAgent_Override(d DataDatabricksZeroOpsAgent, scope constructs.Construct, id *string, config *DataDatabricksZeroOpsAgentConfig) {
 	_init_.Initialize()
 

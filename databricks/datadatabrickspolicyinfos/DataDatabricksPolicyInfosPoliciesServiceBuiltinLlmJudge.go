@@ -5,9 +5,9 @@ package datadatabrickspolicyinfos
 
 
 type DataDatabricksPolicyInfosPoliciesServiceBuiltinLlmJudge struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#guardrail DataDatabricksPolicyInfos#guardrail}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#guardrail DataDatabricksPolicyInfos#guardrail}.
 	Guardrail *string `field:"required" json:"guardrail" yaml:"guardrail"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/policy_infos#model_service_name DataDatabricksPolicyInfos#model_service_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/policy_infos#model_service_name DataDatabricksPolicyInfos#model_service_name}.
 	ModelServiceName *string `field:"required" json:"modelServiceName" yaml:"modelServiceName"`
 }
 

@@ -5,9 +5,9 @@ package datadatabrickszeroopsagent
 
 
 type DataDatabricksZeroOpsAgentScope struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent#exclude DataDatabricksZeroOpsAgent#exclude}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent#exclude DataDatabricksZeroOpsAgent#exclude}.
 	Exclude interface{} `field:"optional" json:"exclude" yaml:"exclude"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agent#include DataDatabricksZeroOpsAgent#include}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agent#include DataDatabricksZeroOpsAgent#include}.
 	Include interface{} `field:"optional" json:"include" yaml:"include"`
 }
 

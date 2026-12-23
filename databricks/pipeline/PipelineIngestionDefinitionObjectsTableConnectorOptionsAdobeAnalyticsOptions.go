@@ -5,13 +5,13 @@ package pipeline
 
 
 type PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptions struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#aggregation_window Pipeline#aggregation_window}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/pipeline#aggregation_window Pipeline#aggregation_window}.
 	AggregationWindow *string `field:"required" json:"aggregationWindow" yaml:"aggregationWindow"`
 	// custom_report_options block.
 	//
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/pipeline#custom_report_options Pipeline#custom_report_options}
 	CustomReportOptions *PipelineIngestionDefinitionObjectsTableConnectorOptionsAdobeAnalyticsOptionsCustomReportOptions `field:"required" json:"customReportOptions" yaml:"customReportOptions"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/pipeline#sync_start_date Pipeline#sync_start_date}.
 	SyncStartDate *string `field:"required" json:"syncStartDate" yaml:"syncStartDate"`
 }
 

@@ -5,9 +5,9 @@ package datadatabrickslakewatchdatasource
 
 
 type DataDatabricksLakewatchDatasourceAutoloaderEnvelopeCribl struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource#input_format DataDatabricksLakewatchDatasource#input_format}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource#input_format DataDatabricksLakewatchDatasource#input_format}.
 	InputFormat *DataDatabricksLakewatchDatasourceAutoloaderEnvelopeCriblInputFormat `field:"required" json:"inputFormat" yaml:"inputFormat"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/lakewatch_datasource#header_retention DataDatabricksLakewatchDatasource#header_retention}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasource#header_retention DataDatabricksLakewatchDatasource#header_retention}.
 	HeaderRetention interface{} `field:"optional" json:"headerRetention" yaml:"headerRetention"`
 }
 

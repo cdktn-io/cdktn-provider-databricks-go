@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/catalog databricks_catalog}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/catalog databricks_catalog}.
 type DataDatabricksCatalog interface {
 	cdktn.TerraformDataSource
 	CatalogInfo() DataDatabricksCatalogCatalogInfoOutputReference
@@ -364,7 +364,7 @@ func (j *jsiiProxy_DataDatabricksCatalog) TerraformResourceType() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/catalog databricks_catalog} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/catalog databricks_catalog} Data Source.
 func NewDataDatabricksCatalog(scope constructs.Construct, id *string, config *DataDatabricksCatalogConfig) DataDatabricksCatalog {
 	_init_.Initialize()
 
@@ -382,7 +382,7 @@ func NewDataDatabricksCatalog(scope constructs.Construct, id *string, config *Da
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/catalog databricks_catalog} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/catalog databricks_catalog} Data Source.
 func NewDataDatabricksCatalog_Override(d DataDatabricksCatalog, scope constructs.Construct, id *string, config *DataDatabricksCatalogConfig) {
 	_init_.Initialize()
 

@@ -5,9 +5,9 @@ package schema
 
 
 type SchemaSecretStorage struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/schema#storage_type Schema#storage_type}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/schema#storage_type Schema#storage_type}.
 	StorageType *string `field:"required" json:"storageType" yaml:"storageType"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/resources/schema#connection_name Schema#connection_name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/schema#connection_name Schema#connection_name}.
 	ConnectionName *string `field:"optional" json:"connectionName" yaml:"connectionName"`
 }
 

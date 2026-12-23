@@ -38,6 +38,9 @@ type DataDatabricksAppsAppOutputReference interface {
 	SetComputeSize(val *string)
 	ComputeSizeInput() *string
 	ComputeStatus() DataDatabricksAppsAppComputeStatusOutputReference
+	ComputeType() *string
+	SetComputeType(val *string)
+	ComputeTypeInput() *string
 	CreateTime() *string
 	// The creation stack of this resolvable which will be appended to errors thrown during resolution.
 	//
@@ -51,6 +54,7 @@ type DataDatabricksAppsAppOutputReference interface {
 	SetDescription(val *string)
 	DescriptionInput() *string
 	EffectiveBudgetPolicyId() *string
+	EffectiveComputeType() *string
 	EffectiveResources() DataDatabricksAppsAppEffectiveResourcesList
 	EffectiveUsagePolicyId() *string
 	EffectiveUserApiScopes() *[]*string
@@ -135,6 +139,7 @@ type DataDatabricksAppsAppOutputReference interface {
 	ResetComputeMaxInstances()
 	ResetComputeMinInstances()
 	ResetComputeSize()
+	ResetComputeType()
 	ResetDescription()
 	ResetForwardUserAccessToken()
 	ResetGitRepository()
@@ -290,6 +295,26 @@ func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) ComputeStatus() DataDat
 	return returns
 }
 
+func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) ComputeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computeType",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) ComputeTypeInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"computeTypeInput",
+		&returns,
+	)
+	return returns
+}
+
 func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) CreateTime() *string {
 	var returns *string
 	_jsii_.Get(
@@ -365,6 +390,16 @@ func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) EffectiveBudgetPolicyId
 	_jsii_.Get(
 		j,
 		"effectiveBudgetPolicyId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_DataDatabricksAppsAppOutputReference) EffectiveComputeType() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"effectiveComputeType",
 		&returns,
 	)
 	return returns
@@ -844,6 +879,17 @@ func (j *jsiiProxy_DataDatabricksAppsAppOutputReference)SetComputeSize(val *stri
 	)
 }
 
+func (j *jsiiProxy_DataDatabricksAppsAppOutputReference)SetComputeType(val *string) {
+	if err := j.validateSetComputeTypeParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"computeType",
+		val,
+	)
+}
+
 func (j *jsiiProxy_DataDatabricksAppsAppOutputReference)SetDescription(val *string) {
 	if err := j.validateSetDescriptionParameters(val); err != nil {
 		panic(err)
@@ -1212,6 +1258,14 @@ func (d *jsiiProxy_DataDatabricksAppsAppOutputReference) ResetComputeSize() {
 	_jsii_.InvokeVoid(
 		d,
 		"resetComputeSize",
+		nil, // no parameters
+	)
+}
+
+func (d *jsiiProxy_DataDatabricksAppsAppOutputReference) ResetComputeType() {
+	_jsii_.InvokeVoid(
+		d,
+		"resetComputeType",
 		nil, // no parameters
 	)
 }

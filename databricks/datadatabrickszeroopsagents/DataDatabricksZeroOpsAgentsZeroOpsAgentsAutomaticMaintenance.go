@@ -5,7 +5,7 @@ package datadatabrickszeroopsagents
 
 
 type DataDatabricksZeroOpsAgentsZeroOpsAgentsAutomaticMaintenance struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/zero_ops_agents#mode DataDatabricksZeroOpsAgents#mode}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/zero_ops_agents#mode DataDatabricksZeroOpsAgents#mode}.
 	Mode *string `field:"optional" json:"mode" yaml:"mode"`
 }
 

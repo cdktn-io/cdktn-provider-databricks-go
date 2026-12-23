@@ -47,6 +47,10 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) validateInt
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) validatePutIncrementalRefreshConfigParameters(value *JobTaskForEachTaskTaskPowerBiTaskIncrementalRefreshConfig) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskForEachTaskTaskPowerBiTaskOutputReference) validatePutPowerBiModelParameters(value *JobTaskForEachTaskTaskPowerBiTaskPowerBiModel) error {
 	return nil
 }

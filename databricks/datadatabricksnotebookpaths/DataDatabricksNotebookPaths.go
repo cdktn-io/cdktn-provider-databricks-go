@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/notebook_paths databricks_notebook_paths}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/notebook_paths databricks_notebook_paths}.
 type DataDatabricksNotebookPaths interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -374,7 +374,7 @@ func (j *jsiiProxy_DataDatabricksNotebookPaths) TerraformResourceType() *string 
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/notebook_paths databricks_notebook_paths} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/notebook_paths databricks_notebook_paths} Data Source.
 func NewDataDatabricksNotebookPaths(scope constructs.Construct, id *string, config *DataDatabricksNotebookPathsConfig) DataDatabricksNotebookPaths {
 	_init_.Initialize()
 
@@ -392,7 +392,7 @@ func NewDataDatabricksNotebookPaths(scope constructs.Construct, id *string, conf
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.148.0/docs/data-sources/notebook_paths databricks_notebook_paths} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/notebook_paths databricks_notebook_paths} Data Source.
 func NewDataDatabricksNotebookPaths_Override(d DataDatabricksNotebookPaths, scope constructs.Construct, id *string, config *DataDatabricksNotebookPathsConfig) {
 	_init_.Initialize()
 
