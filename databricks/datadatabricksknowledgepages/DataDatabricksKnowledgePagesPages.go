@@ -5,9 +5,9 @@ package datadatabricksknowledgepages
 
 
 type DataDatabricksKnowledgePagesPages struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#name DataDatabricksKnowledgePages#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#name | DataDatabricksKnowledgePages#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_pages#provider_config DataDatabricksKnowledgePages#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_pages#provider_config | DataDatabricksKnowledgePages#provider_config}.
 	ProviderConfig *DataDatabricksKnowledgePagesPagesProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

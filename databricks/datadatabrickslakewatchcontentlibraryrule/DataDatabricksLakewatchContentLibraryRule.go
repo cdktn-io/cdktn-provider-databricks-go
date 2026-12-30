@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_content_library_rule | databricks_lakewatch_content_library_rule}.
 type DataDatabricksLakewatchContentLibraryRule interface {
 	cdktn.TerraformDataSource
 	// Experimental.
@@ -426,7 +426,7 @@ func (j *jsiiProxy_DataDatabricksLakewatchContentLibraryRule) TerraformResourceT
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_content_library_rule | databricks_lakewatch_content_library_rule} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRule(scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRuleConfig) DataDatabricksLakewatchContentLibraryRule {
 	_init_.Initialize()
 
@@ -444,7 +444,7 @@ func NewDataDatabricksLakewatchContentLibraryRule(scope constructs.Construct, id
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_content_library_rule databricks_lakewatch_content_library_rule} Data Source.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_content_library_rule | databricks_lakewatch_content_library_rule} Data Source.
 func NewDataDatabricksLakewatchContentLibraryRule_Override(d DataDatabricksLakewatchContentLibraryRule, scope constructs.Construct, id *string, config *DataDatabricksLakewatchContentLibraryRuleConfig) {
 	_init_.Initialize()
 

@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/permissions databricks_permissions}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/permissions | databricks_permissions}.
 type Permissions interface {
 	cdktn.TerraformResource
 	AccessControl() PermissionsAccessControlList
@@ -23,6 +23,9 @@ type Permissions interface {
 	AppName() *string
 	SetAppName(val *string)
 	AppNameInput() *string
+	AppSpaceId() *string
+	SetAppSpaceId(val *string)
+	AppSpaceIdInput() *string
 	Authorization() *string
 	SetAuthorization(val *string)
 	AuthorizationInput() *string
@@ -170,6 +173,9 @@ type Permissions interface {
 	WorkspaceFilePath() *string
 	SetWorkspaceFilePath(val *string)
 	WorkspaceFilePathInput() *string
+	ZeroOpsAgentId() *string
+	SetZeroOpsAgentId(val *string)
+	ZeroOpsAgentIdInput() *string
 	// Adds a dependency on another element, rendered in `depends_on` after the existing entries of `dependsOn`.
 	// Experimental.
 	AddDependsOn(dependency cdktn.ITerraformDependable)
@@ -272,6 +278,7 @@ type Permissions interface {
 	RegisterProviderFeatureUsage(feature cdktn.ProviderFeature)
 	ResetAlertV2Id()
 	ResetAppName()
+	ResetAppSpaceId()
 	ResetAuthorization()
 	ResetClusterId()
 	ResetClusterPolicyId()
@@ -309,6 +316,7 @@ type Permissions interface {
 	ResetVectorSearchEndpointId()
 	ResetWorkspaceFileId()
 	ResetWorkspaceFilePath()
+	ResetZeroOpsAgentId()
 	SynthesizeAttributes() *map[string]interface{}
 	SynthesizeHclAttributes() *map[string]interface{}
 	// Experimental.
@@ -391,6 +399,26 @@ func (j *jsiiProxy_Permissions) AppNameInput() *string {
 	_jsii_.Get(
 		j,
 		"appNameInput",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) AppSpaceId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"appSpaceId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_Permissions) AppSpaceIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"appSpaceIdInput",
 		&returns,
 	)
 	return returns
@@ -1236,8 +1264,28 @@ func (j *jsiiProxy_Permissions) WorkspaceFilePathInput() *string {
 	return returns
 }
 
+func (j *jsiiProxy_Permissions) ZeroOpsAgentId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"zeroOpsAgentId",
+		&returns,
+	)
+	return returns
+}
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/permissions databricks_permissions} Resource.
+func (j *jsiiProxy_Permissions) ZeroOpsAgentIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"zeroOpsAgentIdInput",
+		&returns,
+	)
+	return returns
+}
+
+
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/permissions | databricks_permissions} Resource.
 func NewPermissions(scope constructs.Construct, id *string, config *PermissionsConfig) Permissions {
 	_init_.Initialize()
 
@@ -1255,7 +1303,7 @@ func NewPermissions(scope constructs.Construct, id *string, config *PermissionsC
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/permissions databricks_permissions} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/permissions | databricks_permissions} Resource.
 func NewPermissions_Override(p Permissions, scope constructs.Construct, id *string, config *PermissionsConfig) {
 	_init_.Initialize()
 
@@ -1284,6 +1332,17 @@ func (j *jsiiProxy_Permissions)SetAppName(val *string) {
 	_jsii_.Set(
 		j,
 		"appName",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Permissions)SetAppSpaceId(val *string) {
+	if err := j.validateSetAppSpaceIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"appSpaceId",
 		val,
 	)
 }
@@ -1715,6 +1774,17 @@ func (j *jsiiProxy_Permissions)SetWorkspaceFilePath(val *string) {
 	_jsii_.Set(
 		j,
 		"workspaceFilePath",
+		val,
+	)
+}
+
+func (j *jsiiProxy_Permissions)SetZeroOpsAgentId(val *string) {
+	if err := j.validateSetZeroOpsAgentIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"zeroOpsAgentId",
 		val,
 	)
 }
@@ -2164,6 +2234,14 @@ func (p *jsiiProxy_Permissions) ResetAppName() {
 	)
 }
 
+func (p *jsiiProxy_Permissions) ResetAppSpaceId() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetAppSpaceId",
+		nil, // no parameters
+	)
+}
+
 func (p *jsiiProxy_Permissions) ResetAuthorization() {
 	_jsii_.InvokeVoid(
 		p,
@@ -2440,6 +2518,14 @@ func (p *jsiiProxy_Permissions) ResetWorkspaceFilePath() {
 	_jsii_.InvokeVoid(
 		p,
 		"resetWorkspaceFilePath",
+		nil, // no parameters
+	)
+}
+
+func (p *jsiiProxy_Permissions) ResetZeroOpsAgentId() {
+	_jsii_.InvokeVoid(
+		p,
+		"resetZeroOpsAgentId",
 		nil, // no parameters
 	)
 }

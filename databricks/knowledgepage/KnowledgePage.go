@@ -12,7 +12,7 @@ import (
 	"github.com/open-constructs/cdk-terrain-go/cdktn"
 )
 
-// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page databricks_knowledge_page}.
+// Represents a {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page | databricks_knowledge_page}.
 type KnowledgePage interface {
 	cdktn.TerraformResource
 	Body() *string
@@ -575,7 +575,7 @@ func (j *jsiiProxy_KnowledgePage) UpdateTime() *string {
 }
 
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page databricks_knowledge_page} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page | databricks_knowledge_page} Resource.
 func NewKnowledgePage(scope constructs.Construct, id *string, config *KnowledgePageConfig) KnowledgePage {
 	_init_.Initialize()
 
@@ -593,7 +593,7 @@ func NewKnowledgePage(scope constructs.Construct, id *string, config *KnowledgeP
 	return &j
 }
 
-// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/knowledge_page databricks_knowledge_page} Resource.
+// Create a new {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/knowledge_page | databricks_knowledge_page} Resource.
 func NewKnowledgePage_Override(k KnowledgePage, scope constructs.Construct, id *string, config *KnowledgePageConfig) {
 	_init_.Initialize()
 

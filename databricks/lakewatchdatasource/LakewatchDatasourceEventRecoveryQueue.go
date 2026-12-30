@@ -5,7 +5,7 @@ package lakewatchdatasource
 
 
 type LakewatchDatasourceEventRecoveryQueue struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/lakewatch_datasource#enabled LakewatchDatasource#enabled}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/lakewatch_datasource#enabled | LakewatchDatasource#enabled}.
 	Enabled interface{} `field:"optional" json:"enabled" yaml:"enabled"`
 }
 

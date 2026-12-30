@@ -5,7 +5,7 @@ package datadatabrickslakewatchdatasources
 
 
 type DataDatabricksLakewatchDatasourcesDatasourcesHealthChecks struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/lakewatch_datasources#no_data_check DataDatabricksLakewatchDatasources#no_data_check}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/lakewatch_datasources#no_data_check | DataDatabricksLakewatchDatasources#no_data_check}.
 	NoDataCheck *DataDatabricksLakewatchDatasourcesDatasourcesHealthChecksNoDataCheck `field:"optional" json:"noDataCheck" yaml:"noDataCheck"`
 }
 

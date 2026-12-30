@@ -389,6 +389,14 @@ func (j *jsiiProxy_Permissions) validateSetAppNameParameters(val *string) error 
 	return nil
 }
 
+func (j *jsiiProxy_Permissions) validateSetAppSpaceIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_Permissions) validateSetAuthorizationParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
@@ -790,6 +798,14 @@ func (j *jsiiProxy_Permissions) validateSetWorkspaceFileIdParameters(val *string
 }
 
 func (j *jsiiProxy_Permissions) validateSetWorkspaceFilePathParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
+func (j *jsiiProxy_Permissions) validateSetZeroOpsAgentIdParameters(val *string) error {
 	if val == nil {
 		return fmt.Errorf("parameter val is required, but nil was provided")
 	}

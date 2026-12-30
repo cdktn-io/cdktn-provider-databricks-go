@@ -5,7 +5,7 @@ package datadatabricksknowledgepage
 
 
 type DataDatabricksKnowledgePageProviderConfig struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#workspace_id DataDatabricksKnowledgePage#workspace_id}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_page#workspace_id | DataDatabricksKnowledgePage#workspace_id}.
 	WorkspaceId *string `field:"optional" json:"workspaceId" yaml:"workspaceId"`
 }
 

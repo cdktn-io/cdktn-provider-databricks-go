@@ -101,6 +101,14 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateResolve
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateSetAcceleratorPoolIdParameters(val *string) error {
+	if val == nil {
+		return fmt.Errorf("parameter val is required, but nil was provided")
+	}
+
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
 	switch val.(type) {
 	case *string:

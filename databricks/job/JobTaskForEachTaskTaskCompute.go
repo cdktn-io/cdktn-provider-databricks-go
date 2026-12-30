@@ -5,7 +5,9 @@ package job
 
 
 type JobTaskForEachTaskTaskCompute struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/resources/job#hardware_accelerator Job#hardware_accelerator}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/job#accelerator_pool_id | Job#accelerator_pool_id}.
+	AcceleratorPoolId *string `field:"optional" json:"acceleratorPoolId" yaml:"acceleratorPoolId"`
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/resources/job#hardware_accelerator | Job#hardware_accelerator}.
 	HardwareAccelerator *string `field:"optional" json:"hardwareAccelerator" yaml:"hardwareAccelerator"`
 }
 

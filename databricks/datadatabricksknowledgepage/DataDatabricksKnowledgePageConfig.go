@@ -22,9 +22,9 @@ type DataDatabricksKnowledgePageConfig struct {
 	Provider cdktn.TerraformProvider `field:"optional" json:"provider" yaml:"provider"`
 	// Experimental.
 	Provisioners *[]interface{} `field:"optional" json:"provisioners" yaml:"provisioners"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#name DataDatabricksKnowledgePage#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_page#name | DataDatabricksKnowledgePage#name}.
 	Name *string `field:"required" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/knowledge_page#provider_config DataDatabricksKnowledgePage#provider_config}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/knowledge_page#provider_config | DataDatabricksKnowledgePage#provider_config}.
 	ProviderConfig *DataDatabricksKnowledgePageProviderConfig `field:"optional" json:"providerConfig" yaml:"providerConfig"`
 }
 

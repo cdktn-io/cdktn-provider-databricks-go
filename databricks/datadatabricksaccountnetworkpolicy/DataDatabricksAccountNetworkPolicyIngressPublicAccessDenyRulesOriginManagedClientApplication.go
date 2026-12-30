@@ -5,9 +5,9 @@ package datadatabricksaccountnetworkpolicy
 
 
 type DataDatabricksAccountNetworkPolicyIngressPublicAccessDenyRulesOriginManagedClientApplication struct {
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_network_policy#name DataDatabricksAccountNetworkPolicy#name}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_network_policy#name | DataDatabricksAccountNetworkPolicy#name}.
 	Name *string `field:"optional" json:"name" yaml:"name"`
-	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.149.0/docs/data-sources/account_network_policy#regions DataDatabricksAccountNetworkPolicy#regions}.
+	// Docs at Terraform Registry: {@link https://registry.terraform.io/providers/databricks/databricks/1.150.0/docs/data-sources/account_network_policy#regions | DataDatabricksAccountNetworkPolicy#regions}.
 	Regions *[]*string `field:"optional" json:"regions" yaml:"regions"`
 }
 

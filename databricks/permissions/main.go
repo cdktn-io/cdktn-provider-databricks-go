@@ -23,6 +23,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "alertV2IdInput", GoGetter: "AlertV2IdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "appName", GoGetter: "AppName"},
 			_jsii_.MemberProperty{JsiiProperty: "appNameInput", GoGetter: "AppNameInput"},
+			_jsii_.MemberProperty{JsiiProperty: "appSpaceId", GoGetter: "AppSpaceId"},
+			_jsii_.MemberProperty{JsiiProperty: "appSpaceIdInput", GoGetter: "AppSpaceIdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "authorization", GoGetter: "Authorization"},
 			_jsii_.MemberProperty{JsiiProperty: "authorizationInput", GoGetter: "AuthorizationInput"},
 			_jsii_.MemberProperty{JsiiProperty: "cdktfStack", GoGetter: "CdktfStack"},
@@ -107,6 +109,7 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "repoPathInput", GoGetter: "RepoPathInput"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAlertV2Id", GoMethod: "ResetAlertV2Id"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAppName", GoMethod: "ResetAppName"},
+			_jsii_.MemberMethod{JsiiMethod: "resetAppSpaceId", GoMethod: "ResetAppSpaceId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetAuthorization", GoMethod: "ResetAuthorization"},
 			_jsii_.MemberMethod{JsiiMethod: "resetClusterId", GoMethod: "ResetClusterId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetClusterPolicyId", GoMethod: "ResetClusterPolicyId"},
@@ -142,6 +145,7 @@ func init() {
 			_jsii_.MemberMethod{JsiiMethod: "resetVectorSearchEndpointId", GoMethod: "ResetVectorSearchEndpointId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetWorkspaceFileId", GoMethod: "ResetWorkspaceFileId"},
 			_jsii_.MemberMethod{JsiiMethod: "resetWorkspaceFilePath", GoMethod: "ResetWorkspaceFilePath"},
+			_jsii_.MemberMethod{JsiiMethod: "resetZeroOpsAgentId", GoMethod: "ResetZeroOpsAgentId"},
 			_jsii_.MemberProperty{JsiiProperty: "serverlessComputeId", GoGetter: "ServerlessComputeId"},
 			_jsii_.MemberProperty{JsiiProperty: "serverlessComputeIdInput", GoGetter: "ServerlessComputeIdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "servingEndpointId", GoGetter: "ServingEndpointId"},
@@ -172,6 +176,8 @@ func init() {
 			_jsii_.MemberProperty{JsiiProperty: "workspaceFileIdInput", GoGetter: "WorkspaceFileIdInput"},
 			_jsii_.MemberProperty{JsiiProperty: "workspaceFilePath", GoGetter: "WorkspaceFilePath"},
 			_jsii_.MemberProperty{JsiiProperty: "workspaceFilePathInput", GoGetter: "WorkspaceFilePathInput"},
+			_jsii_.MemberProperty{JsiiProperty: "zeroOpsAgentId", GoGetter: "ZeroOpsAgentId"},
+			_jsii_.MemberProperty{JsiiProperty: "zeroOpsAgentIdInput", GoGetter: "ZeroOpsAgentIdInput"},
 		},
 		func() interface{} {
 			j := jsiiProxy_Permissions{}

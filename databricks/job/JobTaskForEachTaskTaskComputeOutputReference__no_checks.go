@@ -51,6 +51,10 @@ func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateResolve
 	return nil
 }
 
+func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateSetAcceleratorPoolIdParameters(val *string) error {
+	return nil
+}
+
 func (j *jsiiProxy_JobTaskForEachTaskTaskComputeOutputReference) validateSetComplexObjectIndexParameters(val interface{}) error {
 	return nil
 }

@@ -13,6 +13,9 @@ import (
 
 type JobTaskComputeOutputReference interface {
 	cdktn.ComplexObject
+	AcceleratorPoolId() *string
+	SetAcceleratorPoolId(val *string)
+	AcceleratorPoolIdInput() *string
 	// the index of the complex object in a list.
 	// Experimental.
 	ComplexObjectIndex() interface{}
@@ -67,6 +70,7 @@ type JobTaskComputeOutputReference interface {
 	InterpolationAsList() cdktn.IResolvable
 	// Experimental.
 	InterpolationForAttribute(terraformAttribute *string) cdktn.IResolvable
+	ResetAcceleratorPoolId()
 	ResetHardwareAccelerator()
 	// Produce the Token's value at resolution time.
 	// Experimental.
@@ -81,6 +85,26 @@ type JobTaskComputeOutputReference interface {
 // The jsii proxy struct for JobTaskComputeOutputReference
 type jsiiProxy_JobTaskComputeOutputReference struct {
 	internal.Type__cdktnComplexObject
+}
+
+func (j *jsiiProxy_JobTaskComputeOutputReference) AcceleratorPoolId() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"acceleratorPoolId",
+		&returns,
+	)
+	return returns
+}
+
+func (j *jsiiProxy_JobTaskComputeOutputReference) AcceleratorPoolIdInput() *string {
+	var returns *string
+	_jsii_.Get(
+		j,
+		"acceleratorPoolIdInput",
+		&returns,
+	)
+	return returns
 }
 
 func (j *jsiiProxy_JobTaskComputeOutputReference) ComplexObjectIndex() interface{} {
@@ -198,6 +222,17 @@ func NewJobTaskComputeOutputReference_Override(j JobTaskComputeOutputReference, 
 		"@cdktn/provider-databricks.job.JobTaskComputeOutputReference",
 		[]interface{}{terraformResource, terraformAttribute},
 		j,
+	)
+}
+
+func (j *jsiiProxy_JobTaskComputeOutputReference)SetAcceleratorPoolId(val *string) {
+	if err := j.validateSetAcceleratorPoolIdParameters(val); err != nil {
+		panic(err)
+	}
+	_jsii_.Set(
+		j,
+		"acceleratorPoolId",
+		val,
 	)
 }
 
@@ -451,6 +486,14 @@ func (j *jsiiProxy_JobTaskComputeOutputReference) InterpolationForAttribute(terr
 	)
 
 	return returns
+}
+
+func (j *jsiiProxy_JobTaskComputeOutputReference) ResetAcceleratorPoolId() {
+	_jsii_.InvokeVoid(
+		j,
+		"resetAcceleratorPoolId",
+		nil, // no parameters
+	)
 }
 
 func (j *jsiiProxy_JobTaskComputeOutputReference) ResetHardwareAccelerator() {
